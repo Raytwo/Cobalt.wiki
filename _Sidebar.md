@@ -1,2 +1,2 @@
 * Features
-  * [Placeholder](https://github.com/Raytwo/Cobalt)
+  * [Extra options](https://github.com/Raytwo/Cobalt/wiki/Extra-options)
