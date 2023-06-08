@@ -1,4 +1,5 @@
 Cobalt adds a few non game-breaking QoL tweaks to the menus, based on public demand and complaints.  
+
 Note: No tweak that'd change the balance of the game will be implemented without a matching toggle
 
 ## List
