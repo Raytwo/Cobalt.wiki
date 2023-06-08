@@ -37,8 +37,8 @@ Only the following commands and their argument(s) are accepted:
 * ``!Append``
 > Adds this entry at the end of the AssetTable
 * ``!Modify X``
-> Replaces the entry at index X with this one
+> Replaces the entry at index X with this one. Not the line in the file, the INDEX of the Entry. Starting at 0.
 * ``!Insert X``
-> Insert the entry at index X, pushing every other entry behind it
+> Insert the entry at index X, pushing every other entry behind it. Not the line in the file, the INDEX of the Entry. Starting at 0.
 
 However, do note that it is not impossible that more commands are added down the road.
