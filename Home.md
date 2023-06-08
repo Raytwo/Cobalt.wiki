@@ -1,1 +1,1 @@
-Welcome to the wiki, feel free to write tutorials or whatever
+Welcome to the Cobalt wiki, feel free to write Engage modding tutorials or whatever. Users are allowed to edit the Wiki, but please respect what's already there.
