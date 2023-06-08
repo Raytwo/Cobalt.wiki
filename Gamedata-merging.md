@@ -29,7 +29,7 @@ Due to the way the AssetTable is set up, automatic merging can not be performed.
 
 There are certain rules that apply:
 * Unlike the other files, a patch AssetTable **can** be stripped to only contain the modded entries.
-* Every entry that does not have text in the ``Comment`` attribute will be ignored.
+* Any entry that does not have text in the ``Comment`` attribute will be ignored.
 * In case the comment cannot be treated as a command, the entry will be ignored.
 
 ### Commands
