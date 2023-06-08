@@ -4,14 +4,15 @@ XML files from the ``gamedata`` directory can be automatically merged at runtime
 
 Patch files (aside from AssetTable) are nothing more than a decompressed XML from the bundle with your modifications applied to them.
 This should make for easy porting to this system.  
-**More work is needed for AssetTable, see below.**
+
+**However, more steps are needed for AssetTable, [see below](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging#assettable).**
 
 ![Screenshot of the patches directory in a mod](https://cdn.discordapp.com/attachments/516416628150239245/1116382538672373880/image.png)
 
-Note 1: This feature is in need of extensive testing and will most likely have a few bugs here and there.  
+``Note 1``: This feature is in need of extensive testing and will most likely have a few bugs here and there.  
 Keep that in mind and open an [issue](https://github.com/Raytwo/Cobalt/issues) with a **complete** mod to reproduce the problem.
 
-Note 2: If you have a XML bundle in your romfs or in any of the mods you use, this will be used as the file to apply the patches on.  
+``Note 2``: If you have a XML bundle in your romfs or in any of the mods you use, this will be used as the file to apply the patches on.  
 Make sure to delete your XML bundles when publishing mods if you update to this system.
 
 ## List
