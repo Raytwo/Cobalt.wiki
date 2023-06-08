@@ -30,7 +30,7 @@ Due to the way the AssetTable is set up, automatic merging can not be performed.
 There are certain rules that apply:
 * Unlike the other files, a patch AssetTable **can** be stripped to only contain the modded entries.
 * Any entry that does not have text in the ``Comment`` attribute will be ignored.
-* In case the comment cannot be treated as a command, the entry will be ignored.
+* In case the comment cannot be treated as a [command](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging#commands), the entry will be ignored.
 
 ### Commands
 Only the following commands and their argument(s) are accepted:
@@ -40,3 +40,5 @@ Only the following commands and their argument(s) are accepted:
 > Replaces the entry at index X with this one
 * ``!Insert X``
 > Insert the entry at index X, pushing every other entry behind it
+
+However, do note that it is not impossible that more commands are added down the road.
