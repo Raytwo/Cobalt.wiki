@@ -23,6 +23,10 @@ Here is a list of the currently supported gamedata files and sheets
 * Shop
 * Item
 > Item and Accessory sheets only
+* God
+* Job
+* AnimSet
+* Params
 
 ## AssetTable
 Due to the way the AssetTable is set up, automatic merging can not be performed.
