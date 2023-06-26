@@ -32,3 +32,16 @@ Make sure to press ``Ok``, then repeat accordingly for each of your material.
 
 When you're done, select ``File > Save`` in the menu bar, and close this window. Then go back to the main window of UABE, and do the same again.  
 You can now close UABEA, and open your hex editor.
+
+## Hex editing the platform byte
+
+This step will probably be automated through tools down the road, but for now it needs to be done by hand.  
+Open your favorite hex editor (I've chosen [010 Editor](https://www.sweetscape.com/download/010editor/)), and open the bundle you saved with UABEA.
+
+You'll be looking for the platform byte, which is located a tad further than the second ``2020.3.18f1`` string (You can observe this in the ASCII view of your hex editor). What you are looking for is the 0x13 (which is 19, in decimal) value, which you'll change to 0x26 (38, in decimal).
+
+![Screenshot of 010 Editor with the byte highlighted](https://cdn.discordapp.com/attachments/345670285040680982/1122908320458616852/image.png)
+
+Once done, save your bundle one last time, and it is ready to be used in the game!
+
+If you are replacing an existing model, you can now just use it with LayeredFS or as a Cobalt mod. However, if you are creating a new file for the game, you'll have to go through a [CBT](https://github.com/Raytwo/catalog_bundle_tool) session, which isn't covered here for the time being.
