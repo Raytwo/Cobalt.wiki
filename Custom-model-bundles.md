@@ -2,6 +2,8 @@ So, you need to make a new model bundle and you don't know how. Not a problem.
 
 Keep in mind some installation and organizational steps are skipped for now to get the most interesting part of the guide out first.
 
+This page will assume you have already installed the ``Addressables`` and ``Universal Render Pipeline`` packages in your project through the Package Manager.
+
 ## Changing your project settings
 
 Before importing your model, open the Player settings by selecting ``Edit > Project Settings`` at the top of Unity's window. Then pick the ``Player`` category on the left.
