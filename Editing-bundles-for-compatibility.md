@@ -1,4 +1,5 @@
 Assuming you managed to generate your own bundle with Unity, some steps need to be taken to make them compatible with Fire Emblem Engage.
+I won't be holding your hand much here, as it mostly relies on your knowledge of bundle editing and so, only the necessary steps to take will be documented.
 
 You'll need:
 * UABE
@@ -6,4 +7,13 @@ You'll need:
 * Hex Editor of your choice (HxD, 010 Editor, Imhex, ...)
 
 ## Fixing dependencies
+Using UABE, open your new bundle and navigate to the Dependencies. You should see one or multiple entries with references to the CABs of addressable bundles in your project.
 
+![Screenshot of dependencies](https://cdn.discordapp.com/attachments/345670285040680982/1122903667398414417/image.png)
+
+From here, you'll need to identify which file in your project are associated to these CABs. Make sure to remember which relative File ID is associated to what file (In this case, File ID 1 is associated to CharaStandard.shader.bundle, and File ID 2 is associated to fallbackerror.shader.bundle).  
+If you are dealing with shaders, make sure to take note of the Path ID they use in their bundle, too. For example, CharaStandard uses ``-3637526271425215770``.
+
+Now, edit each of these paths to use the CAB from the same files but in the game's dump, save your file, and you're done with UABE.
+
+![Edited dependencies](https://cdn.discordapp.com/attachments/345670285040680982/1122905576742076566/image.png)
