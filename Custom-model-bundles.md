@@ -70,3 +70,15 @@ Assuming you did it right, you should see the following:
 You can now display the properties of the Shader by clicking on the > symbol on the right of the dropdown, and assign textures and colors accordingly.  Because there is currently no way to preview the material, refer to the materials of existing bundles for examples of values.
 
 ![Example of a material with some textures set](https://cdn.discordapp.com/attachments/345670285040680982/1122898403731439676/image.png)
+
+## Generating the files
+
+Now that your bundle is ready to be created, visit the ``Addressables Groups`` tab at the bottom, pick the ``Build`` menu and generate a new build using the default script.
+
+![Screenshot of the menu](https://cdn.discordapp.com/attachments/345670285040680982/1122899924003065896/image.png)
+
+Once that is done, open the ``File > Build Settings`` window and press the ``Build`` button. Save the project in a location of your choice.
+
+![The window](https://cdn.discordapp.com/attachments/345670285040680982/1122900289742184649/image.png)
+
+If a window with your exported project opens, congratulations! The files are in the ``ProjectName_Data`` directory.
