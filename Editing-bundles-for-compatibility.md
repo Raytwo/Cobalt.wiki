@@ -17,3 +17,18 @@ If you are dealing with shaders, make sure to take note of the Path ID they use 
 Now, edit each of these paths to use the CAB from the same files but in the game's dump, save your file, and you're done with UABE.
 
 ![Edited dependencies](https://cdn.discordapp.com/attachments/345670285040680982/1122905576742076566/image.png)
+
+Next, open your newly saved file with UABEA, press the ``Info`` button and navigate until you find your materials.
+
+![Screenshot of the materials in the bundle](https://cdn.discordapp.com/attachments/345670285040680982/1122906014749032640/image.png)
+
+Select one of them, press the ``Edit Data`` button on the right, and at the top should be something along the lines of ``0 PPtr<Shader> m_Shader``.  
+Here is the part where the File ID and Path ID become relevant. You'll be changing these for the ones matching the shader you have used in Unity.  
+In this case, I have used CharaStandard, so my File ID is 1 and the Path ID is ``-3637526271425215770``.
+
+![Screenshot of the edited material](https://cdn.discordapp.com/attachments/345670285040680982/1122906868847743067/image.png)
+
+Make sure to press ``Ok``, then repeat accordingly for each of your material.
+
+When you're done, select ``File > Save`` in the menu bar, and close this window. Then go back to the main window of UABE, and do the same again.  
+You can now close UABEA, and open your hex editor.
