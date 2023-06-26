@@ -30,7 +30,11 @@ Example: for Corrin's amiibo outfit, ``Unit/Model/uBody/Cor0AF/c00/Prefabs/`` is
 
 ![Screenshot of the directory hierarchy from the example](https://cdn.discordapp.com/attachments/345670285040680982/1122889323222675482/image.png)
 
-Now, drag your FBX asset from the ``Assets`` directory to your new directory, and make sure to give it the same name as the ``internal_path`` (or a made up one if you intend to add the file to the game). For our example, you'd pick ``uBody_Cor0AF_c00``.
+Now, drag your FBX asset from the ``Assets`` directory to a Scene in your project, and make sure to give it the same name as the ``internal_path`` (or a made up one if you intend to add the file to the game). For our example, you'd pick ``uBody_Cor0AF_c00``.
+
+![Screenshot of the scene with the model imported](https://cdn.discordapp.com/attachments/345670285040680982/1122895734996467862/image.png)
+
+Once done, drag the root GameObject of your bundle, and drop it in the directory you made previously.
 
 ![Screenshot of the asset in the correct directory and the proper name](https://cdn.discordapp.com/attachments/345670285040680982/1122891005239251046/image.png)
 
@@ -43,3 +47,11 @@ Select your freshly made bundle, and at the top of the Inspector you'll see a "A
 To keep up with our Corrin example, your Address would be the ``internal_path`` used in the catalog, so ``Unit/Model/uBody/Cor0AF/c000/Prefabs/uBody_Cor0AF_c000``.
 
 ![Screenshot of the Address being assigned](https://cdn.discordapp.com/attachments/345670285040680982/1122892782089015416/image.png)
+
+## Organizing your bundle for the game
+
+Assuming you dumped an existing model to make your edits, your bundle should already have the proper hierarchy and GameObjects (most notably, the boneset).
+
+Double click on your bundle, look at the Hierarchy (left dock) and make sure the base boneset (physics bones are optional) is present and correctly named for the animations to work properly. Meshes usually go under the ``meshGP`` object, but this is not mandatory.
+
+![Screenshot of a correct Hierarchy](https://cdn.discordapp.com/attachments/345670285040680982/1122894226678632448/image.png)
