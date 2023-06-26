@@ -4,7 +4,7 @@ I won't be holding your hand much here, as it mostly relies on your knowledge of
 You'll need:
 * UABE
 * UABEA
-* Hex Editor of your choice (HxD, 010 Editor, Imhex, ...)
+* Hex Editor of your choice (HxD, 010 Editor, Imhex, Audacity, ...)
 
 ## Fixing dependencies
 Using UABE, open your new bundle and navigate to the Dependencies. You should see one or multiple entries with references to the CABs of addressable bundles in your project.
