@@ -1,5 +1,7 @@
 So, you need to make a new model bundle and you don't know how. Not a problem.
 
+Keep in mind some installation and organizational steps are skipped for now to get the most interesting part of the guide out first.
+
 ## Changing your project settings
 
 Before importing your model, open the Player settings by selecting ``Edit > Project Settings`` at the top of Unity's window. Then pick the ``Player`` category on the left.
@@ -16,3 +18,28 @@ Select your new asset, set the ``Optimize Mesh`` dropbox to ``Nothing`` and unch
 
 ![Screenshot of the Inspector with the changes applies](https://cdn.discordapp.com/attachments/345670285040680982/1122885461283721256/image.png)
 
+## Making it a bundle
+
+Create the ``Share/Addressables`` directory hierarchy under Assets in your project filesystem if it does not exist already.
+
+![Screenshot of what the directories should look like](https://cdn.discordapp.com/attachments/345670285040680982/1122887885180387390/image.png)
+
+Once done, you need to replicate the directory hierarchy of the game for the prefab of your choice. Explaining how to figure this out is slightly difficult, but using [CBT](https://github.com/Raytwo/catalog_bundle_tool) to dump a similar prefab and looking at the ``internal_path`` can be helpful.
+
+Example: for Corrin's amiibo outfit, ``Unit/Model/uBody/Cor0AF/c00/Prefabs/`` is one such directory you can make.
+
+![Screenshot of the directory hierarchy from the example](https://cdn.discordapp.com/attachments/345670285040680982/1122889323222675482/image.png)
+
+Now, drag your FBX asset from the ``Assets`` directory to your new directory, and make sure to give it the same name as the ``internal_path`` (or a made up one if you intend to add the file to the game). For our example, you'd pick ``uBody_Cor0AF_c00``.
+
+![Screenshot of the asset in the correct directory and the proper name](https://cdn.discordapp.com/attachments/345670285040680982/1122891005239251046/image.png)
+
+## Assign an Address to your bundle
+
+Due to the game using the Addressables system (You may have noticed the ``Catalog.json/.bundle`` file in your dump), your bundle needs to be assigned an Address so the game is able to call it.
+
+Select your freshly made bundle, and at the top of the Inspector you'll see a "Addressable" checkbox. Toggle it on, and then assign it an address fitting for its purpose.
+
+To keep up with our Corrin example, your Address would be the ``internal_path`` used in the catalog, so ``Unit/Model/uBody/Cor0AF/c000/Prefabs/uBody_Cor0AF_c000``.
+
+![Screenshot of the Address being assigned](https://cdn.discordapp.com/attachments/345670285040680982/1122892782089015416/image.png)
