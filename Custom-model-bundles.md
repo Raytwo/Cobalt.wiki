@@ -55,3 +55,18 @@ Assuming you dumped an existing model to make your edits, your bundle should alr
 Double click on your bundle, look at the Hierarchy (left dock) and make sure the base boneset (physics bones are optional) is present and correctly named for the animations to work properly. Meshes usually go under the ``meshGP`` object, but this is not mandatory.
 
 ![Screenshot of a correct Hierarchy](https://cdn.discordapp.com/attachments/345670285040680982/1122894226678632448/image.png)
+
+## Assigning game shaders to the materials
+
+(Note: For now, it is assumed you got them from Raytwo or learned to make them yourself. A guide to make them will be written later)
+
+Select one of the meshes in your bundle so you can see its components in the Inspector. By default, the Standard shader is assigned, so we'll need to change that.
+
+Look for the Shader you'd like to apply in your project (we'll use CharaStandard here) and drag it on the Shader dropdown of the material in the Inspector.
+Assuming you did it right, you should see the following:
+
+![Screenshot of the shader being assigned](https://cdn.discordapp.com/attachments/345670285040680982/1122897639554424842/image.png)
+
+You can now display the properties of the Shader by clicking on the > symbol on the right of the dropdown, and assign textures and colors accordingly.  Because there is currently no way to preview the material, refer to the materials of existing bundles for examples of values.
+
+![Example of a material with some textures set](https://cdn.discordapp.com/attachments/345670285040680982/1122898403731439676/image.png)
