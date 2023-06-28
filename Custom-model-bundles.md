@@ -2,7 +2,7 @@ So, you need to make a new model bundle and you don't know how. Not a problem.
 
 Keep in mind some installation and organizational steps are skipped for now to get the most interesting part of the guide out first.
 
-Everything has been performed on Unity ``2020.03.18f1``, the same version as Fire Emblem Engage, for compatibility reasons.
+Everything has been performed on Unity ``2020.03.18f1``, the same version as Fire Emblem Engage, for compatibility reasons. Go [here](https://unity.com/releases/editor/archive#download-archive-2020) and choose the right version for you in the `Unity 2020.3.18` section.
 
 This page will assume you have already installed the ``Addressables`` and ``Universal Render Pipeline`` packages in your project through the Package Manager.
 
@@ -62,7 +62,7 @@ Double click on your bundle, look at the Hierarchy (left dock) and make sure the
 
 ## Assigning game shaders to the materials
 
-(Note: For now, it is assumed you got them from Raytwo or learned to make them yourself. A guide to make them will be written later. Make extra sure the shaders you have received are marked as Addressable with the same path and address as the game)
+(Note: For now, it is assumed you got them from Raytwo or learned to make them yourself. A guide to make them will be written later. Make extra sure the shaders you have received are marked as Addressable with the same path and address as the game. If not, edit them to be so.)
 
 Select one of the meshes in your bundle so you can see its components in the Inspector. By default, the Standard shader is assigned, so we'll need to change that.
 
