@@ -2,12 +2,14 @@ Assuming you managed to generate your own bundle with Unity, some steps need to 
 I won't be holding your hand much here, as it mostly relies on your knowledge of bundle editing and so, only the necessary steps to take will be documented.
 
 You'll need:
-* UABE
-* UABEA
+* [UABE](https://github.com/SeriousCache/UABE)
+* [UABEA](https://github.com/nesrak1/UABEA)
 * Hex Editor of your choice (HxD, 010 Editor, Imhex, Audacity, ...)
 
 ## Fixing dependencies
-Using UABE, open your new bundle and navigate to the Dependencies. You should see one or multiple entries with references to the CABs of addressable bundles in your project.
+Using UABE, open your new bundle and navigate to the Dependencies. If you get an error saying "Failed (Compressed Bundle)", you can decompress the bundle first with UABEA.
+
+You should see one or multiple entries with references to the CABs of addressable bundles in your project.
 
 ![Screenshot of dependencies](https://cdn.discordapp.com/attachments/345670285040680982/1122903667398414417/image.png)
 
