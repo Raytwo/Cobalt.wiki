@@ -5,6 +5,6 @@
   * [Quality-of-life tweaks](https://github.com/Raytwo/Cobalt/wiki/Quality-of-life-tweaks)
   * [Gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging)
 * Guides
- * Custom model bundles
-    * [Importing and setting up a model](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)
-    * [Making your bundle compatible](https://github.com/Raytwo/Cobalt/wiki/Editing-bundles-for-compatibility)
+   * Custom model bundles
+      * [Importing and setting up a model](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)
+      * [Making your bundle compatible](https://github.com/Raytwo/Cobalt/wiki/Editing-bundles-for-compatibility)
