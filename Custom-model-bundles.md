@@ -75,6 +75,11 @@ You can now display the properties of the Shader by clicking on the > symbol on 
 
 ![Example of a material with some textures set](https://cdn.discordapp.com/attachments/345670285040680982/1122898403731439676/image.png)
 
+If your Material is grayed out and you can't change its shader, select your asset, go to ``Edit Import Settings > Materials`` and change the ``Location`` option to ``Use External Materials (Legacy)``
+
+![Example of how to unlock materials for editing](https://github.com/Raytwo/Cobalt/assets/3914917/fc9830fa-c118-4276-8bcc-b8e7f64763b1)
+
+
 ## Generating the files
 
 Now that your bundle is ready to be created, visit the ``Addressables Groups`` tab at the bottom, pick the ``Build`` menu and generate a new build using the default script.
