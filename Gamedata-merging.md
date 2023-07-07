@@ -20,7 +20,7 @@ Here is a list of the currently supported gamedata files and sheets
 * Skill
 * Shop
 * Item
-> Item, Forge and Accessory sheets only
+> Item, Forge, Enhance, Exchange rate, Interaction, Engrave, Rewards and Accessory sheets only
 * God
 * Job
 * AnimSet
