@@ -62,7 +62,9 @@ Double click on your bundle, look at the Hierarchy (left dock) and make sure the
 
 ## Assigning game shaders to the materials
 
-(Note: For now, it is assumed you got them from Raytwo or learned to make them yourself. A guide to make them will be written later. Make extra sure the shaders you have received are marked as Addressable with the same path and address as the game. If not, edit them to be so.)
+[Here](https://cdn.discordapp.com/attachments/1065612171578462278/1123685325475164171/EngageShaders.unitypackage) is a link containing the CharaStandard and fallback shaders. (These were made Raytwo. If you need other shaders, for now you will need to learn to make them yourself. A guide to make them will be written later.) 
+
+With Unity open, double-click on the package to install them. Then, make sure the shaders are marked as Addressable with the same path and address as in the game.
 
 Select one of the meshes in your bundle so you can see its components in the Inspector. By default, the Standard shader is assigned, so we'll need to change that.
 
