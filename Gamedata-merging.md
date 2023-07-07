@@ -27,3 +27,5 @@ Here is a list of the currently supported gamedata files and sheets
 * Params
 * Chapter
 * AssetTable
+* Animal
+* Calculator
