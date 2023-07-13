@@ -11,4 +11,19 @@ The script should only have functions it uses (no duplicating the original scrip
 
 Example: I have `NewUnits.lua` in my mod, therefore the Lua function that will be called by Cobalt is function `NewUnits()`.
 
+### Tips and tricks
+
+#### Save you and your user's ears
+If you are adding a lot of new units or emblems at the same time, consider using the `WaitTime` function such as
+
+```
+function addUnits()
+        UnitJoin( "PID_スタルーク")
+	WaitTime(1)
+	UnitJoin( "PID_シトリニカ") 
+	WaitTime(1)
+        UnitJoin( "PID_ラピス" )
+end
+```
+
 
