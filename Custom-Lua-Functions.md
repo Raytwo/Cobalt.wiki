@@ -4,7 +4,7 @@ Cobalt adds support for these custom Lua functions.
 ## CobaltNotice
 Displays a notification at the top of the screen similar to when new activities are available, but does not require a MSBT entry
 
-### Argument(s):
+Argument(s):
 Message (`string`): message to display in the notification
 
 Example:
@@ -17,7 +17,7 @@ CobaltNotice("Cobalt now supports custom Lua commands!")
 ## ItemGainSilent
 Adds an item in the inventory of a unit without displaying the popup (similar to FE Fates)
 
-### Argument(s):
+Argument(s):
 PID (`string`): PID of the receiving unit
 IID (`string`): IID of the item to give
 
@@ -59,7 +59,7 @@ UnitSetLevel("PID_リュール", 7)
 ## UnitLearnJobSkill
 Provide the unit with the job skill for its currently equipped job, disregarding the unit's level
 
-### Argument(s):
+Argument(s):
 
 PID (`string`): PID of the target unit
 
