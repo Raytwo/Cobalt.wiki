@@ -1,0 +1,70 @@
+Cobalt adds support for these custom Lua functions.
+
+
+## CobaltNotice
+Displays a notification at the top of the screen similar to when new activities are available, but does not require a MSBT entry
+
+### Argument(s):
+Message (`string`): message to display in the notification
+
+Example:
+
+```
+-- Display a notice with the message "Cobalt now supports custom Lua commands!"
+CobaltNotice("Cobalt now supports custom Lua commands!")
+```
+
+## ItemGainSilent
+Adds an item in the inventory of a unit without displaying the popup (similar to FE Fates)
+
+### Argument(s):
+PID (`string`): PID of the receiving unit
+IID (`string`): IID of the item to give
+
+Example:
+```
+-- Silently add the Lollichop to Alear's inventory
+ItemGainSilent("PID_リュール", "IID_ロリポップ斧")
+```
+
+## UnitSetJob
+Displays a notification at the top of the screen similar to when new activities are available, but does not require a MSBT entry
+
+Argument(s):
+
+PID (`string`): PID of the target unit
+JID (`string`): JID of the job to set
+WeaponMask (`number`, optional): Flags to add weapon proficiencies to the Unit after the job change
+
+Example:
+```
+-- Turns Clanne into a Mage Knight that's proficient with swords
+UnitSetJob("PID_クラン", "JID_マージナイト", 2)
+```
+
+## UnitSetLevel
+Silently sets the level of the target unit, this change is cosmetic only and does not increase stats or unlock skills
+
+Argument(s):
+
+PID (`string`): PID of the target unit
+Level (`number`): Level to assign to the unit
+
+Example:
+```
+-- Set Alear's level to 7
+UnitSetLevel("PID_リュール", 7)
+```
+
+## UnitLearnJobSkill
+Provide the unit with the job skill for its currently equipped job, disregarding the unit's level
+
+### Argument(s):
+
+PID (`string`): PID of the target unit
+
+Example:
+```
+-- Alear will now learn their job skill regardless of their level
+UnitLearnJobSkill("PID_リュール")
+```
