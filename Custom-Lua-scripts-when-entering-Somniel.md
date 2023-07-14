@@ -25,5 +25,9 @@ function addUnits()
         UnitJoin( "PID_ラピス" )
 end
 ```
-
-
+or use 'UnitJoinSilent' instead of 'UnitJoin'
+```
+function addUnits()
+        UnitJoinSilent( "PID_スタルーク", "PID_シトリニカ", "PID_ラピス" )
+end
+```
