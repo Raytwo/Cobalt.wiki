@@ -5,8 +5,8 @@
   * [Quality-of-life tweaks](https://github.com/Raytwo/Cobalt/wiki/Quality-of-life-tweaks)
   * [Gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging)
   * [MSBT merging](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging)
+  * [Lua improvements and custom functions](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-functions)
   * [Custom Lua scripts when entering Somniel](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-scripts-when-entering-Somniel)
-  * [Custom Lua functions](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-functions)
 * Guides
    * Custom model bundles
       * [Importing and setting up a model](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)
