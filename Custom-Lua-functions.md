@@ -1,5 +1,8 @@
-Cobalt adds support for these custom Lua functions.
+# Improvements
+The `Log` script command will now output its argument to the terminal (assuming you play on emulator with guest logs enabled).
 
+# Custom Functions
+Cobalt adds support for these custom Lua functions.
 
 ## CobaltNotice
 Displays a notification at the top of the screen similar to when new activities are available, but does not require a MSBT entry
