@@ -10,3 +10,6 @@ Game files you should expect to be **unbundled** for a Cobalt mod in `.xml`:
 If any of the files listed above are bundled (eg. `Skill.xml.bundle` not `Skill.xml`), then the mod is not Cobalt compatible and will not merge with any mods that edits the same files.
 
 If game files are contained in a `romfs` folder, then the **mod is not Cobalt compatible**, since the game files are **bundled**. 
+
+## How do I make a mod Cobalt Compatible if its not? ##
+If a mod has any of the 10 files listed in the previous question bundled, then you can unbundle the files yourself. Two program you can use to unbundle the bundles: [EngageXml](https://github.com/AraragiHoozuki/EngageXml) and [UABEA](https://github.com/nesrak1/UABEA). 
