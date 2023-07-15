@@ -31,7 +31,7 @@ ItemGainSilent("PID_リュール", "IID_ロリポップ斧")
 ```
 
 ## UnitSetJob
-Displays a notification at the top of the screen similar to when new activities are available, but does not require a MSBT entry
+Set the job of the target unit, with an optional weapon proficiencies flag.
 
 #### Arguments
 
