@@ -31,7 +31,7 @@ ItemGainSilent("PID_リュール", "IID_ロリポップ斧")
 ```
 
 ## UnitSetJob
-Set the job of the target unit, with an optional weapon proficiencies flag.
+Sets the job of a unit without displaying the class change animation. Resets the level to 1
 
 #### Arguments
 
