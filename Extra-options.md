@@ -13,3 +13,10 @@ Skip the opening cutscene when starting the game. It currently does not skip it 
 #### Available options
 * On - Skip the opening
 * > Off - Play the opening
+
+### Rumble During Combat
+Rumbles your controller(s) during battles whenever there are hits or heals.
+
+#### Available options
+* On - Controllers will rumble
+* > Off - Controllers will not rumble
