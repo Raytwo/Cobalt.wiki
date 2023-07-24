@@ -2,7 +2,7 @@ Cobalt automatically adds new fields to the Settings menu during the game.
 
 Global settings are currently exposed there until building a brand new menu is possible, at which point they'll be moved to the title scene instead.
 
-![Screenshot of the settings menu with a new option showcased and set to On](https://github.com/Raytwo/Cobalt/assets/3914917/9e3e79fc-dd65-418e-b1eb-2b2128f1fe34)
+![Screenshot of the settings menu with a new option showcased and set to On](https://camo.githubusercontent.com/1a97046d7b3675512aee411ffa4f440fe39fa7ce619183237d5ec6af45f73174/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3334353637303238353034303638303938322f313133323638303338313333343832323931322f696d6167652e706e67)
 
 
 ## List
@@ -21,3 +21,12 @@ Rumbles your controller(s) during battles whenever there are hits or heals.
 #### Available options
 * On - Controllers will rumble
 * > Off - Controllers will not rumble
+
+### Mode
+Change your game mode (Casual, Classic, Phoenix).
+[Phoenix Mode](https://fireemblem.fandom.com/wiki/Phoenix_Mode) is restored from was left over in the code.
+
+#### Available options
+* Casual
+* Classic
+* Phoenix
