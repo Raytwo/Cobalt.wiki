@@ -49,4 +49,14 @@ Here's an example to replicate Corrin's bundle in your project:
 
 Please be aware that your directory hierarchy will be used to generate the output path of your bundle, so be accurate.
 
-Assuming you want to make a new prefab to mod the game, head to the [next part of the guide](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)!
+## Assigning an Address to FallbackError
+
+As a last step before proceeding, you'll want to make sure to assign an address to FallbackError which is why you had to install the ``Universal RP`` package.
+
+Navigate to the ``Packages`` directory in your project and find FallbackError.shader in ``Universal RP > Shaders > Utils``.
+
+![The shader in question](https://cdn.discordapp.com/attachments/345670285040680982/1133803604331995247/image.png)
+
+While selected, the Inspector (docked on the right) will display a greyed out ``Addressable`` textbox. Enable it with the checkbox, and set the field to ``Shaders/Utils/FallbackError.shader`` so that it gets bundled and depended on when building your project.
+
+This will become relevant in the next part of the guide which, assuming you want to make a new prefab to mod the game, will be found [in the following page](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)!
