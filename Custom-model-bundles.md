@@ -1,10 +1,6 @@
 So, you need to make a new model bundle and you don't know how. Not a problem.
 
-Keep in mind some installation and organizational steps are skipped for now to get the most interesting part of the guide out first.
-
-Everything has been performed on Unity ``2020.03.18f1``, the same version as Fire Emblem Engage, for compatibility reasons. To download it, go [here](https://unity.com/releases/editor/archive#download-archive-2020) and then scroll down to the `Unity 2020.3.18` section.
-
-This page will assume you have already installed the ``Addressables`` and ``Universal Render Pipeline`` packages in your project through the Package Manager.
+This page will assume you have gone through the [project setup](https://github.com/Raytwo/Cobalt/wiki/Setting-up-your-Unity-project)
 
 ## Changing your project settings
 
