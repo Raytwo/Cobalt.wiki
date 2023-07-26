@@ -58,11 +58,11 @@ Double click on your bundle, look at the Hierarchy (left dock) and make sure the
 
 ## Assigning game shaders to the materials
 
-[Here](https://cdn.discordapp.com/attachments/1065612171578462278/1123685325475164171/EngageShaders.unitypackage) is a link containing the CharaStandard and fallback shaders. (These were made Raytwo. If you need other shaders, for now you will need to learn to make them yourself. A guide to make them will be written later.) 
+#### Before proceeding
+You'll want to reproduce the shaders from the game in your project before taking on this step so they can be depended on.
+Please follow the [shader replication guide](https://github.com/Raytwo/Cobalt/wiki/Reproducing-a-shader-from-the-game) to achieve this before continuing.
 
-With Unity open, double-click on the package to install them. Then, make sure the shaders are marked as Addressable with the same path and address as in the game.
-
-Select one of the meshes in your bundle so you can see its components in the Inspector. By default, the Standard shader is assigned, so we'll need to change that.
+Once your shaders are ready, select one of the meshes in your bundle so you can see its components in the Inspector. By default, the Standard shader is assigned, so we'll need to change that.
 
 Look for the Shader you'd like to apply in your project (we'll use CharaStandard here) and drag it on the Shader dropdown of the material in the Inspector.
 Assuming you did it right, you should see the following:
