@@ -1,0 +1,29 @@
+# Preface
+Everything has been performed on Unity ``2020.03.18f1``, the same version as Fire Emblem Engage, for compatibility reasons. To download it, go [here](https://unity.com/releases/editor/archive#download-archive-2020) and then scroll down to the `Unity 2020.3.18` section. This guide will be written with the assumption that you have downloaded and installed it alongside Unity Hub.
+
+## Creating the project
+
+Start by opening up Unity Hub, which is the following:
+![Unity Hub](https://cdn.discordapp.com/attachments/345670285040680982/1133782145568096256/image.png)
+
+Select the ``New project`` button, then at the top of the popup window, select the version of the editor (should be ``2020.3.18f1``).  
+Navigate to the ``Core`` category on the left and pick ``3D`` in the list of template, then give your project a name of your choice.
+
+![New project](https://cdn.discordapp.com/attachments/345670285040680982/1133782885434933399/image.png)
+
+Upon confirmation, Unity will open and generate a default project based on your choices.
+
+## Installing the necessary packages
+Navigate to ``Window > Package Manager`` in the top menu. A popup window will open up with a list of default packages that came preinstalled with your project.  
+In the top left corner, you should observe a ``Packages: In Project`` dropdown. Click on it and pick ``Unity Registry`` instead.
+
+Scroll through the list for the ``Addressables`` and ``Universal RP`` packages, click on them, and in the bottom right corner, click ``Install``.
+
+![Screenshot of the Package Manager](https://cdn.discordapp.com/attachments/345670285040680982/1133784597797273670/image.png)
+
+## Preparing your project for Addressables
+Navigate to ``Window > Asset Management > Addressables > Groups`` to get a new window to show up. Feel free to dock it at the bottom near Project and Console, as you will use it often.
+
+Click on the ``Create Addressables Settings`` button to get started then right click on the new ``Default Local Group`` and rename it to ``fe``.
+
+![Renamed group](https://cdn.discordapp.com/attachments/345670285040680982/1133787214493524098/image.png)
