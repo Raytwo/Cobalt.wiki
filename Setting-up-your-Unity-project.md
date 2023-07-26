@@ -48,3 +48,5 @@ Here's an example to replicate Corrin's bundle in your project:
 ![Folder hierarchy for Cor0AF](https://cdn.discordapp.com/attachments/345670285040680982/1133790907636916234/image.png)
 
 Please be aware that your directory hierarchy will be used to generate the output path of your bundle, so be accurate.
+
+Assuming you want to make a new prefab to mod the game, head to the [next part of the guide](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)!
