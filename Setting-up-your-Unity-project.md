@@ -27,3 +27,24 @@ Navigate to ``Window > Asset Management > Addressables > Groups`` to get a new w
 Click on the ``Create Addressables Settings`` button to get started then right click on the new ``Default Local Group`` and rename it to ``fe``.
 
 ![Renamed group](https://cdn.discordapp.com/attachments/345670285040680982/1133787214493524098/image.png)
+
+In the ``Inspector`` (docked to the right by default) are the properties of your Addressable Asset Group. Look for the ``Advanced Options`` collapsed menu and click on the arrow to expand it.
+
+Change the following options:
+* Bundle Mode: Pack Together -> Pack Separately
+* Bundle Naming Mode: Append Hash to Filename -> Filename
+
+## Preparing the directory hierarchy
+
+Back to the Project window (docked to the bottom), you should see your project's hierarchy on the left.  
+Right click on ``Assets`` followed by ``Create > Folder`` and make a new folder called ``Share``. Repeat the process on your new folder but this time call it ``Addressables``.
+
+![Folder hierarchy](https://cdn.discordapp.com/attachments/345670285040680982/1133790478672859276/image.png)
+
+Going from here, you can reproduce the hierarchy of the game's ``Switch`` directory for any file you want to replace/create for modding!
+
+Here's an example to replicate Corrin's bundle in your project:
+
+![Folder hierarchy for Cor0AF](https://cdn.discordapp.com/attachments/345670285040680982/1133790907636916234/image.png)
+
+Please be aware that your directory hierarchy will be used to generate the output path of your bundle, so be accurate.
