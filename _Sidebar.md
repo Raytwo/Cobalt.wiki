@@ -10,5 +10,5 @@
 * Guides
    * Custom model bundles
       * [Setting up your Unity project](https://github.com/Raytwo/Cobalt/wiki/Setting-up-your-Unity-project)
-      * [Importing and setting up a model](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)
+      * [Custom model bundles](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)
       * [Making your bundle compatible](https://github.com/Raytwo/Cobalt/wiki/Editing-bundles-for-compatibility)
