@@ -1,3 +1,5 @@
+* Troubleshooting
+  * [Frequently Asked Questions](https://github.com/Raytwo/Cobalt/wiki/Frequently-Asked-Questions)
 * Features
   * [Mods](https://github.com/Raytwo/Cobalt/wiki/Mods)
   * [Extra options](https://github.com/Raytwo/Cobalt/wiki/Extra-options)
