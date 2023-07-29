@@ -1,6 +1,25 @@
 Assuming you managed to generate your own bundle with Unity, some steps need to be taken to make them compatible with Fire Emblem Engage.
 I won't be holding your hand much here, as it mostly relies on your knowledge of bundle editing and so, only the necessary steps to take will be documented.
 
+# New method
+Please note that this method is still in development and might not be perfect yet.
+
+You'll need:
+* [Bundle tools](https://cdn.discordapp.com/attachments/1065612171578462278/1134846164362068039/release.zip)
+
+## Fixing dependencies
+Run the tool using your terminal of choice (cmd.exe for example) and pass the ``fix`` command, followed by the directory where you'd like to output the fixed files.
+
+Example:
+``bundle_tools.exe fix ./out/``
+
+After loading for a tiny bit, you will be prompted for a ``settings.json`` file. Pick the one from your Unity project which should be located in ``PROJECTNAME_Data/StreamingAssets/aa/``.
+
+Note: If you are getting an error here, it most likely means you used an old Unity project that was shared around. Rename the ``Switch`` directory to ``StandaloneWindows64`` and try again.
+
+Provided you did everything right, your patched files will be located in the output directory of you choice, ready to be loaded by the game.
+
+# Old method (for archive purpose)
 You'll need:
 * [UABE](https://github.com/SeriousCache/UABE)
 * [UABEA](https://github.com/nesrak1/UABEA)
