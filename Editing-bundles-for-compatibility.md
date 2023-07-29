@@ -15,6 +15,8 @@ Example:
 
 After loading for a tiny bit, you will be prompted for a ``settings.json`` file. Pick the one from your Unity project which should be located in ``PROJECTNAME_Data/StreamingAssets/aa/``.
 
+![image](https://cdn.discordapp.com/attachments/345670285040680982/1134864370489372802/image.png)
+
 Note: If you are getting an error here, it most likely means you used an old Unity project that was shared around. Rename the ``Switch`` directory to ``StandaloneWindows64`` and try again.
 
 Provided you did everything right, your patched files will be located in the output directory of you choice, ready to be loaded by the game.
