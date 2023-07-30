@@ -1,6 +1,6 @@
 XML files from the ``gamedata`` directory can be automatically merged at runtime provided they are in the correct directory.
 
-Patch files are nothing more than a decompressed XML from the bundle with your modifications applied to them.
+Patch files are nothing more than a decompressed XML from the bundle with your modifications applied to them. _(Basically just the same xml files you find in the bundles but outside of it, if that wasn't clear)_
 This should make for easy porting to this system.  
 
 ![Screenshot of the patches directory in a mod](https://github.com/Raytwo/Cobalt/assets/3914917/053781df-1dd9-453b-9f94-00d5f3e2c70a)
