@@ -6,11 +6,11 @@ Not all gamedata files are supported yet, so check if the files your mod uses ar
 
 Cobalt reads the same XML files that are contained in the game's bundle files. This should make for easy porting to this system - all you need to do is to extract the XML file from the bundle.
 
-The XML files should be placed in the `patches` directory in the root of your mod folder, for example, ``sd:/engage/mods/my amazing mode/patches``.
+The XML files should then be placed in the `patches` directory in the root of your mod folder, for example, ``sd:/engage/mods/my amazing mode/patches``. Note the capitalization here - for now, they should have the exact same capitalization as listed [here](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging#list).
 
 ![Screenshot of the patches directory in a mod](https://github.com/Raytwo/Cobalt/assets/3914917/053781df-1dd9-453b-9f94-00d5f3e2c70a)
 
-When the game is booted up, Cobalt will automatically merge the different XML files across the various mods in the `mods` directory.
+Then, when the game is booted up, Cobalt will automatically merge the different XML files across the various mods in the `mods` directory.
 
 If you wish to see or debug how the patches are being merged, create a directory called ``engage_patches`` at the root of you SD before booting the game. After booting it, check the directory to see how the patches were merged.
 
