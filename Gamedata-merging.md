@@ -1,11 +1,16 @@
-XML files from the ``gamedata`` directory can be automatically merged at runtime provided they are in the correct directory.
+When users have multiple mods installed, it's inevitable that some mods may end up changing the same files. Instead of having to make compatibility packs with popular mods or asking the user to resolve these conflicts, you can rely on Cobalt to help merge your mods for you.
 
-Patch files are nothing more than a decompressed XML from the bundle with your modifications applied to them. _(Basically just the same xml files you find in the bundles but outside of it, if that wasn't clear)_
-This should make for easy porting to this system.  
+### Setting up the files
+
+Cobalt reads the same XML files that are contained in the game's bundle files. This should make for easy porting to this system - all you need to do is to extract the XML file from the bundle.
+
+The XML files should be placed in the `patches` directory in the root of your mod folder, for example, ``sd:/engage/mods/my amazing mode/patches``.
 
 ![Screenshot of the patches directory in a mod](https://github.com/Raytwo/Cobalt/assets/3914917/053781df-1dd9-453b-9f94-00d5f3e2c70a)
 
-If you wish to see/debug how the patches are applies, create a directory called ``engage_patches`` at the root of you SD before booting the game.
+When the game is booted up, Cobalt will automatically merge the different XML files across the various mods in the `mods` directory.
+
+If you wish to see or debug how the patches are being merged, create a directory called ``engage_patches`` at the root of you SD before booting the game. After booting it, check the directory to see how the patches were merged.
 
 ``Note 1``: This feature is in need of extensive testing and will most likely have a few bugs here and there.  
 Keep that in mind and open an [issue](https://github.com/Raytwo/Cobalt/issues) with a **complete** mod to reproduce the problem.
@@ -14,7 +19,7 @@ Keep that in mind and open an [issue](https://github.com/Raytwo/Cobalt/issues) w
 Make sure to delete your XML bundles when publishing mods if you update to this system.
 
 ## List
-Here is a list of the currently supported gamedata files and sheets
+Here is the list of the currently supported gamedata files and sheets:
 
 * Person
 * Skill
@@ -29,3 +34,5 @@ Here is a list of the currently supported gamedata files and sheets
 * AssetTable
 * Animal
 * Calculator
+
+Unsupported files should continue to be bundled as Data.
