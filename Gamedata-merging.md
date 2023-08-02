@@ -1,4 +1,4 @@
-When users have multiple mods installed, it's inevitable that some mods may end up changing the same files. However, with Cobalt, you won't need to make compatibility packs with popular mods or ask the user to resolve these conflicts! Cobalt can automatically merge your mods for you; just follow the steps in this guide.
+When users have multiple mods installed, it's inevitable that some mods may end up changing the same files. Usually, this would require you to have to make compatibility packs with other mods. However, if you follow the steps in this guide, Cobalt can automatically merge your mods for you!
 
 Note that not all gamedata files are supported yet, so check which files your mod uses are [supported](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging#list). Unsupported files will need to remain bundled as [file replacement Data](https://github.com/Raytwo/Cobalt/wiki/Mods#file-replacement).
 
