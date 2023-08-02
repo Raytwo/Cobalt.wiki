@@ -1,12 +1,12 @@
-When users have multiple mods installed, it's inevitable that some mods may end up changing the same files. Instead of having to make compatibility packs with popular mods or asking the user to resolve these conflicts, you can rely on Cobalt to help merge your mods for you.
+When users have multiple mods installed, it's inevitable that some mods may end up changing the same files. However, with Cobalt, you won't need to make compatibility packs with popular mods or ask the user to resolve these conflicts! Cobalt can automatically merge your mods for you, just follow the steps listed on this page.
 
-Not all gamedata files are supported yet, so check if the files your mod uses are [supported](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging#list). Unsupported files will need to remain bundled as [file replacement Data](https://github.com/Raytwo/Cobalt/wiki/Mods#file-replacement).
+Note that not all gamedata files are supported yet, so check which files your mod uses are [supported](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging#list). Unsupported files will need to remain bundled as [file replacement Data](https://github.com/Raytwo/Cobalt/wiki/Mods#file-replacement).
 
 ### Setting up the files
 
-Cobalt reads the same XML files that are contained in the game's bundle files. This should make for easy porting to this system - all you need to do is to extract the XML file from the bundle.
+Cobalt reads the same XML files that are contained in the game's bundle files. This should make for easy porting to this system - all you need to do is to extract the XML file from the bundle. 
 
-The XML files should then be placed in the `patches` directory in the root of your mod folder, for example, ``sd:/engage/mods/my amazing mode/patches``. Note the capitalization here - for now, they should have the exact same capitalization as listed [here](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging#list).
+The extracted XML files should then be placed in the `patches` directory in the root of your mod folder, for example, ``sd:/engage/mods/my amazing mode/patches``. Note the capitalization here - for now, they must have the exact same capitalization as listed [here](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging#list).
 
 ![Screenshot of the patches directory in a mod](https://github.com/Raytwo/Cobalt/assets/3914917/053781df-1dd9-453b-9f94-00d5f3e2c70a)
 
