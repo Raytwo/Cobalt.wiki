@@ -1,5 +1,7 @@
 When users have multiple mods installed, it's inevitable that some mods may end up changing the same files. Instead of having to make compatibility packs with popular mods or asking the user to resolve these conflicts, you can rely on Cobalt to help merge your mods for you.
 
+Not all gamedata files are supported yet, so check if the files your mod uses are [supported](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging#list). Unsupported files will need to remain bundled as [file replacement Data](https://github.com/Raytwo/Cobalt/wiki/Mods#file-replacement).
+
 ### Setting up the files
 
 Cobalt reads the same XML files that are contained in the game's bundle files. This should make for easy porting to this system - all you need to do is to extract the XML file from the bundle.
@@ -18,7 +20,7 @@ Keep that in mind and open an [issue](https://github.com/Raytwo/Cobalt/issues) w
 ``Note 2``: If you have a XML bundle in your `romfs` or in any of the mods you use, this will be used as the file to apply the patches on.  
 Make sure to delete your XML bundles when publishing mods if you update to this system.
 
-## List
+## Supported Gamedata Files
 Here is the list of the currently supported gamedata files and sheets:
 
 * Person
@@ -34,5 +36,3 @@ Here is the list of the currently supported gamedata files and sheets:
 * AssetTable
 * Animal
 * Calculator
-
-Unsupported files should continue to be bundled as Data.
