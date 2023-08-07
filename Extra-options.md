@@ -19,8 +19,29 @@ Skip the opening cutscene when starting the game. It currently does not skip it 
 Rumbles your controller(s) during battles whenever there are hits or heals.
 
 #### Available options
-* On - Controllers will rumble
-* > Off - Controllers will not rumble
+* > On - Controllers will rumble
+* Off - Controllers will not rumble
+
+### Combat Pop-ups
+Show damage numbers and "Break", "Miss", etc. during combat.
+
+#### Available options
+* On - Pop-ups shown
+* > Off - Pop-ups hidden
+
+### Combat UI
+Show UI during zoomed-in combat.
+
+#### Available options
+* On - UI Shown
+* > Off - UI Hidden (Good for showcasing custom models!)
+
+### Rumble During Ring/Bracelet Polishing
+Rumbles your controller(s) during ring/bracelet polishing
+
+#### Available options
+* > On - Controllers will rumble
+* Off - Controllers will not rumble
 
 ### Mode
 Change your game mode (Casual, Classic, Phoenix).
