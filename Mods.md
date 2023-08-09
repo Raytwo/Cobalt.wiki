@@ -7,6 +7,10 @@ Example: ``sd:/engage/mods/my amazing mod/``
 ## File replacement
 You can reproduce the hierarchy of the romfs (``/Data/StreamingAssets/...``) inside of your mod folder to replace files in the game while keeping them separate from other mods.
 
+Example: 
+``sdcard/engage/mods/MarmotTamer/romfs/Data/StreamingAssets/...`` Would attempt to replace anything in the game with anything inside.
+``sdcard/engage/mods/MarmotTamer/Data/StreamingAssets/...`` Would add anything inside to the catalog of the game to be used as a new asset.
+
 Note: There is currently no form of conflict management, so if multiple mods replace the same file, the last one being loaded will prevail.
 
 ## Toggling
