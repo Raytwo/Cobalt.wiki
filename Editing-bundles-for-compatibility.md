@@ -24,6 +24,8 @@ Note: If you are getting an error here, it most likely means you used an old Uni
 
 Provided you did everything right, your patched files will be located in the output directory of your choice, ready to be loaded by the game.
 
+**(WARNING for older Cobalt version users)**: Model bundles must go in a folder in ``engage/mods/YourMod`` not in the old atmosphere mods folder like before.
+
 # Old method (for archive purpose)
 You'll need:
 * [UABE](https://github.com/SeriousCache/UABE)
