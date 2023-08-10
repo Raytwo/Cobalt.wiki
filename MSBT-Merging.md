@@ -3,7 +3,7 @@ Place your **unbundled** MSBT file(s) in `/patches/msbt/` by following the same 
 
 
 
-(the MSBT file names are sensitive and must strictly be named similarly to how the game's MSBT bundles are)
+(the MSBT file names are case sensitive and must strictly be named the exact same way as the game's MSBT bundles are)
 
 ![msbtmergingClarity](https://github.com/Raytwo/Cobalt/assets/98361228/e7afdfdc-56fa-4358-bff3-949d2059af2c)
 
