@@ -5,7 +5,7 @@ I won't be holding your hand much here, as it mostly relies on your knowledge of
 Please note that this method is still in development and might not be perfect yet.
 
 You'll need:
-* [Bundle tools](https://cdn.discordapp.com/attachments/1065612171578462278/1134846164362068039/release.zip)
+* [Bundle tools](https://cdn.discordapp.com/attachments/1078157305918537758/1139274345672355860/bundle_tools.exe)
 
 ## Fixing dependencies
 Run the tool using your terminal of choice (cmd.exe for example) and pass the ``fix`` command, followed by the directory where you'd like to output the fixed files.
@@ -14,9 +14,6 @@ Example:
 ``bundle_tools.exe fix ./out/``
 
 After loading for a tiny bit, you will be prompted for a ``settings.json`` file. Pick the one from your Unity project, which should be located in ``PROJECTNAME_Data/StreamingAssets/aa/``.
-
-Make sure to put your terminal in CMD, for example mine is in my desktop, so it would be ``cd C:\Users\[Your PC's User]\OneDrive\Desktop\toolr2\``.
-Then, ``bundle_tools.exe fix "C:\Users\[Your PC's User]\OneDrive\Desktop\toolr2\Output Folder"``
 
 ![image](https://cdn.discordapp.com/attachments/345670285040680982/1134864370489372802/image.png)
 
