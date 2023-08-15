@@ -1,6 +1,8 @@
 Cobalt allows for new supports to be defined in a new gamedata file made specifically for this purpose.
 
-This file can not be bundled (it does not exist in the game), will be read the same way as a [patched XML](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging) and goes at ``patches/xml/Support.xml`` in your Cobalt mod.
+This file _cannot_ be bundled (as it does not exist in the base game). 
+
+It will be read the same way as a [patched XML](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging) and should be placed at ``patches/xml/Support.xml`` in your Cobalt mod.
 
 Here is an example of how the XML should look:
 ```xml
@@ -30,7 +32,7 @@ The following entries consist of ``Pid`` for which unit to support and ExpType f
 
 Notes:
 * You still need to add the units to ``Reliance.xml`` for the game to consider the supports as present
-* Definining the support in only one direction is acceptable.
+* Defining the support in only one direction is acceptable.
 * The groups in ``Support.xml`` will be processed in the same order as ``Reliance.xml``.
 * This means the ``ExpType`` for the unit defined first in ``Reliance.xml`` will prevail over the other unit if the support is defined in both directions.  
 In the example, Lumera and Eve would use ``ExpType 1`` because Lumera is defined before Eve in ``Reliance.xml``
