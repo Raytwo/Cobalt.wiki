@@ -1,5 +1,5 @@
 Cobalt comes bundled with a self-updater that checks for new releases on Github when you reach the title scene.  
-This check is only performed on consoles (no emulator support) connected to the Internet.
+This check is only performed when connected to the Internet.
 
 ## About the freeze on the title scene
 You may experience a short to long freeze while the check is being performed depending on the speed of your internet. This is because the web requests are being made at the moment you reach the menu.
