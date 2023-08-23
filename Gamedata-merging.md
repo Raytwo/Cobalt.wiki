@@ -38,3 +38,5 @@ Here is the list of the currently supported gamedata files and sheets:
 * AssetTable
 * Animal
 * Calculator
+* Cook
+* Achieve
