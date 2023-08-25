@@ -40,3 +40,4 @@ Here is the list of the currently supported gamedata files and sheets:
 * Calculator
 * Cook
 * Achieve
+* Reliance
