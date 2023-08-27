@@ -14,9 +14,15 @@ Scroll down to the "Optimization" group, and make sure to uncheck ``Optimize Mes
 
 Import your rigged FBX in your Unity project by dragging it in the Assets directory.
 
-Select your new asset, set the ``Optimize Mesh`` dropbox to ``Nothing`` and uncheck the ``Convert Units`` box in the inspector on the right. When you're done, click on the ``Apply`` button at the bottom to confirm the changes.
+Select your new asset, set the ``Optimize Mesh`` dropbox to ``Nothing`` and uncheck the ``Convert Units`` box in the inspector on the right. 
 
 ![Screenshot of the Inspector with the changes applies](https://cdn.discordapp.com/attachments/345670285040680982/1122885461283721256/image.png)
+
+Next, navigate to the ``Materials`` tab and change the ``Location`` option to ``Use External Materials (Legacy)``. A ``Naming`` dropdown should show up, which you'll set to ``From Model's Material``.
+
+![Example of how to unlock materials for editing](https://github.com/Raytwo/Cobalt/assets/3914917/fc9830fa-c118-4276-8bcc-b8e7f64763b1)
+
+When you're done, click on the ``Apply`` button at the bottom to confirm the changes.
 
 ## Making it a bundle
 
@@ -72,11 +78,6 @@ Assuming you did it right, you should see the following:
 You can now display the properties of the Shader by clicking on the > symbol on the right of the dropdown, and assign textures and colors accordingly.  Because there is currently no way to preview the material, refer to the materials of existing bundles for examples of values.
 
 ![Example of a material with some textures set](https://cdn.discordapp.com/attachments/345670285040680982/1122898403731439676/image.png)
-
-If your Material is grayed out and you can't change its shader, select your asset, go to ``Edit Import Settings > Materials`` and change the ``Location`` option to ``Use External Materials (Legacy)``
-
-![Example of how to unlock materials for editing](https://github.com/Raytwo/Cobalt/assets/3914917/fc9830fa-c118-4276-8bcc-b8e7f64763b1)
-
 
 ## Generating the files
 
