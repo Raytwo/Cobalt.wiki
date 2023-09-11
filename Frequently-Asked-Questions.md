@@ -11,8 +11,11 @@ If any of the files listed above are bundled (eg. `Skill.xml.bundle` not `Skill.
 
 If game files are contained in a `romfs` folder, then the **mod is not Cobalt compatible**, since the game files are **bundled**. 
 
-## How do I make a mod Cobalt Compatible if its not? ##
+## How do I make a mod Cobalt Compatible if it's not? ##
 
+If your mod is for 2.0.0, you can try using the tool at https://github.com/DivineDragonFanClub/cobalt-migrator
+
+## How do I make a mod Cobalt Compatible if it's not? (Manual Steps) ##
 ![image](https://github.com/Raytwo/Cobalt/assets/138998174/da7b494a-6458-4fa5-86a0-5610cc154cae)
 
 
