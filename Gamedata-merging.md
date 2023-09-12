@@ -12,6 +12,9 @@ The extracted XML files should then be placed in the `patches` directory in the 
 
 Then, when the game is booted up, Cobalt will automatically merge the different XML files across the various mods in the `mods` directory.
 
+### Automated migration (experimental)
+If your mod is set up as a romfs-only mod, you can try migrating it automatically with [this](https://github.com/DivineDragonFanClub/cobalt-migrator/releases/tag/0.0.1) tool.
+
 ### Debugging and Issues
 
 If you wish to see or debug how the patches are being merged, create a directory called ``engage_patches`` at the root of you SD before booting the game. After booting it, check the directory to see how the patches were merged.
