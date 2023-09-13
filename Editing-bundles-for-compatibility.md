@@ -5,7 +5,8 @@ I won't be holding your hand much here, as it mostly relies on your knowledge of
 Please note that this method is still in development and might not be perfect yet.
 
 You'll need:
-* [Bundle tools v0.2.3](https://cdn.discordapp.com/attachments/785273624109645865/1146547807797383289/bundle_tools.exe)
+* [Bundle tools v0.2.3 (Windows)](https://cdn.discordapp.com/attachments/785273624109645865/1146547807797383289/bundle_tools.exe)
+* [Bundle tools v0.2.3 (Apple Silicon)](https://cdn.discordapp.com/attachments/1065367882290176060/1151567863157620816/bundle_tools)
 
 ## Fixing dependencies
 Run the tool using your terminal of choice (cmd.exe for example) and pass the ``fix`` command, followed by the directory where you'd like to output the fixed files.
