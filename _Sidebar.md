@@ -6,6 +6,7 @@
   * [Updater](https://github.com/Raytwo/Cobalt/wiki/Updater)
   * [Quality-of-life tweaks](https://github.com/Raytwo/Cobalt/wiki/Quality-of-life-tweaks)
   * [Gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging)
+  * [Custom sprites](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites)
   * [MSBT merging](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging)
   * [Additional supports](https://github.com/Raytwo/Cobalt/wiki/Additional-supports)
   * [Lua improvements and custom functions](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-functions)
