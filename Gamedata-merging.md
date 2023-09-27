@@ -37,7 +37,7 @@ Examples:
 <Param Condition="BBB" Bid="AAAA" /> <!-- this patch will merge incorrectly -->
 <!-- Example 2 -->
 <Param Bid="AAAA"
-     Condition /> <!-- this will crash cobalt -->
+     Condition=“BBB” /> <!-- this will crash cobalt -->
 ```
 
 ### Supported Gamedata Files
