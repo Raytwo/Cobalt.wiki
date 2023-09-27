@@ -25,6 +25,21 @@ Keep that in mind and open an [issue](https://github.com/Raytwo/Cobalt/issues) w
 ``Note 2``: If you have a XML bundle in your `romfs` or in any of the mods you use, this will be used as the file to apply the patches on.  
 Make sure to delete your XML bundles when publishing mods if you update to this system.
 
+### Merging guidelines
+
+- Make sure the xml attributes stay in the same as they do in the original everywhere.
+- Each XML-Tag must be on one line  
+Examples:  
+```xml
+<!-- original -->
+<Param Bid="AAAA" Condition="BBB" /> 
+<!-- Example 1 -->
+<Param Condition="BBB" Bid="AAAA" /> <!-- this patch will merge incorrectly -->
+<!-- Example 2 -->
+<Param Condition="BBB"
+    Bid="AAAA" /> <!-- this will crash cobalt -->
+```
+
 ### Supported Gamedata Files
 Here is the list of the currently supported gamedata files and sheets:
 
