@@ -16,6 +16,7 @@ Then, when the game is booted up, Cobalt will automatically merge the different 
 
 - Make sure the xml attributes stay in the same order as they do in the original everywhere.
 - Each XML-Tag must be on one line and one must not span across multiple lines
+
 Examples:  
 ```xml
 <!-- original -->
