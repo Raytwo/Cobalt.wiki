@@ -1,9 +1,8 @@
 Cobalt automatically adds new fields to the Settings menu during the game.  
 
-Global settings are currently exposed there until building a brand new menu is possible, at which point they'll be moved to the title scene instead.
+Open the settings in game, then choose "Cobalt Settings" at the bottom of the menu to access this new page.
 
-![Screenshot of the settings menu with a new option showcased and set to On](https://camo.githubusercontent.com/1a97046d7b3675512aee411ffa4f440fe39fa7ce619183237d5ec6af45f73174/68747470733a2f2f63646e2e646973636f72646170702e636f6d2f6174746163686d656e74732f3334353637303238353034303638303938322f313133323638303338313333343832323931322f696d6167652e706e67)
-
+![Screenshot of the settings menu with a new options](https://github.com/Raytwo/Cobalt/assets/3914917/6584d59d-e8ef-477f-b36a-b8c468273467)
 
 ## List
 Here is a list of the currently available settings and a description of what they do. Default values are highlighted.
