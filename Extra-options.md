@@ -54,6 +54,6 @@ Change your game mode (Casual, Classic, Phoenix).
 ### Support Outfit
 Choose the outfit that characters will wear during support cutscenes.
 
-### Available options
+#### Available options
 * > Battle
 * Default
