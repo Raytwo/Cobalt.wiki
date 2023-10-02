@@ -17,5 +17,7 @@
       * [Setting up your Unity project](https://github.com/Raytwo/Cobalt/wiki/Setting-up-your-Unity-project)
       * [Custom model bundles](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)
       * [Making your bundle compatible](https://github.com/Raytwo/Cobalt/wiki/Editing-bundles-for-compatibility)
+   * Spring Bones (physics)
+      * Soon:tm:
    * Appendix
       * [Reproducing a shader from the game](https://github.com/Raytwo/Cobalt/wiki/Reproducing-a-shader-from-the-game)
