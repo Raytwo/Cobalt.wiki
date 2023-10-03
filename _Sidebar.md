@@ -18,6 +18,6 @@
       * [Custom model bundles](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)
       * [Making your bundle compatible](https://github.com/Raytwo/Cobalt/wiki/Editing-bundles-for-compatibility)
    * Spring Bones (physics)
-      * Soon:tm:
+      * [Adding physics to your bundle (WIP)](https://github.com/Raytwo/Cobalt/wiki/Spring-bones)
    * Appendix
       * [Reproducing a shader from the game](https://github.com/Raytwo/Cobalt/wiki/Reproducing-a-shader-from-the-game)
