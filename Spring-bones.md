@@ -108,8 +108,65 @@ After the pivot is created you can drag and drop it to the Pivot Node property f
 
 **Collision Radius** - Collision radius determines the size of the collision node for a spring bone. Even if colliders are not created a bone can still collide with the ground, so this value needs to be set. 0.05 is a good radius for a reasonable collision sphere.
 
-**Enable** - This checkbox doesn't seem to affect any springbone behavior. Even if it is unchecked a springbone will still function
+**Enable** - This checkbox doesn't seem to affect any spring bone behavior. Even if it is unchecked a spring bone will still function
 
-# Adding Spring Job Managers
+# Adding Spring Job Managers to the prefab hierarchy
+Spring bones in Fire Emblem Engage are handled by a Spring Bone Job Manager that is added on a root bone above the spring bones in the hierarchy.
+
+![image](https://github.com/Raytwo/Cobalt/assets/146791546/3e8c1b12-5ccd-498f-85af-858cc1094421)
+
+![image](https://github.com/Raytwo/Cobalt/assets/146791546/c0d87154-73b7-4fad-92f8-a286b8478a24)
+
+The job manager controls several attributes that apply to all of the spring bones that it manages.
+
+## Adding Spring Job Managers
+A spring job manager can be added with the add component button in the inspector or with the create/update manager button from the spring bone window
+The manager should be added on a root bone above the spring bones in the hierarchy.
+
+## Spring Job Manager Properties
+All attributes of the manager will default to 0, so they need to be updated for the manager to function.
+
+### Populating the list of spring bone attributes
+The list of spring bones under the manager will initially be blank. Details can be populated automatically from the child bones using the Update Spring Bone List button
+
+**Important Note - any property of the spring job manager needs to be changed so that spring bone data will save after updating automatically**
+
+![image](https://github.com/Raytwo/Cobalt/assets/146791546/6a3b421c-bfcf-49dd-b1e5-d1b28f6050ba)
+
+![image](https://github.com/Raytwo/Cobalt/assets/146791546/de50ac39-b2bb-433e-b38f-f1f5eda4bc9b)
+
+![image](https://github.com/Raytwo/Cobalt/assets/146791546/6f441e4a-aa80-49ac-9802-8bf0923f1679)
+
+In case any of the properties of the child spring bones are changed you will need to use the Update spring bone list button each time and ensure that you change any property (toggling one of the checkboxes on and off) so that the update saves
+
+### Setting up the spring job manager properties
+The list of properties under the spring job manager before the sorted bones table are properties that will affect all bones under the job manager
+
+![image](https://github.com/Raytwo/Cobalt/assets/146791546/d748f685-9ae8-4a32-a7b7-358cbdce33cf)
+
+**Simulation Frame Rate** - This property controls the framerate of the spring bone simulation. A spring bone will calculate its position this many times per second. This value is set to 60 in most vanilla bundles even though Engage targets a framerate of 30. The game most likely has a script that controls physics framerate based on LOD so this setting may not matter.
+
+**Dynamic Ratio** - This property amplifies or reduces the overall force values applied on the child bones. A value of 1 is the default setting - Higher values can result in jerky movement, but can be used for to make a spring bone move quickly.
+
+**Gravity** - The gravity property controls persistent force on the spring bone to simulate the effect of gravity. It usually has a value of Y -10, but different values can be used. For example, engage outfits have cloth bits that float upward, these use a positive Y value for gravity.
+
+**Bounce** - This setting controls bounce-back force on a spring bone. Most vanilla bundles use a value of 0, but this setting does work in Engage, and can be used when setting up bouncy physics such as bust physics
+
+**Friction** - Friction controls damping for spring bone movement. A low friction results in a spring bone which stays in motion for a longer time and inverse for high friction.
+
+**Time** - Set this value to 0. Most likely this is a container that the game uses during runtime, so the setting in Unity shouldn't matter, but it defaults to 0 anyways so best to leave it be.
+
+### Wind forces
+Engage simulates wind independently for each spring job manager and it's controlled by several properties
+
+**Wind Disabled** - disables wind for all bones under the manager
+
+**Wind influence** - modifies the overall influence of wind on the spring bones. 1 is the suggested value
+
+**Wind Power** - controls what direction - and how far - wind will move the spring bones. For cloth a value of X 30 Y 1 Z 1 is consistent with vanilla outfits, but clothes with special physics such as engage outfits will have different values.
+
+**Wind dir** - controls rotation of the wind. Vanilla outfits usually use x 0.3
+
+**Distance Rate** the rate at which the wind will blow - lower values result in consistent wind that blows at full power continually while higher values will blow sporadically at low wind power. A value of X 30 will result in a sway between 0 and maximum distance and is consistent with vanilla outfits.
 
 **WIP**
