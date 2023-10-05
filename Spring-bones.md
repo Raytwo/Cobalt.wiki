@@ -110,6 +110,6 @@ After the pivot is created you can drag and drop it to the Pivot Node property f
 
 **Enable** - This checkbox doesn't seem to affect any springbone behavior. Even if it is unchecked a springbone will still function
 
-#Adding Spring Job Managers
+# Adding Spring Job Managers
 
 **WIP**
