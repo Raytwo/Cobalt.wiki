@@ -1,5 +1,8 @@
 Cobalt uses the plain text MSBT format defined by [astra-msbt](https://github.com/thane98/astra-msbt).
 
+## Breaking changes to this feature
+Previously, this feature used `.msbt` binary files and not `.txt` (see [deprecation announcement](https://github.com/Raytwo/Cobalt/discussions/33)). If you have a Cobalt mod currently using `.msbt` files, you can use [this](https://github.com/DivineDragonFanClub/cobalt-migrator/releases/tag/0.0.6) experimental tool to help with the migration to `.txt`.
+
 ## How to
 Use [astra-msbt](https://github.com/thane98/astra-msbt) to dump MSBT bundles into plain text for editing. You can also make your own `.txt` files as long as they follow the proper format, which is depicted in the example below.
 
