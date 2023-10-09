@@ -1,0 +1,5 @@
+Cobalt have a feature to reload mod data without having to restart the game.
+
+To use, it go to Options -> Cobalt on the title scene
+
+![image](https://github.com/Raytwo/Cobalt/assets/3914917/72feb9c7-b8c6-462d-b46b-16ff1510f453)
