@@ -1,4 +1,4 @@
-Cobalt have a feature to reload mod data without having to restart the game.
+Cobalt has a feature that lets you reload mod data without needing to restart the game.
 
 To use, it go to Options -> Cobalt on the title scene
 
