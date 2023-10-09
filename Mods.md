@@ -30,7 +30,7 @@ Managing your mods directly from the game is eventually planned, but not a prior
 
 ## Merging
 (Some) XML files from the ``fe_assets_gamedata`` directory can be merged for you at runtime provided you place them in the right directory.  
-Patches go in ``./patches/xml/`` (Prior to Cobalt v0.9.0, they used to be in ``./patches/``) relative to your mod's root directory, be unbundled and have a ``.xml`` extension.
+Patches go in ``./patches/xml/`` relative to your mod's root directory, should be unbundled, and have an ``.xml`` extension.
 
 If you need more explanations, check the [gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging) page!
 
