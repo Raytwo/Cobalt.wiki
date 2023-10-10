@@ -75,7 +75,7 @@ UnitLearnJobSkill("PID_リュール")
 ## ItemGift
 Opens a window listing all the items received as part of a reward
 
-#### Arguments:
+#### Argument(s):
 
 - reward_id (`string`): ID of the reward group to gift the player with.
 - message_id (`string`): MSBT label of the message to display in the window
