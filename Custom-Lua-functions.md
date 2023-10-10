@@ -8,7 +8,7 @@ Cobalt adds support for these custom Lua functions.
 Displays a notification at the top of the screen similar to when new activities are available, but does not require a MSBT entry
 
 #### Argument
-Message (`string`): message to display in the notification
+- Message (`string`): message to display in the notification
 
 #### Example
 
@@ -21,8 +21,8 @@ CobaltNotice("Cobalt now supports custom Lua commands!")
 Adds an item in the inventory of a unit without displaying the popup (similar to FE Fates)
 
 #### Arguments
-PID (`string`): PID of the receiving unit
-IID (`string`): IID of the item to give
+- PID (`string`): PID of the receiving unit
+- IID (`string`): IID of the item to give
 
 #### Example
 ```
@@ -35,9 +35,9 @@ Sets the job of a unit without displaying the class change animation. Resets the
 
 #### Arguments
 
-PID (`string`): PID of the target unit
-JID (`string`): JID of the job to set
-WeaponMask (`number`, optional): Flags to add weapon proficiencies to the Unit after the job change
+- PID (`string`): PID of the target unit
+- JID (`string`): JID of the job to set
+- WeaponMask (`number`, optional): Flags to add weapon proficiencies to the Unit after the job change
 
 #### Example
 ```
@@ -50,8 +50,8 @@ Silently sets the level of the target unit, this change is cosmetic only and doe
 
 #### Arguments
 
-PID (`string`): PID of the target unit
-Level (`number`): Level to assign to the unit
+- PID (`string`): PID of the target unit
+- Level (`number`): Level to assign to the unit
 
 #### Example
 ```
@@ -70,4 +70,27 @@ PID (`string`): PID of the target unit
 ```
 -- Alear will now learn their job skill regardless of their level
 UnitLearnJobSkill("PID_リュール")
+```
+
+## ItemGift
+Opens a window listing all the items received as part of a reward
+
+#### Arguments:
+
+- reward_id (`string`): ID of the reward group to gift the player with.
+- message_id (`string`): MSBT label of the message to display in the window
+
+#### Example:
+```
+-- Gift the rewards for wave 3 of the Season Pass.
+ItemGift("Patch3特典", "")
+```
+
+## MenuItemShopShow / MenuWeaponShopShow / MenuRefineShopShow
+Opens the respective shop menu
+
+#### Example:
+```
+-- Open the item shop menu
+MenuItemShopShow()
 ```
