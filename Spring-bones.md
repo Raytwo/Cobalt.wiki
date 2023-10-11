@@ -106,6 +106,8 @@ After the pivot is created you can drag and drop it to the Pivot Node property f
 
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/b1dc4dc7-5ca5-48e4-a7ae-d0b2dffc48d0)
 
+**Important note for FEE models** - If you're using a bone chain from an FEE model that already has pivots you should delete the original pivot bones and create new ones, because the FBX import/export process may modify the bone axis settings of the pivot nodes
+
 **Collision Radius** - Collision radius determines the size of the collision node for a spring bone. Even if colliders are not created a bone can still collide with the ground, so this value needs to be set. 0.05 is a good radius for a reasonable collision sphere.
 
 **Enable** - This checkbox doesn't seem to affect any spring bone behavior. Even if it is unchecked a spring bone will still function
@@ -169,4 +171,40 @@ Engage simulates wind independently for each spring job manager and it's control
 
 **Distance Rate** the rate at which the wind will blow - lower values result in consistent wind that blows at full power continually while higher values will blow sporadically at low wind power. A value of X 30 will result in a sway between 0 and maximum distance and is consistent with vanilla outfits.
 
-**WIP**
+**Automatic Reset** - These settings control whether the bones will return to their original positions, counteracting wind influence. This setting is required for bones to sway with the wind. Reset distance and angle affect how deformed the bones can still be when resetting position. A setting of 1 for distance and 60 for angle are typically used
+
+### Job Properties - Important note for bone chains
+This section contains details for the spring bones under the job manager most details are automatically populated without issue, so these fields may not need to be modified.
+
+If a job manager has a chain of connected bones the parent index and pivot index attributes need to be modified
+
+![image](https://github.com/Raytwo/Cobalt/assets/146791546/1b31a344-21fe-4fac-9b16-4200215a3b31)
+
+All bones will default to -1, but they will need to be manually set to match the element number of their parent in the sorted bone list.
+For example, in the below list of bones Ribbon_R_002_DR is a child or Ribbon_R_001_DR, so the parent index and pivot index needs to be manually set to 1 (the element number for Ribbon_R_001_DR in the sorted bone list)
+
+![image](https://github.com/Raytwo/Cobalt/assets/146791546/1e57ce50-862b-442c-bde1-0d53d7c52bc5)
+
+# Troubleshooting
+In case of issues or strange behavior with your physics bones there are several troubleshooting methods to consider
+## Check for empty children
+If you're getting errors in the console the script may have added a child node under a spring bone that was later deleted. This results in an empty row in the valid children property for that bone, but this property is not visible in the inspector by default
+To resolve this issue first click the checkbox to show the original inspector
+
+![image](https://github.com/Raytwo/Cobalt/assets/146791546/502cbc9d-a6ab-42da-afc8-27c2602e71b6)
+
+This will append an unformatted list of properties which does contain the valid children property. If you have an empty row in this property table remove it with the minus button
+
+![image](https://github.com/Raytwo/Cobalt/assets/146791546/0bdaf396-2bb9-4563-8dd2-3bde5b67dc0d)
+
+## Confirm pivot bone rotation and position with gizmos
+If spring bones are behaving erratically there may be issues with the rotation of the pivot bones. To diagnose the issue you can click on the spring bone in the hierarchy view and check the placement of the gizmo in the scene view
+
+![image](https://github.com/Raytwo/Cobalt/assets/146791546/3c2d1bfa-ef62-4574-a0a3-f4b84f0dba7f)
+
+The location of the pivot should be the same as the spring bone, but the rotation will differ.
+The proper rotation of a pivot node will align the x positive axis with the y negative axis of the spring bone. This means that the red arrow of the gizmo for the pivot node will be the opposite direction of the green arrow of the gizmo for the parent node.
+
+## Ensure the root of the hierarchy is not scaled
+If you aren't seeing physics in game in spite of properly set up spring bones there may be an issue with the scale of the prefab in Unity.
+If the root node of a prefab has a scale other than 1 then the spring bone scripts will create pivot nodes which are also scaled and physics will not work properly. You can confirm this is an issue if the pivot nodes created by the script have a scale other than 1. To fix this issue check the root node of the prefab and set all of the scale values to 1, then delete and re-create the pivot nodes for all of the spring bones.
