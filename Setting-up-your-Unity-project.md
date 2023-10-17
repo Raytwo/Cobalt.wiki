@@ -1,5 +1,7 @@
 # Preface
-Everything has been performed on Unity ``2020.03.18f1``, the same version as Fire Emblem Engage, for compatibility reasons. To download it, go [here](https://unity.com/releases/editor/archive#download-archive-2020) and then scroll down to the `Unity 2020.3.18` section. This guide will be written with the assumption that you have downloaded and installed it alongside Unity Hub.
+For compatibility reasons, you must use Unity ``2020.03.18f1``, which is the version of Unity that Fire Emblem Engage uses. 
+
+To download it, go [here](https://unity.com/releases/editor/archive#download-archive-2020) and then scroll down to the `Unity 2020.3.18` section. This guide is written with the assumption that you have downloaded and installed the editor, alongside Unity Hub.
 
 ## Creating the project
 
