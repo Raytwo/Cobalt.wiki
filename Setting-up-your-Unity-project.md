@@ -40,6 +40,7 @@ In the ``Inspector`` (docked to the right by default) are the properties of your
 Change the following options:
 * Bundle Mode: Pack Together -> Pack Separately
 * Bundle Naming Mode: Append Hash to Filename -> Filename
+
 (These changes will be saved automatically.)
 
 ## Preparing the directory hierarchy
