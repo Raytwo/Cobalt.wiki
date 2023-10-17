@@ -6,7 +6,7 @@ This page will assume you have gone through the [project setup](https://github.c
 
 Before importing your model, open the Player settings by selecting ``Edit > Project Settings`` at the top of Unity's window. Then pick the ``Player`` category on the left.
 
-Scroll down to the "Optimization" group, and make sure to uncheck ``Optimize Mesh Data``.
+Click on `Other Settings` to open that section, and then scroll down to the "Optimization" group. Make sure that ``Optimize Mesh Data`` is unchecked.
 
 ![Screenshot with Optimize Mesh Data being highlighted in blue and unchecked](https://cdn.discordapp.com/attachments/345670285040680982/1122886717842669620/image.png)
 
