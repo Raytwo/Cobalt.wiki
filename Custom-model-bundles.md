@@ -14,7 +14,9 @@ Click on `Other Settings` to open that section, and then scroll down to the "Opt
 
 Import your rigged FBX in your Unity project by dragging it in the Assets directory.
 
-Select your new asset, set the ``Optimize Mesh`` dropbox to ``Nothing`` and uncheck the ``Convert Units`` box in the inspector on the right. 
+Select your new asset, and it should open in the Inspector tab. Set the ``Optimize Mesh`` dropbox to ``Nothing`` and uncheck the ``Convert Units`` box in the inspector on the right. 
+
+When you're done, click the ``Apply`` button (if you don't see it, you may need to scroll down in the Inspector).
 
 ![Screenshot of the Inspector with the changes applies](https://cdn.discordapp.com/attachments/345670285040680982/1122885461283721256/image.png)
 
