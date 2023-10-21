@@ -29,4 +29,8 @@ Now scroll down to the end of the file until you see a line starting with "FallB
 
 In our case, `CharaStandard` falls back on the FallbackError shader in case of error, so we'll indicate that by changing the line to refer to its internal name: ``Fallback "Hidden/Universal Render Pipeline/FallbackError"``
 
-Save your file and voila! It can now be used by materials in your project. Make sure to mark your file as Addressable so it isn't bundled with your models!
+To finish it all off:
+1. Make sure to mark your file as Addressable so it isn't bundled with your models! 
+2. Update the Addressable path as well. For `CharaStandard`, it should be `CustomRP/Shaders/Chara/CharaStandard.shader`
+
+Save your file and voila! It can now be used by materials in your project. 
