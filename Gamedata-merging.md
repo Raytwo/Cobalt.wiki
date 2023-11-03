@@ -9,21 +9,6 @@ The extracted XML files should then be placed in the `patches` directory in the 
 
 Then, when the game is booted up, Cobalt will automatically merge the different XML files across the various mods in the `mods` directory.
 
-### Patch formatting guidelines
-- Make sure the xml attributes stay in the same order as they do in the original everywhere.
-- Each XML-Tag must be on one line and one must not span across multiple lines
-
-Examples:  
-```xml
-<!-- original -->
-<Param Bid="AAAA" Condition="BBB" /> 
-<!-- Example 1 -->
-<Param Condition="BBB" Bid="AAAA" /> <!-- this patch will merge incorrectly -->
-<!-- Example 2 -->
-<Param Bid="AAAA"
-     Condition=“BBB” /> <!-- this will crash cobalt -->
-```
-
 ### Automated migration to Cobalt (experimental)
 If your mod is set up as a romfs-only mod, you can try migrating it automatically with [this](https://github.com/DivineDragonFanClub/cobalt-migrator) tool.
 
