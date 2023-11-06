@@ -6,6 +6,7 @@
   * [Updater](https://github.com/Raytwo/Cobalt/wiki/Updater)
   * [Quality-of-life tweaks](https://github.com/Raytwo/Cobalt/wiki/Quality-of-life-tweaks)
   * [Gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging)
+  * [Lua unbundling](https://github.com/Raytwo/Cobalt/wiki/Unbundled-lua-files)
   * [MSBT merging](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging)
   * [Game data reload](https://github.com/Raytwo/Cobalt/wiki/Game-data-reload)
   * [Additional supports](https://github.com/Raytwo/Cobalt/wiki/Additional-supports)
