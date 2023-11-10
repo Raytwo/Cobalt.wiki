@@ -21,13 +21,15 @@ CobaltNotice("Cobalt now supports custom Lua commands!")
 Adds an item in the inventory of a unit without displaying the popup (similar to FE Fates)
 
 #### Arguments
-- PID (`string`): PID of the receiving unit
+- PID (`string`): PID of the receiving unit. provide ``nil`` if you want to send to convoy instead.
 - IID (`string`): IID of the item to give
 
 #### Example
 ```
 -- Silently add the Lollichop to Alear's inventory
 ItemGainSilent("PID_リュール", "IID_ロリポップ斧")
+-- Silently add the Lollichop to the convoy
+ItemGainSilent(nil, "IID_ロリポップ斧")
 ```
 
 ## UnitSetJob
