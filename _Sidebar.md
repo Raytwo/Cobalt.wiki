@@ -3,6 +3,7 @@
   * [Managing your mods](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods)
   * [Quality-of-life tweaks](https://github.com/Raytwo/Cobalt/wiki/Quality-of-life-tweaks)
   * [Extra options](https://github.com/Raytwo/Cobalt/wiki/Extra-options)
+  * [Localization](https://github.com/Raytwo/Cobalt/wiki/Localization)
 * Troubleshooting
   * [FAQ](https://github.com/Raytwo/Cobalt/wiki/Frequently-Asked-Questions)
 * Features for modders
@@ -16,7 +17,6 @@
   * [Custom sprites](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites)
   * [Lua improvements and custom functions](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-functions)
   * [Custom Lua scripts when entering Somniel](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-scripts-when-entering-Somniel)
-  * [Localization](https://github.com/Raytwo/Cobalt/wiki/Localization)
 * Guides
    * Custom model bundles
       * [Setting up your Unity project](https://github.com/Raytwo/Cobalt/wiki/Setting-up-your-Unity-project)
