@@ -6,7 +6,7 @@
   * [Multiple languages](https://github.com/Raytwo/Cobalt/wiki/Multiple-languages)
 * Troubleshooting
   * [FAQ](https://github.com/Raytwo/Cobalt/wiki/Frequently-Asked-Questions)
-* Features for modders
+* Modding features
   * [Mods](https://github.com/Raytwo/Cobalt/wiki/Mods)
   * [Updater](https://github.com/Raytwo/Cobalt/wiki/Updater)
   * [Gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging)
