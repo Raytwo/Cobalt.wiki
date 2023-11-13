@@ -19,7 +19,7 @@ There are two ways to install a Cobalt mod.
 ### Actually, what does it mean for a mod to be a Cobalt mod?
 Usually, the mod author will include a note if a mod is meant for Cobalt.
 
-A Cobalt mod is a folder which can contain a `Data` folder and a `patches` folder. Cobalt will then read from these folders to load the mod.
+A Cobalt mod is a folder which can contain a `Data` folder and/or a `patches` folder. Cobalt will then read from these folders to load the mod.
 
 ### The mod I want to use doesn't say it's for Cobalt - is there anything I can do?
 If the mod is for Fire Emblem Engage 2.0.0, and the mod folder contains a `romfs` folder, you may be able to convert it into a Cobalt mod with [this](https://github.com/DivineDragonFanClub/cobalt-migrator) tool.
