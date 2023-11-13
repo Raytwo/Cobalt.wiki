@@ -6,7 +6,7 @@ Mods go on the SD card in the ``sd:/engage/mods/`` directory.
 Each mod requires either a directory or zip file with a unique name.
 
 > [!Note]  
-> Directory mods must contain the ``/Data`` and ``/patches`` directories.
+> Directory mods must contain the ``/Data`` and/or ``/patches`` directories.
 
 > [!Note]  
 > Zipped mods must contain the root of the mod (the ``/Data`` and ``/patches`` directories) and will **NOT** load if they have a parent directory.
