@@ -3,7 +3,7 @@
   * [Managing your mods](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods)
 * Troubleshooting
   * [FAQ](https://github.com/Raytwo/Cobalt/wiki/Frequently-Asked-Questions)
-* Features
+* Features for modders
   * [Mods](https://github.com/Raytwo/Cobalt/wiki/Mods)
   * [Extra options](https://github.com/Raytwo/Cobalt/wiki/Extra-options)
   * [Updater](https://github.com/Raytwo/Cobalt/wiki/Updater)
