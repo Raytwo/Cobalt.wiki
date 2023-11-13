@@ -17,7 +17,7 @@ If all you see is the game's version (2.0.0), then you did not install Cobalt pr
 Make sure your game is properly updated to 2.0.0 and update it if not. On console, press Plus (+) on the game icon from the main menu, and look under the name in the top-left of the window.
 
 ## My game is updated to 2.0.0, but I immediately crash on boot.
-Make sure you [installed Cobalt properly](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2/_edit#did-you-properly-install-cobalt) and did not forget any of the ``cache.lut``, ``subsdk9`` or ``main.npdm`` files provided in the [latest release](https://github.com/Raytwo/Cobalt/releases/latest).
+Make sure you [installed Cobalt properly](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-properly-install-cobalt) and did not forget any of the ``cache.lut``, ``subsdk9`` or ``main.npdm`` files provided in the [latest release](https://github.com/Raytwo/Cobalt/releases/latest).
 
 
 ## The game crashes when I try to load a save file.
@@ -33,7 +33,7 @@ If the message does not seem to tell you what the problem is, take a screen capt
 ## Process of elimination
 Consider what you've done since the last time the game ran properly (if it did):
 #### Did you add new mods?
-[Disable](https://github.com/Raytwo/Cobalt/wiki/Mods#toggling) them **one by one** until you manage to isolate which mod causes the issue. Once you did, follow [the next steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2/_edit#i-isolated-a-problematic-mod-what-should-i-do)!
+[Disable](https://github.com/Raytwo/Cobalt/wiki/Mods#toggling) them **one by one** until you manage to isolate which mod causes the issue. Once you did, follow [the next steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#i-isolated-a-problematic-mod-what-should-i-do)!
 #### Did you update Cobalt (manually or through the [updater](https://github.com/Raytwo/Cobalt/wiki/Updater))?
 * If you did NOT change ANYTHING in your mods after updating, make sure to thoroughly read the [Cobalt changelogs](https://github.com/Raytwo/Cobalt/releases) to see if there was a change in Cobalt. Maybe the mod needs updating!
 * If you DID change something in your mods after updating, either revert the change and confirm if things still work, or follow the ``Did you add new mods?`` step above.
@@ -44,8 +44,8 @@ As with most things, [process of elimination](https://github.com/Raytwo/Cobalt/w
   * Consider reading comments on the page where you downloaded it from and see if someone else ran into the same issue.  
   * Deprecated mods mean they haven't been updated in a long time and are most likely not compatible with version 2.0.0 of the game. Discard it, or ask the author to update it!
   * If you REALLY want to use the mod despite that, read the [following instructions](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#the-mod-im-using-is-not-compatible-with-cobalt-anymore-what-can-i-do).
-* Did you update Cobalt recently and your (previously working) mod behaves incorrectly? Follow the [appropriate steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2/_edit#did-you-update-cobalt-manually-or-through-the-updater).
-* Did you add new mod(s) since the last time the mod was functional? Follow the [appropriate steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2/_edit#did-you-add-new-mods).
+* Did you update Cobalt recently and your (previously working) mod behaves incorrectly? Follow the [appropriate steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-update-cobalt-manually-or-through-the-updater).
+* Did you add new mod(s) since the last time the mod was functional? Follow the [appropriate steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-add-new-mods).
 
 ## Some elements such as items, jobs, characters are suddenly missing text!
 First, [isolate](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-add-new-mods) which mod causes the issue.
