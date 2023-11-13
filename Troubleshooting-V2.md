@@ -36,6 +36,7 @@ As with most things, [process of elimination](https://github.com/Raytwo/Cobalt/w
 * Did the mod ever work properly for you? Is the mod "old" or marked as ``Deprecated``?  
   * Consider reading comments on the page where you downloaded it from and see if someone else ran into the same issue.  
   * Deprecated mods mean they haven't been updated in a long time and are most likely not compatible with version 2.0.0 of the game. Discard it, or ask the author to update it!
+  * If you REALLY want to use the mod despite that, read the [following instructions](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#the-mod-im-using-is-not-compatible-with-cobalt-anymore-what-can-i-do).
 * Did you update Cobalt recently and your (previously working) mod behaves incorrectly? Follow the [appropriate steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2/_edit#did-you-update-cobalt-manually-or-through-the-updater).
 * Did you add new mod(s) since the last time the mod was functional? Follow the [appropriate steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2/_edit#did-you-add-new-mods).
 
@@ -45,3 +46,19 @@ First, [isolate](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-yo
 Mods making use of ``.msbt`` patches are now [deprecated](https://github.com/Raytwo/Cobalt/discussions/33) and have to be updated, so make sure to use the latest version of it and let the author know if you are!
 * Check if the mod contains files with the ``.bundle`` extension in the ``Data/StreamingAssets/aa/Switch/fe_assets_message`` sub-directory.  
 This mod is very outdated and in dire need of an update to play well with other mods
+
+## The mod I'm using is not compatible with Cobalt anymore, what can I do?
+* Discard it, if you don't consider it essential.
+* Let the author know, and don't expect a reply.
+* Once you've lost all hope of getting a reply and assuming the mod was made for Engage 2.0.0, consider using [cobalt-migrator](https://github.com/DivineDragonFanClub/cobalt-migrator).
+* Update or remake it yourself! Modding Engage is very approachable even for beginners and resources on Cobalt's features are available on this Wiki.
+
+## I read the page very carefully, tried everything as best I could to no avail.
+
+> [!IMPORTANT]
+> Make sure to have a link to the mod ready, and a zip with your ``engage/mods`` directory to make it simpler for everybody.
+
+You've done your best and saved us some time to help you more effectively! Here's what you can do:
+* Head over to the [Discord server](https://discord.gg/aP6xWBvCtQ) to ask questions directly (make sure to have a link to the mod at the ready, and let people know what you've already tried)
+* Leave a message in the [Discussions](https://github.com/Raytwo/Cobalt/discussions/categories/issues) tab if you do not mind waiting a bit for us to notice. Make sure to provide as much information as you possibly can so we don't need to go through an interrogation to get to the issue.
+* If you are CERTAIN that the issue comes from Cobalt, please consider [opening an issue](https://github.com/Raytwo/Cobalt/issues/new/choose) and thoroughly fill the form.
