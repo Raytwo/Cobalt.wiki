@@ -2,7 +2,7 @@
   * Installing Cobalt
   * [Managing your mods](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods)
   * [Quality-of-life tweaks](https://github.com/Raytwo/Cobalt/wiki/Quality-of-life-tweaks)
-  * [New game settings](https://github.com/Raytwo/Cobalt/wiki/Extra-options)
+  * [New game settings](https://github.com/Raytwo/Cobalt/wiki/New-game-settings)
   * [Multiple languages](https://github.com/Raytwo/Cobalt/wiki/Multiple-languages)
 * Troubleshooting
   * [FAQ](https://github.com/Raytwo/Cobalt/wiki/Frequently-Asked-Questions)
