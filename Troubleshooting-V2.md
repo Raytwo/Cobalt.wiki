@@ -9,12 +9,39 @@ Fear not! With a bit of patience and using the process of elimination, it is act
 
 Now, take a deep breath and think about the situation and what could cause it.
 
-### Did you properly install Cobalt?
+## Did you properly install Cobalt?
 Assuming the game can boot up to the title screen, check in the bottom-right corner if you can see the Cobalt version number.  
 If all you see is the game's version (2.0.0), then you did not install Cobalt properly. Please [try again](https://github.com/Raytwo/Cobalt#installation-and-usage)!
 
-### The game crashes as soon as I open it.
+## The game crashes as soon as I open it.
 Make sure your game is properly updated to 2.0.0 and update it if not. On console, press Plus (+) on the game icon from the main menu, and look under the name in the top-left of the window.
 
-### My game is updated to 2.0.0, but I immediately crash on boot.
+## My game is updated to 2.0.0, but I immediately crash on boot.
 Make sure you [installed Cobalt properly](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2/_edit#did-you-properly-install-cobalt) and did not forget any of the ``cache.lut``, ``subsdk9`` or ``main.npdm`` files provided in the [latest release](https://github.com/Raytwo/Cobalt/releases/latest).
+
+## I get a "Cobalt has panicked" message.
+Make sure to press on the Details button and read the message displayed. Most of the time, a clear explanation is provided for why Cobalt panicked.  
+If the message does not seem to tell you what the problem is, take a screen capture or photo of the error message and consider reporting it in the [Discussions](https://github.com/Raytwo/Cobalt/discussions/categories/issues) page.
+
+## Process of elimination
+Consider what you've done since the last time the game ran properly (if it did):
+#### Did you add new mods?
+[Disable](https://github.com/Raytwo/Cobalt/wiki/Mods#toggling) them **one by one** until you manage to isolate which mod causes the issue. Once you did, follow [the next steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2/_edit#i-isolated-a-problematic-mod-what-should-i-do)!
+#### Did you update Cobalt (manually or through the [updater](https://github.com/Raytwo/Cobalt/wiki/Updater))?
+* If you did NOT change ANYTHING in your mods after updating, make sure to thoroughly read the [Cobalt changelogs](https://github.com/Raytwo/Cobalt/releases) to see if there was a change in Cobalt. Maybe the mod needs updating!
+* If you DID change something in your mods after updating, either revert the change and confirm if things still work, or follow the ``Did you add new mods?`` step above.
+
+## I isolated a problematic mod, what should I do?
+As with most things, [process of elimination](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#process-of-elimination) is key.
+* Did the mod ever work properly for you? Is the mod "old" or marked as ``Deprecated``?  
+  * Consider reading comments on the page where you downloaded it from and see if someone else ran into the same issue.  
+  * Deprecated mods mean they haven't been updated in a long time and are most likely not compatible with version 2.0.0 of the game. Discard it, or ask the author to update it!
+* Did you update Cobalt recently and your (previously working) mod behaves incorrectly? Follow the [appropriate steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2/_edit#did-you-update-cobalt-manually-or-through-the-updater).
+* Did you add new mod(s) since the last time the mod was functional? Follow the [appropriate steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2/_edit#did-you-add-new-mods).
+
+## Some elements such as items, jobs, characters are suddenly missing text!
+First, [isolate](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-add-new-mods) which mod causes the issue.
+* Check if the mod contains files with the ``.msbt`` extension in the ``patches/msbt/`` sub-directory.  
+Mods making use of ``.msbt`` patches are now [deprecated](https://github.com/Raytwo/Cobalt/discussions/33) and have to be updated, so make sure to use the latest version of it and let the author know if you are!
+* Check if the mod contains files with the ``.bundle`` extension in the ``Data/StreamingAssets/aa/Switch/fe_assets_message`` sub-directory.  
+This mod is very outdated and in dire need of an update to play well with other mods
