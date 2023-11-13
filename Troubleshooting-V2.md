@@ -5,7 +5,7 @@ Fear not! With a bit of patience and using the process of elimination, it is act
 > Do not rush through the process and be patient. Most issues can be figured out just by checking a few things.  
 > Try not to seek help by reaching out to mod authors, Cobalt developers or in Discord servers before trying to figure out the issue yourself.
 >
-> People are be more cooperative if you show that you've done your research first and might consider you a [Help Vampire](https://slash7.com/2006/12/22/vampires/) and ignore you.
+> People are more cooperative if you show that you've done your research first and might consider you a [Help Vampire](https://slash7.com/2006/12/22/vampires/) and ignore you.
 
 Now, take a deep breath and think about the situation and what could cause it.
 
