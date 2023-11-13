@@ -1,7 +1,6 @@
-# Preface
-For compatibility reasons, you must use Unity ``2020.03.18f1``, which is the version that Fire Emblem Engage uses. 
-
-To download it, go [here](https://unity.com/releases/editor/archive#download-archive-2020) and then scroll down to the `Unity 2020.3.18` section. This guide is written with the assumption that you have downloaded and installed the editor, alongside Unity Hub.
+> [!NOTE]  
+> For compatibility reasons, you must use Unity ``2020.03.18f1``, which is the version that Fire Emblem Engage uses. 
+> To download it, go [here](https://unity.com/releases/editor/archive#download-archive-2020) and then scroll down to the `Unity 2020.3.18` section. This guide is written with the assumption that you have downloaded and installed the editor, alongside Unity Hub.
 
 ## Creating the project
 
@@ -37,11 +36,11 @@ Click on the ``Create Addressables Settings`` button to get started, then right 
 
 In the ``Inspector`` (docked to the right by default) are the properties of your Addressable Asset Group. Look for the ``Advanced Options`` collapsed menu and click on the arrow to expand it.
 
-Change the following options:
-* Bundle Mode: Pack Together -> Pack Separately
-* Bundle Naming Mode: Append Hash to Filename -> Filename
-
-(These changes will be saved automatically.)
+> [!IMPORTANT]  
+> Change the following options:
+> * Bundle Mode: Pack Together -> Pack Separately
+> * Bundle Naming Mode: Append Hash to Filename -> Filename
+> (These changes will be saved automatically.)
 
 ## Preparing the directory hierarchy
 
@@ -56,7 +55,8 @@ Here's an example to replicate Corrin's bundle in your project:
 
 ![Folder hierarchy for Cor0AF](https://cdn.discordapp.com/attachments/345670285040680982/1133790907636916234/image.png)
 
-Please be aware that your directory hierarchy will be used to generate the output path of your bundle, so be accurate.
+> [!IMPORTANT]  
+> Your directory hierarchy will be used to generate the output path of your bundle, so be accurate.
 
 ## Assigning an Address to FallbackError
 
