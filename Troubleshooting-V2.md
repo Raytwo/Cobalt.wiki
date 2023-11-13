@@ -7,3 +7,8 @@ Fear not! With a bit of patience and using the process of elimination, it is act
 >
 > People are be more cooperative if you show that you've done your research first and might consider you a [Help Vampire](https://slash7.com/2006/12/22/vampires/) and ignore you.
 
+Now, take a deep breath and think about the situation and what could cause it.
+
+### Did you properly install Cobalt?
+Assuming the game can boot up to the title screen, check in the bottom-right corner if you can see the Cobalt version number.  
+If all you see is the game's version (2.0.0), then you did not install Cobalt properly. Please [try again](https://github.com/Raytwo/Cobalt#installation-and-usage)!
