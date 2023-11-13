@@ -6,7 +6,7 @@
   * [New game settings](https://github.com/Raytwo/Cobalt/wiki/New-game-settings)
   * [Multiple languages](https://github.com/Raytwo/Cobalt/wiki/Multiple-languages)
 * Troubleshooting
-  * [Debugging your modpack](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2)
+  * [Debugging your modpack](https://github.com/Raytwo/Cobalt/wiki/Debugging-your-modpack)
   * [FAQ](https://github.com/Raytwo/Cobalt/wiki/Frequently-Asked-Questions)
 * Modding features
   * [Mods](https://github.com/Raytwo/Cobalt/wiki/Mods)
