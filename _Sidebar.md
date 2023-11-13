@@ -1,5 +1,6 @@
 * Introduction
   * Installing Cobalt
+  * [Updating Cobalt](https://github.com/Raytwo/Cobalt/wiki/Updater)
   * [Managing your mods](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods)
   * [Quality-of-life tweaks](https://github.com/Raytwo/Cobalt/wiki/Quality-of-life-tweaks)
   * [New game settings](https://github.com/Raytwo/Cobalt/wiki/New-game-settings)
@@ -8,7 +9,6 @@
   * [FAQ](https://github.com/Raytwo/Cobalt/wiki/Frequently-Asked-Questions)
 * Modding features
   * [Mods](https://github.com/Raytwo/Cobalt/wiki/Mods)
-  * [Updater](https://github.com/Raytwo/Cobalt/wiki/Updater)
   * [Gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging)
   * [Lua unbundling](https://github.com/Raytwo/Cobalt/wiki/Unbundled-lua-files)
   * [MSBT merging](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging)
