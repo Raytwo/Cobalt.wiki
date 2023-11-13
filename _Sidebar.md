@@ -1,3 +1,6 @@
+* Introduction
+  * Installing Cobalt
+  * Managing your mods
 * Troubleshooting
   * [FAQ](https://github.com/Raytwo/Cobalt/wiki/Frequently-Asked-Questions)
 * Features
