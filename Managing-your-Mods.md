@@ -1,3 +1,4 @@
+## Location
 Mods go on the SD card in the ``sd:/engage/mods/`` directory. Note that if you are using a emulator, you'll have to use their own ``sdcard`` directory for this purpose.
 
 Each mod requires either a directory or ``.zip`` file with a unique name.
