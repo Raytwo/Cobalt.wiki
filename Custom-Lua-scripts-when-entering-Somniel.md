@@ -1,11 +1,13 @@
 Cobalt can load `.lua` files at the root of your mod and execute them when entering the Somniel (more specifically, when `MapOpening` is executed).
 
-These files need to be unbundled, and the filename of your script will be used to call the function (Example: `mymod.lua` will call function `mymod()` in your script).
+> [!IMPORTANT]  
+> These files need to be unbundled, and the filename of your script will be used to call the function (Example: `mymod.lua` will call function `mymod()` in your script). The function HAS to be present, with the same capitalization.
 
-* The function HAS to be present, with the same capitalization.
-* `Include(`) and `Log` and all that stuff are functional and can be used as normal.
-* Separate functions in the file being called by your main function are allowed.
-* Try to come up with a unique name, as conflicts are not allowed/handled. *Make sure to pick a unique name* that has low risks of conflict with other mods, because the Lua system won't support two functions with the same name.
+> [!WARNING]  
+> Try to come up with a unique name, as conflicts with other mods are not allowed/handled. *Make sure to pick a unique name* that has low risks of conflict with other mods, because the Lua system won't support two functions with the same name.
+
+`Include(`) and `Log` and all that stuff are functional and can be used as normal.
+Separate functions in the file being called by your main function are allowed.
 
 The script should only have functions it uses (no duplicating the original script, this is _not_ a file swap), with the function to be called having the same name as your file.
 
