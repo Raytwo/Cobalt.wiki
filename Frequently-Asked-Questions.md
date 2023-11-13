@@ -1,13 +1,11 @@
 ## Cobalt Compatibility/Why isn't this mod working with the others?
 Cobalt compatible mods have game data files and message files unbundled in `[Mod Name]/patches/xml/` and `[Mod Name]/patches/msbt/`. This means the mod has a `Person.xml` instead of a `person.xml.bundle` or `accessories.bytes`instead of `accessories.bytes.bundle`. This allows Cobalt to be able to merge multiple mods at once, without you having to manually merging the files.
 
-However, not all game files in a Cobalt compatible mod are unbundled. If the mod edits game scripts or dispos files, they will be left bundled as `*.txt.bundle` in `fe_assets_scripts` and `*.xml.bundle` in `fe_assets_gamedata/dispos` respectively. 
+However, not all game files in a Cobalt compatible mod are unbundled. 
 
-Game files you should expect to be **unbundled** for a Cobalt mod in `.xml`: 
+Game files you should expect to be **bundled** for a Cobalt mod: anything that's not in ``Data/StreamingAssets/aa/Switch/fe_assets_gamedata``.
 
-> Person, Skill, Item, God, AnimSet, Params, Chapter, AssetTable, Animal, Calculator, Achieve
-
-If any of the files listed above are bundled (eg. `Skill.xml.bundle` not `Skill.xml`), then the mod is not Cobalt compatible and will not merge with any mods that edits the same files.
+If any of the files in the directory listed above are bundled (eg. `skill.xml.bundle`), then the mod is not Cobalt compatible and will not merge with any mods that edits the same files.
 
 If game files are contained in a `romfs` folder, then the **mod is not Cobalt compatible**, since the game files are **bundled**. 
 
