@@ -19,3 +19,11 @@ Incorrect:
 * ``sd:/engage/My Amazing Mod/``
 * ``sd:/engage/mods/My Amazing Mod/My Amazing Mod/``
 * ``sd:/engage/mods/MyMod.zip`` with a directory containing ``/Data`` and/or ``/patches`` directory at the root
+
+## Toggling
+Mods can be prevented from loading by appending a ``.``(period) at the start of their name.  
+
+> [!NOTE]  
+> Managing your mods directly from the game is planned, but not a priority.
+
+![Screenshot representing the inside of a mod directory](https://cdn.discordapp.com/attachments/1067839641203527700/1112121459377197128/image.png)
