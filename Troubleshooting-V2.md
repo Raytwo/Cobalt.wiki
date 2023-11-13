@@ -19,6 +19,13 @@ Make sure your game is properly updated to 2.0.0 and update it if not. On consol
 ## My game is updated to 2.0.0, but I immediately crash on boot.
 Make sure you [installed Cobalt properly](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2/_edit#did-you-properly-install-cobalt) and did not forget any of the ``cache.lut``, ``subsdk9`` or ``main.npdm`` files provided in the [latest release](https://github.com/Raytwo/Cobalt/releases/latest).
 
+
+## The game crashes when I try to load a save file.
+Did you install new mod(s) recently? If so, follow [these steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-add-new-mods).  
+
+If you still crash with every mod disabled, it means you previously saved the game with the [Unit Limit Expansion](https://gamebanana.com/mods/437790) and/or [Skill Limit Expansion](https://gamebanana.com/mods/442774) patches.  
+There is currently no way to revert this, so install them back if you still wish to use your save file.
+
 ## I get a "Cobalt has panicked" message.
 Make sure to press on the Details button and read the message displayed. Most of the time, a clear explanation is provided for why Cobalt panicked.  
 If the message does not seem to tell you what the problem is, take a screen capture or photo of the error message and consider reporting it in the [Discussions](https://github.com/Raytwo/Cobalt/discussions/categories/issues) page.
