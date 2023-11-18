@@ -18,6 +18,7 @@
   * [Custom sprites](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites)
   * [Lua improvements and custom functions](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-functions)
   * [Custom Lua scripts when entering Somniel](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-scripts-when-entering-Somniel)
+  * [Plugin loading](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading)
 * Guides
    * Custom model bundles
       * [Setting up your Unity project](https://github.com/Raytwo/Cobalt/wiki/Setting-up-your-Unity-project)
