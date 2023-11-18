@@ -11,7 +11,7 @@ As an example, Cobalt itself can be seen as a more advanced form of plugin, know
 > While efforts have been made to make it accessible to beginners, please keep in mind that this is an advanced topic.  
 > You will be required to know or learn some programming, specifically the [Rust](https://www.rust-lang.org/) language.
 
-Since the topic is fairly complex and requires some guidance, a [separate repository](https://github.com/DivineDragonFanClub/plugin_ea) exists to provide setup, learning and usage instructions.
+Since the topic is fairly complex and requires some guidance, a [separate repository](https://github.com/DivineDragonFanClub/plugin_hub) exists to provide setup, learning and usage instructions.
 
 > [!NOTE]
 > Please keep in mind that everything provided was initially made for Cobalt exclusively.  
