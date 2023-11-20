@@ -1,11 +1,12 @@
 Finding out the cause of a crash or panic can seem like a daunting task when you're not familiar with modding or Cobalt.  
-Fear not! With a bit of patience and using the process of elimination, it is actually quite simple. You just need to ask yourself the right questions!
+
+Fear not! With a bit of patience and the process of elimination, it is actually quite simple. You just need to ask yourself the right questions!
 
 > [!IMPORTANT]
-> Do not rush through the process and be patient. Most issues can be figured out just by checking a few things.  
-> Try not to seek help by reaching out to mod authors, Cobalt developers or in Discord servers before trying to figure out the issue yourself using this page.
+> Do not rush through the process and be patient. Most issues can be figured out by jut checking a few things.  
+> Try not to seek help by reaching out to mod authors, Cobalt developers, or in Discord servers before attempting to figure out the issue yourself using this page.
 >
-> People are more cooperative if you show that you've done your research first and might consider you a [Help Vampire](https://slash7.com/2006/12/22/vampires/) and ignore you if you seem to just beg to have your hand held through the process.
+> People are more likely to help you if you show that you've done your research first. On the other hand, they might consider you a [Help Vampire](https://slash7.com/2006/12/22/vampires/) and ignore you if you seem to just beg to have your hand held through the process.
 
 Now, take a deep breath and think about the situation and what could cause it.
 
@@ -14,17 +15,17 @@ Assuming the game can boot up to the title screen, check in the bottom-right cor
 If all you see is the game's version (2.0.0), then you did not install Cobalt properly. Please [try again](https://github.com/Raytwo/Cobalt#installation-and-usage)!
 
 ## The game crashes as soon as I open it.
-Make sure your game is properly updated to 2.0.0 and update it if not. On console, press Plus (+) on the game icon from the main menu, and look under the name in the top-left corner of the window.
+Make sure your game is properly updated to 2.0.0 and update it if not. On a console, press Plus (+) on the game icon from the main menu, and look under the name in the top-left corner of the window.
 
 ## My game is updated to 2.0.0, but I immediately crash on boot.
 Make sure you [installed Cobalt properly](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-properly-install-cobalt) and did not forget any of the ``cache.lut``, ``subsdk9`` or ``main.npdm`` files provided in the [latest release](https://github.com/Raytwo/Cobalt/releases/latest).
 
 
 ## The game crashes when I try to load a save file.
-Did you install new mod(s) recently? If so, follow [these steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-add-new-mods).  
+Did you install any new mod(s) recently? If so, follow [these steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-add-new-mods).  
 
 If you still crash with every mod disabled, it means you previously saved the game with the [Unit Limit Expansion](https://gamebanana.com/mods/437790) and/or [Skill Limit Expansion](https://gamebanana.com/mods/442774) patches.  
-There is currently no way to revert this, so install them back if you still wish to use your save file.
+There is currently no way to revert this, so install those mods back if you still wish to use your save file.
 
 ## I get a "Cobalt has panicked" message.
 Make sure to press on the Details button and read the message displayed. Most of the time, a clear explanation is provided for why Cobalt panicked.  
@@ -33,7 +34,7 @@ If the message does not seem to tell you what the problem is, take a screen capt
 ## Process of elimination
 Consider what you've done since the last time the game ran properly (if it did):
 #### Did you add new mods?
-[Disable](https://github.com/Raytwo/Cobalt/wiki/Mods#toggling) them **one by one** until you manage to isolate which mod causes the issue. Once you did, follow [the next steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#i-isolated-a-problematic-mod-what-should-i-do)!
+[Disable](https://github.com/Raytwo/Cobalt/wiki/Mods#toggling) them **one by one** until you manage to isolate which mod causes the issue. Once you do, follow [the next steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#i-isolated-a-problematic-mod-what-should-i-do)!
 #### Did you update Cobalt (manually or through the [updater](https://github.com/Raytwo/Cobalt/wiki/Updater))?
 * If you did NOT change ANYTHING in your mods after updating, make sure to thoroughly read the [Cobalt changelogs](https://github.com/Raytwo/Cobalt/releases) to see if there was a change in Cobalt. Maybe the mod needs updating!
 * If you DID change something in your mods after updating, either revert the change and confirm if things still work, or follow the ``Did you add new mods?`` step above.
@@ -42,7 +43,7 @@ Consider what you've done since the last time the game ran properly (if it did):
 As with most things, [process of elimination](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#process-of-elimination) is key.
 * Did the mod ever work properly for you? Is the mod "old" or marked as ``Deprecated``?  
   * Consider reading comments on the page where you downloaded it from and see if someone else ran into the same issue.  
-  * Deprecated mods mean they haven't been updated in a long time and are most likely not compatible with version 2.0.0 of the game. Discard it, or ask the author to update it!
+  * If a mod is "Deprecated", it means it has not been updated in a long time and is most likely not compatible with version 2.0.0 of the game. Discard it, or ask the author to update it!
   * If you REALLY want to use the mod despite that, read the [following instructions](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#the-mod-im-using-is-not-compatible-with-cobalt-anymore-what-can-i-do).
 * Did you update Cobalt recently and your (previously working) mod behaves incorrectly? Follow the [appropriate steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-update-cobalt-manually-or-through-the-updater).
 * Did you add new mod(s) since the last time the mod was functional? Follow the [appropriate steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-add-new-mods).
@@ -50,9 +51,9 @@ As with most things, [process of elimination](https://github.com/Raytwo/Cobalt/w
 ## Some elements such as items, jobs, characters are suddenly missing text!
 First, [isolate](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-add-new-mods) which mod causes the issue.
 * Check if the mod contains files with the ``.msbt`` extension in the ``patches/msbt/`` sub-directory.  
-Mods making use of ``.msbt`` patches are now [deprecated](https://github.com/Raytwo/Cobalt/discussions/33) and have to be updated, so make sure to use the latest version of it and let the author know if you are!
+Mods making use of ``.msbt`` patches are now [deprecated](https://github.com/Raytwo/Cobalt/discussions/33) and have to be updated, so make sure to use the latest version of it and let the author know if you are already on the latest version and text still doesn't show up!
 * Check if the mod contains files with the ``.bundle`` extension in the ``Data/StreamingAssets/aa/Switch/fe_assets_message`` sub-directory.  
-This mod is very outdated and in dire need of an update to play well with other mods
+This mod is _very_ outdated and in dire need of an update to play well with other mods.
 
 ## The mod I'm using is not compatible with Cobalt anymore, what can I do?
 * Discard it, if you don't consider it essential.
@@ -68,4 +69,4 @@ This mod is very outdated and in dire need of an update to play well with other 
 You've done your best and saved us some time to help you more effectively! Here's what you can do:
 * Head over to the [Discord server](https://discord.gg/aP6xWBvCtQ) to ask questions directly (make sure to have a link to the mod at the ready, and let people know what you've already tried)
 * Leave a message in the [Discussions](https://github.com/Raytwo/Cobalt/discussions/categories/issues) tab if you do not mind waiting a bit for us to notice. Make sure to provide as much information as you possibly can so we don't need to go through an interrogation to get to the issue.
-* If you are CERTAIN that the issue comes from Cobalt, please consider [opening an issue](https://github.com/Raytwo/Cobalt/issues/new/choose) and thoroughly fill the form.
+* If you are CERTAIN that the issue comes from Cobalt, please consider [opening an issue](https://github.com/Raytwo/Cobalt/issues/new/choose) and thoroughly fill out the form.
