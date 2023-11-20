@@ -1,13 +1,13 @@
 Cobalt adds a few non game-breaking QoL tweaks to the menus, based on public demand and complaints.  
 
 > [!NOTE]
-> No tweak that'd change the balance of the game will be implemented without a matching toggle.
+> No tweak that would change the balance of the game will be implemented without a matching toggle.
 
 ## List
 Here is a list of the tweaks currently implemented
 
 ### Smithy and Skill Inheritance in the Sortie menu
-Adds an option to use the Smithy and Skill Inheritance to the Marketplace's submenu, which is current renamed Somniel.  
+Adds an option to use the Smithy and Skill Inheritance to the Marketplace's submenu, which is current renamed "Somniel".  
 
 Due to the design of this tweak, the Smithy/Inheritance will not be available if a chapter disables the Marketplace button, so balance and story immersion are maintained.
 
