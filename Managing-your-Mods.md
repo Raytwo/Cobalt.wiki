@@ -1,5 +1,5 @@
 ## Location
-Mods go on the SD card in the ``sd:/engage/mods/`` directory. Note that if you are using a emulator, you'll have to use their own ``sdcard`` directory for this purpose.
+Mods go on the SD card in the ``sd:/engage/mods/`` directory. Note that if you are using a emulator, you'll have to use the emulator's own ``sdcard`` directory for this purpose.
 
 Each mod requires either a directory or ``.zip`` file with a unique name.
 
@@ -22,7 +22,9 @@ Incorrect:
 * ``sd:/engage/mods/MyMod.zip`` with a directory containing ``/Data`` and/or ``/patches`` directory at the root
 
 ## Toggling
-Mods can be prevented from loading by appending a ``.``(period) at the start of their name.  
+Mods can be prevented from loading by adding a ``.``(period) at the start of their name.
+
+For example, ``sd:/engage/mods/.My Amazing Mod/`` and ``sd:/engage/mods/.MyMod.zip`` will not be loaded by Cobalt.
 
 > [!NOTE]  
 > Managing your mods directly from the game is planned, but not a priority.
