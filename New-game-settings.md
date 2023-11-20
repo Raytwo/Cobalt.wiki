@@ -1,6 +1,6 @@
-Cobalt automatically adds new fields to the Settings menu during the game.  
+Cobalt automatically adds new options to the Settings menu during the game.  
 
-Open the settings in game, then choose "Cobalt Settings" at the bottom of the menu to access this new page.
+Open the settings in-game, then choose "Cobalt Settings" at the bottom of the menu to access this new page.
 
 ![Screenshot of the settings menu with a new options](https://github.com/Raytwo/Cobalt/assets/3914917/6584d59d-e8ef-477f-b36a-b8c468273467)
 
