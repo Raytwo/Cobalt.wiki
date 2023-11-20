@@ -1,15 +1,15 @@
 ## Updating manually
-Simply go through the regular installation process by downloading the [latest release](https://github.com/Raytwo/Cobalt/releases/latest) and overwrite the existing files on your SD card.
+Simply go through the regular installation process by downloading the [latest release](https://github.com/Raytwo/Cobalt/releases/latest) and overwriting the existing files on your SD card.
 
 ## Auto-updating
 > [!IMPORTANT]
 > This feature is currently only available on actual consoles and Ryujinx.
 
-Cobalt comes with a self-updater checking for new releases on Github when you reach the title scene. This check is only performed when connected to the Internet.
+Cobalt comes with a self-updater that checks for new releases on Github when you reach the title scene. This check is only performed when connected to the Internet.
 
 > [!WARNING]
-> You may experience a short to long freeze while the check is being performed depending on the speed of your internet. This only happens once per boot.  
-> There are ways to alleviate that, but until they are implemented, consider booting the game in airplane mode if this bothers you.  
+> Depending on the speed of your internet, you may experience a short to long freeze while the check is being performed. This only happens once per boot.  
+> There are ways to alleviate this issue, but if this bothers you, consider booting the game in airplane mode until the fixes are implemented.
 
 > [!NOTE]
 > A setting to disable update checks will eventually be added when the new settings menu is available.
