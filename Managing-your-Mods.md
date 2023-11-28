@@ -1,5 +1,8 @@
 ## Location
-Mods go on the SD card in the ``sd:/engage/mods/`` directory. Note that if you are using a emulator, you'll have to use the emulator's own ``sdcard`` directory for this purpose.
+Cobalt mods go on the SD card in the ``sd:/engage/mods/`` directory. If you are using a emulator, you'll have to use the emulator's own ``sdcard`` directory for this purpose.
+
+> [!CAUTION]
+> Cobalt mods _do not_ go in the `mods` directory that you get to via your emulator's usual mod folder. For example, right clicking a game in Ryujinx and going to "Open Mods Directory" will take you to the wrong place! If you try to install Cobalt mods here, nothing will happen.
 
 Each mod requires either a directory or ``.zip`` file with a unique name.
 
