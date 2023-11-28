@@ -14,6 +14,9 @@ Now, take a deep breath and think about the situation and what could cause it.
 Assuming the game can boot up to the title screen, check in the bottom-right corner if you can see the Cobalt version number.  
 If all you see is the game's version (2.0.0), then you did not install Cobalt properly. Please [try again](https://github.com/Raytwo/Cobalt#installation-and-usage)!
 
+## Did you properly install your Cobalt mods?
+You may have incorrectly installed your mods. Common mistakes include installing in the wrong place, or having incorrectly set up folders or zip files. Check [here](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods) for detailed instructions on how to install your mods!
+
 ## The game crashes as soon as I open it.
 Make sure your game is properly updated to 2.0.0 and update it if not. On a console, press Plus (+) on the game icon from the main menu, and look under the name in the top-left corner of the window.
 
