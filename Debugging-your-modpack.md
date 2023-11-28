@@ -1,6 +1,8 @@
-Finding out the cause of a crash or panic can seem like a daunting task when you're not familiar with modding or Cobalt.  
+Are you running into crashes or panics? Perhaps you've installed some mods but none of them seem to be working?
 
-Fear not! With a bit of patience and the process of elimination, it is actually quite simple. You just need to ask yourself the right questions!
+Finding out the cause of your issues may seem like a daunting task when you're not familiar with modding or Cobalt.
+
+But feat not! With a bit of patience and the process of elimination, it is actually quite simple. You just need to ask yourself the right questions!
 
 > [!IMPORTANT]
 > Do not rush through the process and be patient. Most issues can be figured out by jut checking a few things.  
