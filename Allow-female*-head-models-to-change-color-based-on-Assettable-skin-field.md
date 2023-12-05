@@ -25,6 +25,7 @@ Then go ahead and File > Save As and name it something different, i tend to just
 ![image](https://github.com/Raytwo/Cobalt/assets/40075740/f6464496-8eb5-43a8-8d57-7edcd3d527db)
 
 Now that our new texture is saved, we just have 2 little things left. In UABEA, go to the MtSkin asset and click Edit Data. Scroll down to where it says "_Makeup" and set the value below to 0. This is what stops the model from adopting the color in the assettable. Hit the Ok button and that change will be done.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/40075740/a013e766-1fbe-4f9a-a075-1776d6914b31)
 
 Then scroll back down to the Albedo texture and select it, Plugins > Edit Texture > Ok > Load and then select the new white texture you've made. Click Save, and then you just do the standard file saving. At the top File > Save, close this window, Main Window, File > Save/Save as and then thats pretty much it.
