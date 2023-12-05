@@ -19,6 +19,7 @@ Now go back to the copied skin layer, and take the recolor tool, you want to set
 ![image](https://github.com/Raytwo/Cobalt/assets/40075740/a8faafb8-4927-4b43-a306-3b3c7a45cce5)
 
 Now the texture is centered around white and will work properly. Feel free to delete the white layer we used for guidance and merge the now edited skin layer down.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/40075740/3963b637-5281-4a61-8285-66cd069d2cc5)
 
 Then go ahead and File > Save As and name it something different, i tend to just add whiter to the end.
