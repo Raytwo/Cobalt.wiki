@@ -10,6 +10,6 @@ You can reproduce the hierarchy of the romfs (``/Data/StreamingAssets/...``) ins
 XML files from the ``fe_assets_gamedata`` directory can be merged for you at runtime provided you place them in the right directory.  
 Patches go in ``./patches/xml/`` relative to your mod's root directory, should be unbundled, and have an ``.xml`` extension.
 
-heck the [gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging) page for more deatails.
+Check the [gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging) page for more details.
 
 MSBT files can also be merged. Check the [MSBT merging](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging) page.
