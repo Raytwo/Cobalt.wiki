@@ -87,8 +87,5 @@ Now that your bundle is ready to be created, visit the ``Addressables Groups`` t
 
 ![Screenshot of the menu](https://cdn.discordapp.com/attachments/345670285040680982/1122899924003065896/image.png)
 
-Once that is done, open the ``File > Build Settings`` window and press the ``Build`` button. Save the project in a location of your choice.
-
-![The window](https://cdn.discordapp.com/attachments/345670285040680982/1122900289742184649/image.png)
-
-If a window with your exported project opens, congratulations! The files are in the ``ProjectName_Data`` directory.
+Once that is done, you'll be able to find your built addressables in the `Library` folder of your Unity project, in `(your unity project path)/Library/com.unity.addressables`. For example, if you built for a Mac target, it might look something like this 
+<img width="364" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/6d36795d-877b-4036-b4a0-cd6f46c7e852">
