@@ -11,7 +11,7 @@ Run the tool using your terminal of choice (cmd.exe for example) and pass the ``
 Example:
 ``bundle_tools.exe fix ./out/``
 
-After loading for a tiny bit, you will be prompted for a ``settings.json`` file. Pick the one from your Unity project, which should be located in `(path of your Unity project)/Library/com.unity.addressables/aa/(Your OS Target)``
+After loading for a tiny bit, you will be prompted for a ``settings.json`` file. Pick the one from your Unity project, which should be located in ``(path of your Unity project)/Library/com.unity.addressables/aa/(Your OS Target)``
 
 <img width="311" alt="image showing settings.json" src="https://github.com/Raytwo/Cobalt/assets/3914917/acc77c57-ece8-4d32-9b9c-13ae4579976e">
 
