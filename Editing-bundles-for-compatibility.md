@@ -1,4 +1,5 @@
-Assuming you managed to generate your own bundle with Unity, some steps need to be taken to make it compatible with Fire Emblem Engage.
+Assuming you managed to [generate your own bundle](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles) with Unity, some steps need to be taken to make it compatible with Fire Emblem Engage.
+
 I won't be holding your hand much here, as it mostly relies on your knowledge of bundle editing and so, only the necessary steps to take will be documented.
 
 You'll need:
