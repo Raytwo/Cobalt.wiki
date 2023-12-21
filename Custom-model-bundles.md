@@ -90,3 +90,9 @@ Now that your bundle is ready to be created, visit the ``Addressables Groups`` t
 Once that is done, you'll be able to find your built addressables in the `Library` folder of your Unity project, in `(your unity project path)/Library/com.unity.addressables`. For example, if you built for a Mac target, it might look something like this:
 
 <img width="364" alt="image showing location of built files" src="https://github.com/Raytwo/Cobalt/assets/3914917/6d36795d-877b-4036-b4a0-cd6f46c7e852">
+
+## Next steps
+Now, let's [get your bundle ready for use in an Engage mod](https://github.com/Raytwo/Cobalt/wiki/Editing-bundles-for-compatibility)
+
+## Sample project
+If you want a sample project to study, check out the [Pyra costume project](https://github.com/DivineDragonFanClub/pyra-costume), which was made following this guide!
