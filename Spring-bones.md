@@ -248,3 +248,6 @@ The proper rotation of a pivot node will align the x positive axis with the y ne
 ## Ensure the root of the hierarchy is not scaled
 If you aren't seeing physics in game in spite of properly set up spring bones there may be an issue with the scale of the prefab in Unity.
 If the root node of a prefab has a scale other than 1 then the spring bone scripts will create pivot nodes which are also scaled and physics will not work properly. You can confirm this is an issue if the pivot nodes created by the script have a scale other than 1. To fix this issue check the root node of the prefab and set all of the scale values to 1, then delete and re-create the pivot nodes for all of the spring bones.
+
+# Sample project
+If you want a sample project to study, check out the [Pyra costume project](https://github.com/DivineDragonFanClub/pyra-costume), which was made following this guide!
