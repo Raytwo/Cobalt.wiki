@@ -3,16 +3,24 @@ This springbone guide assumes that you have already [set up a Unity Project](htt
 This guide will not cover how to set up collisions on a model.
 ## Adding Springbone Libraries in your Unity Project
 Firstly, ensure that any existing Springbone assemblies are removed from your project i.e. any dlls or script assets relating to springbones, spring job manager, editor visualization, etc.
-After the project is cleared download the latest version of the spring bone asset pack - [Unity Chan Spring Bone Package Version 3 - 10/02/23](https://discord.com/channels/608790115002875934/1078157305918537758/1158339682195755049)
+
+After the project is cleared download the latest version of the spring bone asset pack - [Unity Chan Spring Bone Package Version 8 - 12/22/23](https://github.com/DivineDragonFanClub/pyra-costume/raw/1bd09d86b1ada6c1ff7c011605b622e4eff2f6d8/Resources/unity%20packages/UnityChanJp-SpringBoneV8-package.unitypackage)
+
 Install the package either by double clicking it with your project open or by navigating to Assets/Import Package/Custom Package
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/4f0d6ff9-772a-47ca-97ae-4583c58d561e)
+
+> [!CAUTION]
+> If you install the package in an empty base 3D project, you may run into some missing libraries. Make sure you've followed the [set up a Unity Project](https://github.com/Raytwo/Cobalt/wiki/Setting-up-your-Unity-project) guide.
+
 After installing all of the components for the package verify that the scripts compiled correctly by checking the console. In case of any errors in the console there may be some remaining assets from a previous springbone installation
 You should have a UTJ tab available in the unity editor to open the spring bone window - it's useful to dock this window for easy access.
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/ab6e6aad-40de-4e43-bfcc-7f1ca6a24f50)
+
 ## Model Prep
 Before setting up spring bones in Unity you should ensure that your model is set up correctly for the spring bones to behave normally.
 IF you are not using bones from a vanilla FEE model there's a good chance you will need to make some adjustments.
 This guide will be using Blender 3.5.1 for this step.
+
 ### Checking bone axes
 First you should enable bone axes display under the viewport settings of your model's armature
 
@@ -98,11 +106,11 @@ So in this example the Y axis rotates the skirt bone down with positive values a
 
 **Pivot Node** - A separate transform node must be assigned to this property so that the spring bone will rotate correctly. You can create pivot nodes using the Spring Bone Window, which has a create pivot button
 
-This button will create a pivot node for the selected bone
+This button will create a pivot node for the selected bone.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/3661850b-ba0e-40a4-9ac1-3839f1f0641b)
 
-After the pivot is created you can drag and drop it to the Pivot Node property from the hierarchy view
+After the pivot is created, it should be assigned to its corresponding bone automatically. If not, you can drag and drop it to the Pivot Node property from the hierarchy view
 
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/b1dc4dc7-5ca5-48e4-a7ae-d0b2dffc48d0)
 
@@ -129,9 +137,7 @@ The manager should be added on a root bone above the spring bones in the hierarc
 All attributes of the manager will default to 0, so they need to be updated for the manager to function.
 
 ### Populating the list of spring bone attributes
-The list of spring bones under the manager will initially be blank. Details can be populated automatically from the child bones using the Update Spring Bone List button
-
-**Important Note - any property of the spring job manager needs to be changed so that spring bone data will save after updating automatically**
+The list of spring bones under the manager will initially be blank. Details can be populated automatically from the child bones using the `Update Spring Bone List` button.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/6a3b421c-bfcf-49dd-b1e5-d1b28f6050ba)
 
@@ -139,7 +145,7 @@ The list of spring bones under the manager will initially be blank. Details can 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/6f441e4a-aa80-49ac-9802-8bf0923f1679)
 
-In case any of the properties of the child spring bones are changed you will need to use the Update spring bone list button each time and ensure that you change any property (toggling one of the checkboxes on and off) so that the update saves
+In case any of the properties of the child spring bones are changed you will need to use the `Update Spring Bone List` button each time and ensure that you change any property (toggling one of the checkboxes on and off) so that the update saves.
 
 ### Setting up the spring job manager properties
 The list of properties under the spring job manager before the sorted bones table are properties that will affect all bones under the job manager
@@ -176,14 +182,48 @@ Engage simulates wind independently for each spring job manager and it's control
 ### Job Properties - Important note for bone chains
 This section contains details for the spring bones under the job manager most details are automatically populated without issue, so these fields may not need to be modified.
 
-If a job manager has a chain of connected bones the parent index and pivot index attributes need to be modified
+If a job manager has a chain of connected bones, the parent index and pivot index attributes need to be set in the following way.
+
+> [!NOTE]
+> This should be automatically handled by the `Update Spring Bone List` button, but is described here for clarity. 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/1b31a344-21fe-4fac-9b16-4200215a3b31)
 
-All bones will default to -1, but they will need to be manually set to match the element number of their parent in the sorted bone list.
-For example, in the below list of bones Ribbon_R_002_DR is a child or Ribbon_R_001_DR, so the parent index and pivot index needs to be manually set to 1 (the element number for Ribbon_R_001_DR in the sorted bone list)
+All bones need to be set to match the element number of their parent in the sorted bone list.
+
+If the indices are -1, they need to be fixed manually. 
+
+For example, in the below list of bones Ribbon_R_002_DR is a child or Ribbon_R_001_DR, so the parent index and pivot index needs to be set to 1 (the element number for Ribbon_R_001_DR in the sorted bone list).
 
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/1e57ce50-862b-442c-bde1-0d53d7c52bc5)
+
+# Exporting/Importing Spring Bone CSVs
+v8 of this tooling allows you to export and import Spring Bone settings and pivots as a CSV file. 
+
+<img width="572" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/26423255-2b74-4c44-a749-92dcb0d96ea7">
+
+
+This can be useful for quick editing, backing up your work, or evening transferring Spring Bone data when you're importing a new version of your model.
+
+> [!IMPORTANT]  
+> You should only use this feature when you changed parts of your model that aren't related to the Spring Bones themselves. If there are new or missing bones, or moved bones, the restoration may result in unexpected results.
+
+To save bone information,
+
+1. Open the Spring Bones window with `UTJ -> Spring Bones Window` if not already open.
+2. Select the GameObject that has the Spring Job Manager that has the bones whose data you want to save.
+3. Under Dynamics CSV, use "Save", then "Save CSV"
+4. You will now have a CSV file with the Spring Bone information. Here is an [example](https://raw.githubusercontent.com/DivineDragonFanClub/pyra-costume/0e07eee7f33eea7bcaae2ba35126e3895d094c43/PyraUnity/mantle_l_manager_Dynamics.csv)
+
+To load bone information,
+1. Open the Spring Bones window with `UTJ -> Spring Bones Window` if not already open.
+2. Select the GameObject that will be the manager for the bones whose data you want to load. 
+3. Under Dynamics CSV, use "Open", then "Load CSV and Setup", and pick the CSV you want to restore.
+4. The tool will attempt to make the manager, the spring bones, and the pivots as described in the file.
+
+
+> [!NOTE]  
+> Exporting/importing Spring Bone Manager settings is not currently supported, but is on the roadmap.
 
 # Troubleshooting
 In case of issues or strange behavior with your physics bones there are several troubleshooting methods to consider
