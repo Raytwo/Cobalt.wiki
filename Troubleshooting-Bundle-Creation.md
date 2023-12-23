@@ -19,10 +19,12 @@ Check if you used the right path for your addressable and compare it with what t
 
 Using AssetStudio, check a bundle of the same type as what you are adding. For example, if you're adding a weapon, check how the game's weapon bundles are structured. 
 
-For example, here is how a weapon looks:
+For example, here is how an official weapon looks:
+
 ![image](https://github.com/Raytwo/Cobalt/assets/3914917/e802518f-cd53-485c-a29e-c599927f3deb)
 
 And here is what an incorrect hierarchy could look like:
+
 ![image](https://github.com/Raytwo/Cobalt/assets/3914917/f77d5f21-54c3-437e-aef4-aab1f534c635)
 
 You will need to [unpack your prefab](https://docs.unity3d.com/Manual/UnpackingPrefabInstances.html) to fix this.
