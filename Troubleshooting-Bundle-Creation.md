@@ -36,7 +36,7 @@ It might be somewhere far off center, or could be too small, or other issues lik
 
 ### Issue: I made some changes to my prefab, but they don't seem to show up even when I rebuild my Addressables Groups and reload the game
 
-Make sure to apply any changes (what Unity calls "overrides") that you make to your prefab. 
+Make sure to apply any changes (what Unity calls "overrides") that you make to your prefab. Select your prefab in the scene, go to the inspectors, and find the Overrides dropdown. Then, you can apply your changes and rebuild.
 
 <img width="1137" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/b9017e32-6430-487c-a0f7-e22364a53c4b">
 
