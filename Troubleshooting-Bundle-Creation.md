@@ -4,7 +4,6 @@ Here are some issues that you may run into while trying to follow the bundle cre
 > This is not an exhaustive list of issues and only meant to be a starting point! Some experimentation may be required on your part - feel free to add any issues/solutions here!
 
 ### My model seems invisible when being used in game
-There's a few things that can be going wrong here.
 
 #### Check how Cobalt is reading in your bundle
 If you're using an emulator like Ryujinx, you should try checking the console logs.
