@@ -3,7 +3,7 @@
 Here are some issues that you may run into while trying to follow the bundle creation guide.
 
 > [!TIP]
-> This is not an exhaustive list of issues and only meant to be a starting point. You will need to be patient and investigate problems on your own.
+> This is not an exhaustive list of issues and only meant to be a starting point! Some experimentation may be required on your part.
 
 ### My model seems invisible when being used in game
 There's a few things that can be going wrong here.
