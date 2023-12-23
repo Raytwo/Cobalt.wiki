@@ -1,5 +1,7 @@
 ## Troubleshooting Bundle Creation
 
+Here are some issues that you may run into while trying to follow the bundle creation guide.
+
 ### My model seems invisible when being used in game
 There's a few things that can be going wrong here.
 
@@ -28,6 +30,9 @@ And here is what an incorrect hierarchy could look like:
 ![image](https://github.com/Raytwo/Cobalt/assets/3914917/f77d5f21-54c3-437e-aef4-aab1f534c635)
 
 You will need to [unpack your prefab](https://docs.unity3d.com/Manual/UnpackingPrefabInstances.html) to fix this.
+
+#### Check the scale, offset, etc of your object
+It might be somewhere far off center, or could be too small, or other issues like that.
 
 ### I made some changes to my prefab, but they don't seem to show up even when I rebuild my Addressables Groups and reload the game
 
