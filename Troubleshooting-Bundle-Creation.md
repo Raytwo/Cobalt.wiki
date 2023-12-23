@@ -3,7 +3,7 @@ Here are some issues that you may run into while trying to follow the bundle cre
 > [!TIP]
 > This is not an exhaustive list of issues and only meant to be a starting point! Some experimentation may be required on your part - feel free to add any issues/solutions here!
 
-### My model seems invisible when being used in game
+### Issue: My model seems invisible when being used in game
 
 #### Check how Cobalt is reading in your bundle
 If you're using an emulator like Ryujinx, you should try checking the console logs.
@@ -34,7 +34,7 @@ You will need to [unpack your prefab](https://docs.unity3d.com/Manual/UnpackingP
 #### Check the scale, offset, etc of your object
 It might be somewhere far off center, or could be too small, or other issues like that.
 
-### I made some changes to my prefab, but they don't seem to show up even when I rebuild my Addressables Groups and reload the game
+### Issue: I made some changes to my prefab, but they don't seem to show up even when I rebuild my Addressables Groups and reload the game
 
 Make sure to apply any changes (what Unity calls "overrides") that you make to your prefab. 
 
