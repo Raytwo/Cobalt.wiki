@@ -1,0 +1,36 @@
+## Troubleshooting Bundle Creation
+
+### My model seems invisible when being used in game
+There's a few things that can be going wrong here.
+
+#### Check how Cobalt is reading in your bundle
+If you're using an emulator like Ryujinx, you should try checking the console logs.
+
+For example, here's what it looks like when the Pyra model is being loaded in
+```
+00:00:08.949 |W| HLE.GuestThread.42 KernelSvc OutputDebugString: Internal id: Assets/Share/Addressables/Unit/Model/uBody/Pyr0AF/c000/Prefabs/uBody_Pyr0AF_c000.prefab
+
+00:00:08.949 |W| HLE.GuestThread.42 KernelSvc OutputDebugString: Internal path after: Unit/Model/uBody/Pyr0AF/c000/Prefabs/uBody_Pyr0AF_c000
+```
+
+Check if you used the right path for your addressable and compare it with what the game expects.
+
+#### Check the hierarchy of your GameObjects
+
+Using AssetStudio, check a bundle of the same type as what you are adding. For example, if you're adding a weapon, check how the game's weapon bundles are structured. 
+
+For example, here is how a weapon looks:
+![image](https://github.com/Raytwo/Cobalt/assets/3914917/e802518f-cd53-485c-a29e-c599927f3deb)
+
+And here is what an incorrect hierarchy could look like:
+![image](https://github.com/Raytwo/Cobalt/assets/3914917/f77d5f21-54c3-437e-aef4-aab1f534c635)
+
+You will need to [unpack your prefab](https://docs.unity3d.com/Manual/UnpackingPrefabInstances.html) to fix this.
+
+### I made some changes to my prefab, but they don't seem to show up even when I rebuild my Addressables Groups and reload the game
+
+Make sure to apply any changes (what Unity calls "overrides") that you make to your prefab. 
+
+<img width="1137" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/b9017e32-6430-487c-a0f7-e22364a53c4b">
+
+To learn more about how this works, see [here](https://docs.unity3d.com/Manual/EditingPrefabViaInstance.html)
