@@ -145,7 +145,7 @@ The list of spring bones under the manager will initially be blank. Details can 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/6f441e4a-aa80-49ac-9802-8bf0923f1679)
 
-In case any of the properties of the child spring bones are changed you will need to use the `Update Spring Bone List` button each time and ensure that you change any property (toggling one of the checkboxes on and off) so that the update saves.
+In case any of the properties of the child spring bones are changed you will need to use the `Update Spring Bone List` button each time
 
 ### Setting up the spring job manager properties
 The list of properties under the spring job manager before the sorted bones table are properties that will affect all bones under the job manager
