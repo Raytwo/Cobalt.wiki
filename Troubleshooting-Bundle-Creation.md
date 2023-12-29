@@ -37,6 +37,7 @@ It might be somewhere far off center, or could be too small, or other issues lik
 ### Issue: My model is all stretched out!
 
 Does your model look something like this?
+
 <img width="407" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/40688ebf-317d-4fe9-9dab-eea503092d46">
 
 If so, make sure that the bone hierarchy of the prefab matches your model's. 
