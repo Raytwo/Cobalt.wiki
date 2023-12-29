@@ -34,6 +34,13 @@ You will need to [unpack your prefab](https://docs.unity3d.com/Manual/UnpackingP
 #### Check the scale, offset, etc of your object
 It might be somewhere far off center, or could be too small, or other issues like that.
 
+### Issue: My model is all stretched out!
+
+Does your model look something like this?
+<img width="407" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/40688ebf-317d-4fe9-9dab-eea503092d46">
+
+If so, make sure that the bone hierarchy of the prefab matches your model's. 
+
 ### Issue: I made some changes to my prefab, but they don't seem to show up even when I rebuild my Addressables Groups and reload the game
 
 Make sure to apply any changes (what Unity calls "overrides") that you make to your prefab. Select your prefab in the scene, go to the inspectors, and find the Overrides dropdown. Then, you can apply your changes and rebuild.
