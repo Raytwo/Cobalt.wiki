@@ -29,8 +29,10 @@ When you're done, click on the ``Apply`` button at the bottom to confirm the cha
 > [!TIP]
 > If you would like to make these import settings the default for your project, you can click the slider button in the upper right of the panel and then click "Save current to". 
 > <img width="272" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/1e8b05e9-0741-4046-902a-06ed7bb65ae8">. 
+> 
 > Then select the resulting asset file, and click "Add to FBX Importer Default".
 > <img width="279" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/fed86365-291a-4cae-99d4-faf0fef64913">
+> 
 > Now any future FBXs you add to this project will be imported with the same settings.
 > To learn more about this Unity feature, see the [Unity Documentation](https://docs.unity3d.com/Manual/Presets.html)
 
