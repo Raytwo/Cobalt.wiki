@@ -89,7 +89,10 @@ Assuming you did it right, you should see the following:
 
 ![Screenshot of the shader being assigned](https://cdn.discordapp.com/attachments/345670285040680982/1122897639554424842/image.png)
 
-You can now display the properties of the Shader by clicking on the > symbol on the right of the dropdown, and assign textures and colors accordingly.  Because there is currently no way to preview the material, refer to the materials of existing bundles for examples of values.
+You can now display the properties of the Shader by clicking on the > symbol on the right of the dropdown, and assign textures and colors accordingly.  
+
+> [!NOTE]
+> Because there is currently no way to preview the material, refer to the materials of existing bundles for examples of values.
 
 ![Example of a material with some textures set](https://cdn.discordapp.com/attachments/345670285040680982/1122898403731439676/image.png)
 
