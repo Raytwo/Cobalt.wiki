@@ -26,7 +26,7 @@ Next, navigate to the ``Materials`` tab and change the ``Location`` option to ``
 
 When you're done, click on the ``Apply`` button at the bottom to confirm the changes.
 
-## Making this import settings the default
+### Making these import settings the default
 If you would like to make these import settings the default for your project, you can click the slider button in the upper right of the panel and then click "Save current to". 
 <img width="272" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/1e8b05e9-0741-4046-902a-06ed7bb65ae8">. 
 
