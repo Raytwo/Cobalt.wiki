@@ -42,6 +42,15 @@ Does your model look something like this?
 
 If so, make sure that the bone hierarchy of the prefab matches your model's. 
 
+### Issue: Parts of my model disappear when zooming out/in
+If you observe parts of your model disappearing, something like this
+![image](https://github.com/Raytwo/Cobalt/assets/3914917/7c712371-e6f4-4cf2-b55b-e974ced651c2)
+![image](https://github.com/Raytwo/Cobalt/assets/3914917/34a12b1e-22d3-4d23-8809-5395c4fcd9e1)
+
+You should check the "Update When Offscreen" box on each of the meshes in the inspector
+![image](https://github.com/Raytwo/Cobalt/assets/3914917/83d67c56-2e11-440c-8fce-26cb488ed454)
+
+
 ### Issue: I made some changes to my prefab, but they don't seem to show up even when I rebuild my Addressables Groups and reload the game
 
 Make sure to apply any changes (what Unity calls "overrides") that you make to your prefab. Select your prefab in the scene, go to the inspectors, and find the Overrides dropdown. Then, you can apply your changes and rebuild.
