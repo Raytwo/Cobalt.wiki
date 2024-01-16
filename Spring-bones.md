@@ -223,7 +223,7 @@ To load bone information,
 
 
 > [!NOTE]  
-> Exporting/importing Spring Bone Manager settings is not currently supported, but is on the roadmap.
+> Exporting/importing Spring Bone Manager settings and importing/exporting more than one CSV at a time are features currently being explored [here](https://github.com/Raytwo/Cobalt/wiki/(Experimental)-Mass-CSV-Spring-Bone-Import-Export).
 
 # Troubleshooting
 In case of issues or strange behavior with your physics bones there are several troubleshooting methods to consider
