@@ -19,3 +19,6 @@ After loading for a tiny bit, you will be prompted for a ``settings.json`` file.
 Provided you did everything right, your patched files will be located in the output directory of your choice, ready to be loaded by the game.
 
 **(WARNING for older Cobalt version users)**: Your generated files must be replaced using the [file replacement](https://github.com/Raytwo/Cobalt/wiki/Mods#file-replacement) system from Cobalt. You cannot put your files in the Atmosphere romfs for this. TOML files are not needed anymore, so make sure to update Cobalt beforehand.
+
+## Experimental one-click build
+See [here](https://github.com/Raytwo/Cobalt/wiki/(Experimental)-One%E2%80%90click-Build-Addressables-and-run-bundle-tool) if you are willing to test an experimental one-click build flow that merges the steps of building addressables and running `bundle_tools`
