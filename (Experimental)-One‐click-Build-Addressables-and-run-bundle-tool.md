@@ -2,7 +2,8 @@ This is for those of you familiar with the `Build Addressables` then `bundle_too
 
 1. Download the package [here](https://github.com/DivineDragonFanClub/pyra-costume/raw/6278644c2c568be032347e7c1b2a9e1adff41ffe/Resources/unity%20packages/Autobuild_v1.unitypackage).
 2. Install it into your Unity project.
-3. You should see a new menu called `Divine Dragon`. Open the `Divine Dragon Window` <img width="171" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/a566bcf7-655e-4d6f-9da2-62891c6f5c55">
+3. You should see a new menu called `Divine Dragon`. Open the `Divine Dragon Window`
+<img width="171" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/a566bcf7-655e-4d6f-9da2-62891c6f5c55">
 
 4. You should see this 
 <img width="665" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/a86c45e5-9a88-43c7-a637-e540c5aadb37">
