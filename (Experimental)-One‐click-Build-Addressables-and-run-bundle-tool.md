@@ -5,6 +5,7 @@ This is for those of you familiar with the `Build Addressables` then `bundle_too
 3. You should see a new menu called `Divine Dragon`. Open the `Divine Dragon Window`
 <img width="171" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/a566bcf7-655e-4d6f-9da2-62891c6f5c55">
 4. You should see this 
+
 <img width="665" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/a86c45e5-9a88-43c7-a637-e540c5aadb37">
 5. Either by inputting the text directly, or using the `Browse for output path` button, set the output path for where you want your bundles to go. This is equivalent to the path you pass into `bundle fix` when calling it manually. You can use `Open output path` to confirm you have inputted it correctly.
 6. Click the `Build Addressables and Patch Bundles` button.
