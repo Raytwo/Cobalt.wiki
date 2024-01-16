@@ -52,4 +52,7 @@ The model will now be loaded into the scene.
 
 Now you will have CSVs for all the spring bone information. 
 
+https://github.com/Raytwo/Cobalt/assets/3914917/63b19c09-0929-43cf-994a-797f19d69c37
+
 These can be mass loaded onto your custom prefab when you're ready.
+
