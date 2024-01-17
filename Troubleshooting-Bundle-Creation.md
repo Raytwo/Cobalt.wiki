@@ -17,6 +17,12 @@ For example, here's what it looks like when the Pyra model is being loaded in
 
 Check if you used the right path for your addressable and compare it with what the game expects.
 
+please Make sure to keep an eye on capitalization in your bundle, prefabs that would be perfectly fine end up not being fine when they aren't properly capitalized. For instance, the "head" folder in the picture below absolutely needs to be lower case, and then make sure the custom prefab has an updated directory after changing it too.
+
+
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/4373aa79-d038-4a26-ace5-a8f7be1007db)
+
+
 #### Check the hierarchy of your GameObjects
 
 Using AssetStudio, check a bundle of the same type as what you are adding. For example, if you're adding a weapon, check how the game's weapon bundles are structured. 
@@ -59,9 +65,3 @@ Make sure to apply any changes (what Unity calls "overrides") that you make to y
 
 To learn more about how this works, see [here](https://docs.unity3d.com/Manual/EditingPrefabViaInstance.html)
 
-### Issue: No matter what fixes i apply to to my model it doesn't show up
-
-please Make sure to keep an eye on capitalization in your bundle, prefabs that would be perfectly fine end up not being fine when they aren't properly capitalized. For instance, the "head" folder in the picture below absolutely needs to be lower case, and then make sure the custom prefab has an updated directory after changing it too.
-
-
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/4373aa79-d038-4a26-ace5-a8f7be1007db)
