@@ -58,3 +58,6 @@ Make sure to apply any changes (what Unity calls "overrides") that you make to y
 <img width="1137" alt="image" src="https://github.com/Raytwo/Cobalt/assets/3914917/b9017e32-6430-487c-a0f7-e22364a53c4b">
 
 To learn more about how this works, see [here](https://docs.unity3d.com/Manual/EditingPrefabViaInstance.html)
+
+please Make sure to keep an eye on capitalization in your bundle, prefabs that would be perfectly fine end up not being fine when they aren't properly capitalized. For instance, the "head" folder in the picture below absolutely needs to be lower case, and then make sure the custom prefab has an updated directory after changing it too.
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/4373aa79-d038-4a26-ace5-a8f7be1007db)
