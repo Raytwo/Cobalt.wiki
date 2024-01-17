@@ -59,6 +59,8 @@ Make sure to apply any changes (what Unity calls "overrides") that you make to y
 
 To learn more about how this works, see [here](https://docs.unity3d.com/Manual/EditingPrefabViaInstance.html)
 
+### Issue: No matter what fixes i apply to to my model it doesn't show up
+
 please Make sure to keep an eye on capitalization in your bundle, prefabs that would be perfectly fine end up not being fine when they aren't properly capitalized. For instance, the "head" folder in the picture below absolutely needs to be lower case, and then make sure the custom prefab has an updated directory after changing it too.
 
 
