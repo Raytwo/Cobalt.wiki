@@ -115,5 +115,8 @@ Once that is done, you'll be able to find your built addressables in the `Librar
 ## Next steps
 Now, let's [get your bundle ready for use in an Engage mod](https://github.com/Raytwo/Cobalt/wiki/Editing-bundles-for-compatibility).
 
-## Sample project
-If you want a sample project to study, check out the [Pyra costume project](https://github.com/DivineDragonFanClub/pyra-costume), which was made following this guide!
+## Sample projects
+If you want a sample projects to study
+
+1. For models, check out the [Pyra costume project](https://github.com/DivineDragonFanClub/pyra-costume), which was made following this guide!
+2. For weapons, check out the [Raijinto mod](https://github.com/DivineDragonFanClub/raijinto-mod)
