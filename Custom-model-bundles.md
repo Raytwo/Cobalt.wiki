@@ -20,6 +20,11 @@ When you're done, click the ``Apply`` button (if you don't see it, you may need 
 
 ![Screenshot of the Inspector with the changes applies](https://cdn.discordapp.com/attachments/345670285040680982/1122885461283721256/image.png)
 
+If you are creating a custom oBody (map model), also need to set ``Avatar Definition`` to ``Create From This Model`` under the ``Rig`` tab.
+
+When you're done, click the ``Apply`` button.
+
+![Screenshot of Rig with changes applied](https://media.discordapp.net/attachments/701656476179103765/1198553516176838696/obodysettings.PNG)
 Next, navigate to the ``Materials`` tab and change the ``Location`` option to ``Use External Materials (Legacy)``. A ``Naming`` dropdown should show up, which you'll set to ``From Model's Material``.
 
 ![Example of how to unlock materials for editing](https://github.com/Raytwo/Cobalt/assets/3914917/fc9830fa-c118-4276-8bcc-b8e7f64763b1)
