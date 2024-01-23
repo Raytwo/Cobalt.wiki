@@ -16,6 +16,7 @@ The texture used is not going to be used in the game, it's just to see how it ca
 ![hair UV0](https://github.com/Raytwo/Cobalt/assets/149892592/c94dd19b-a00d-4007-97bd-3a3c71792a63)
 
 When you are UV Mapping UV0, the model you use might not actually be detailed enough to replicate how the Engage hairs look. You can either choose to edit it, but if you want to preserve the model, you should just shade the parts of the hair that will obviously be shaded, like underneath the hair, or underneath and/or around the bangs or strands.
+Be careful if you make any mesh edits at all, when you make your mesh edits you should import the FBX to unity regardless of if its ready or not to check tangents/normals.
 
 # UV1 / Angel Ring
 
