@@ -30,4 +30,4 @@
    * Appendix
       * [Reproducing a shader from the game](https://github.com/Raytwo/Cobalt/wiki/Reproducing-a-shader-from-the-game)
       * [Dealing with the Makeup values on female faces](https://github.com/Raytwo/Cobalt/wiki/Allow-female*-head-models-to-change-color-based-on-Assettable-skin-field)
-      *[Hair UV Maps](https://github.com/Raytwo/Cobalt/wiki/UV-Mapping-Hairs-that-fit-in-the-game)
+      * [Hair UV Maps](https://github.com/Raytwo/Cobalt/wiki/UV-Mapping-Hairs-that-fit-in-the-game)
