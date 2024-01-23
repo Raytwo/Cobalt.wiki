@@ -17,18 +17,18 @@ The texture used is not going to be used in the game, it's for demonstration, a 
 
 When you are UV Mapping UV0, the model you use might not actually be detailed enough to replicate how the Engage hairs look. You can either choose to edit it, but if you want to preserve the model, you should just shade the parts of the hair that will obviously be shaded, like underneath the hair, or underneath and/or around the bangs or strands.
 
-## UV1 / Angel Ring
+# UV1 / Angel Ring
 
 https://www.youtube.com/watch?v=OefqnUZFdt4
 Sometimes it might be better this way to UV map the angel ring than to do it by hand if the mesh has low detail.
 
-### Vertex Colors
+# Vertex Colors
 I will use blender to show how fire emblem engage uses vertex colors for gradients on hair.
 Red is for outlines, you should Ctrl K the whole mesh with this red before applying any vertex colors.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f5775f3b-9dce-4c53-a300-0b08ee2f2e92)
 
-Green is for darker hair gradients, look in this picture how Madeline's hair bangs from top to bottom go from pale blonde do dark yellow
+Green is for darker hair gradients, look in this picture how Madeline's hair bangs from top to bottom go from pale blonde, to dark yellow.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/04e2d0cd-452a-469a-ae52-f96a6231fc83)
 
