@@ -11,7 +11,7 @@ UV0 is what shows the game what's the darker hair colors and what's the normal c
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/8caff165-3304-4ae1-a646-3d39588fa5d2)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/d247f27e-5477-4a8f-89d2-7ce3c439d854)
 
-The texture used is not going to be used in the game, it's for demonstration, a 500x500 image that's 2 different colors on top and bottom will be good, here's one you can use to edit to see what the final hair might look like.
+The texture used is not going to be used in the game, it's just to see how it can look. A 500x500 image that's 2 different colors on top and bottom will be good, here's one you can use to edit to see what the final hair might look like. Just make sure to remove it in blender from mtHair
 
 ![hair UV0](https://github.com/Raytwo/Cobalt/assets/149892592/c94dd19b-a00d-4007-97bd-3a3c71792a63)
 
