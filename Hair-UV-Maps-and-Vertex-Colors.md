@@ -23,6 +23,19 @@ Be careful if you make any mesh edits at all, when you make your mesh edits you 
 https://www.youtube.com/watch?v=OefqnUZFdt4
 Sometimes it might be better this way to UV map the angel ring than to do it by hand if the mesh has low detail.
 
+## Visualizing where to put the angel ring
+
+Think of a UFO on top of the hair, abducting it and having the rays with the waves create a dome that wraps around the hair
+
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/a0d1c62b-adae-4bee-8383-ac7bb92a2388)
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/f2a424dd-cbe6-40a6-8ab4-11975d1e7bf9)
+
+Now can you see where to put them on here?
+
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/1d32b746-319a-46c4-befc-ed783c4a510b)
+
+
+
 # Vertex Colors
 I will use blender to show how fire emblem engage uses vertex colors for gradients on hair.
 Red is for outlines, you should Ctrl K the whole mesh with this red before applying any vertex colors.
