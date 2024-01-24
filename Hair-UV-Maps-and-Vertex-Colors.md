@@ -44,10 +44,15 @@ the pinkish red is caused by the blue.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/d88af0de-2024-4126-940d-8c12bdc7478d)
 
-Ctrl K the mesh to red, then mix green and blue, or use green and blue separately, to get the looks you want.
+MORE COLORS
+to use a gradient that will do what green and blue will do, simply use this color
 
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/baf1a30d-4838-4dbe-b4b9-0a81a3597688)
+
+Ctrl K the mesh to red, then mix green and blue, or use green and blue separately, to get the looks you want.
+If this still doesn't make sense, check out the pictures below for an official example.
 The left is Madeline's Hair, and the right is Marni's hair
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/8198b5cd-cdd7-4110-9658-d9940ffbf2f6)
 
-Madeline is a playable unit who can engage, while Marni isn't, can you see how the colors interact between each one now that the possibility of engaging is included in this hair?
+Madeline is a playable unit who can engage, while Marni isn't, can you see how the colors interact between each one now that the possibility of engaging is included in this hair, and how they mix?
