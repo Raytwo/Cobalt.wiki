@@ -29,10 +29,10 @@ Think of a UFO on top of the hair, abducting it and having the rays with the wav
 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/a0d1c62b-adae-4bee-8383-ac7bb92a2388)
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/31180432-ec93-4241-b93c-54ea4f433a37)
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/e6c9a08e-9169-4ee9-a3e9-379eacc07f80)
 
 Now can you see where to put them on here?
-Male Alear has 2 orange lines, while Female Alear has 3 and this is because depending on how tall or long hairs are, you may need to put 2-3 angel rings on them.
+Male Alear has 2 orange lines, while Yunaka has 4 and this is because depending on how tall or long hairs are, you may need to put 2-4 angel rings on them.
 However, use your best judgement at the end of the day. 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/1d32b746-319a-46c4-befc-ed783c4a510b)
