@@ -38,7 +38,7 @@ Green is for darker hair gradients, look in this picture how Madeline's hair ban
 Blue is for engage hair gradients
 A good example of seeing how blue effects gradient's is engage+ hair color 
 
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/cf10ad25-89fd-4782-be8b-7247059f289d)
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/f26a870e-6044-4853-bb25-f731a45896a6)
 
 the pinkish red is caused by the blue. 
 
