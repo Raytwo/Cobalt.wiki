@@ -33,6 +33,7 @@ Think of a UFO on top of the hair, abducting it and having the rays with the wav
 
 Now can you see where to put them on here?
 Male Alear has 2 orange lines, while Female Alear has 3 and this is because depending on how tall or long hairs are, you may need to put 2-3 angel rings on them.
+However, use your best judgement at the end of the day. 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/1d32b746-319a-46c4-befc-ed783c4a510b)
 
