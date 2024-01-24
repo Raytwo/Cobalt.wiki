@@ -6,7 +6,7 @@ UV0 is the shaded part of Hairs, examples of this would be here:
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/7612db17-d6a9-44f6-88f7-0e2fbb05e2f4)
 
 Hairs in Fire Emblem Engage do not have textures, instead the materials give the hair colors in the assettable, with some exceptions like Alear's hair.
-UV0 is what shows the game what's the darker hair colors and what's the normal colors. Here's an example.
+UV0 is what shows the game what's the darker hair colors and what's the normal colors. Here's an example with a custom model edited to fit how this works.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/8caff165-3304-4ae1-a646-3d39588fa5d2)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/d247f27e-5477-4a8f-89d2-7ce3c439d854)
