@@ -18,7 +18,9 @@ After loading for a tiny bit, you will be prompted for a ``settings.json`` file.
 
 <img width="311" alt="image showing settings.json" src="https://github.com/Raytwo/Cobalt/assets/3914917/acc77c57-ece8-4d32-9b9c-13ae4579976e">
 
-Provided you did everything right, your patched files will be located in the output directory of your choice, ready to be loaded by the game.
+It will say that the Shader file was skipped. That is supposed to happen, so don't worry, you did everything correctly.
+
+Provided you did everything right, your patched files will be located in the output directory of your choice, ready to be loaded by the game. 
 
 **(WARNING for older Cobalt version users)**: Your generated files must be replaced using the [file replacement](https://github.com/Raytwo/Cobalt/wiki/Mods#file-replacement) system from Cobalt. You cannot put your files in the Atmosphere romfs for this. TOML files are not needed anymore, so make sure to update Cobalt beforehand.
 
