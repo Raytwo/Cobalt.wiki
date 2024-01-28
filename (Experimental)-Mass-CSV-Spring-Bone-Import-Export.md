@@ -61,11 +61,10 @@ These can be mass loaded onto your custom prefab when you're ready.
 > [!CAUTION]
 > This section contains some speculation which hasn't fully be confirmed yet.
 
-If matched the costume size to the provided [base female model](https://github.com/DivineDragonFanClub/pyra-costume/tree/master/Resources/baseFemale) (or a similar sized model)  when exporting your FBX from Blender, make sure you export with scale 0.01, like so.
+If you matched the costume size to the provided [base female model](https://github.com/DivineDragonFanClub/pyra-costume/tree/master/Resources/baseFemale) (or a similar sized model), you need to make the scale `0.01` when exporting the FBX from Blender.
 ![image](https://github.com/Raytwo/Cobalt/assets/3914917/c54c8734-1344-48f7-a1da-d759aaaa7fd4)
 
 If you do not do this, you will end up importing a huge model.
-
 https://github.com/Raytwo/Cobalt/assets/3914917/7a77ddad-d596-4f74-b777-580e7b06cab0
 
 This will end up messing up any spring bones physics you import, because the game's spring bone physics are defined on the scale of the small pyra model, not the large one. While the imported values themselves will be correct, the spring job properties will be messed up.
