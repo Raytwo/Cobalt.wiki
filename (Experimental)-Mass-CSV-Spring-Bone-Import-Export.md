@@ -65,7 +65,8 @@ If you matched the costume size to the provided [base female model](https://gith
 ![image](https://github.com/Raytwo/Cobalt/assets/3914917/c54c8734-1344-48f7-a1da-d759aaaa7fd4)
 
 If you do not do this, you will end up importing a huge model.
-![image](https://github.com/Raytwo/Cobalt/assets/3914917/b3b781e0-a050-47b4-b8da-891097f8f415)(The selected GameObject is the correctly sized Pyra. You can't even see it on screen.)
+![image](https://github.com/Raytwo/Cobalt/assets/3914917/b3b781e0-a050-47b4-b8da-891097f8f415)
+(The selected GameObject is the correctly sized Pyra. You can't even see it on screen.)
 
 This will end up messing up any spring bones physics you import, because the game's spring bone physics are defined on the scale of the small pyra model, not the large one. While the imported values themselves will be correct, the spring job properties will be messed up.
 
