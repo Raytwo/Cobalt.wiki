@@ -104,7 +104,9 @@ You can now display the properties of the Shader by clicking on the > symbol on 
 
 ## Generating the files
 
-Now that your bundle is ready to be created, visit the ``Addressables Groups`` tab at the bottom, pick the ``Build`` menu and generate a new build using the default script.
+Now that your bundle is ready to be created, visit the ``Addressables Groups`` tab at the bottom, pick the ``Build`` menu and generate a new build using the default script. 
+
+If you've already generated the bundle but need to redo this part, don't delete anything, just follow the instructions above like normal, Unity will replace the old files by itself.
 
 ![Screenshot of the menu](https://cdn.discordapp.com/attachments/345670285040680982/1122899924003065896/image.png)
 
