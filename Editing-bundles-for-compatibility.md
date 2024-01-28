@@ -10,7 +10,9 @@ You'll need:
 Run the tool using your terminal of choice (cmd.exe for example) and pass the ``fix`` command, followed by the directory where you'd like to output the fixed files.
 
 Example:
-``bundle_tools.exe fix ./out/``
+``bundle_tools.exe fix (your directory here)``
+
+Make sure there are no space in the directory! Underscores (_) work as a replacement.
 
 After loading for a tiny bit, you will be prompted for a ``settings.json`` file. Pick the one from your Unity project, which should be located in ``(path of your Unity project)/Library/com.unity.addressables/aa/(Your OS Target)``
 
