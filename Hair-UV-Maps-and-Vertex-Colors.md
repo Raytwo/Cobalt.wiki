@@ -16,8 +16,6 @@ The example pictures don't look as good in game, always look at other hairs to c
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/4e6b6b25-3193-4f2b-9028-3a9ca0446b62)
 
-```
-
 ![hair UV0](https://github.com/Raytwo/Cobalt/assets/149892592/c94dd19b-a00d-4007-97bd-3a3c71792a63)
 
 When you are UV Mapping UV0, the model you use might not actually be detailed enough to replicate how the Engage hairs look. You can either choose to edit it, but if you want to preserve the model, you should just shade the parts of the hair that will obviously be shaded, like underneath the hair, or underneath and/or around the bangs or strands.
