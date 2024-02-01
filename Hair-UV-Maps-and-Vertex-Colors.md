@@ -12,6 +12,11 @@ UV0 is what shows the game what's the darker hair colors and what's the normal c
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/d247f27e-5477-4a8f-89d2-7ce3c439d854)
 
 The texture used is not going to be used in the game, it's just to see how it can look. A 500x500 image that's 2 different colors on top and bottom will be good, here's one you can use to edit to see what the final hair might look like. Just make sure to remove it in blender from mtHair
+The example pictures don't look as good in game, always look at other hairs to compare since the UV0 is sharper and smaller and jagged. Start by shading the parts that will obviously be shaded, such as the underneath the hair strands, find small openings and work from there.
+
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/4e6b6b25-3193-4f2b-9028-3a9ca0446b62)
+
+```
 
 ![hair UV0](https://github.com/Raytwo/Cobalt/assets/149892592/c94dd19b-a00d-4007-97bd-3a3c71792a63)
 
@@ -23,9 +28,12 @@ Be careful if you make any mesh edits at all, when you make your mesh edits you 
 https://www.youtube.com/watch?v=OefqnUZFdt4
 Sometimes it might be better this way to UV map the angel ring than to do it by hand if the mesh has low detail.
 
+
 ## Visualizing where to put the angel ring
 
 Think of a UFO on top of the hair, abducting it and having the rays with the waves create a dome that wraps around the hair
+Make sure that the strands on the hair are consistent. what I mean by this is make sure they go from left to right on the angelring.tga/.png image
+to better understand, the project from UV option does this naturally.
 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/a0d1c62b-adae-4bee-8383-ac7bb92a2388)
