@@ -3,7 +3,7 @@ Assuming you managed to [generate your own bundle](https://github.com/Raytwo/Cob
 I won't be holding your hand much here, as it mostly relies on your knowledge of bundle editing and so, only the necessary steps to take will be documented.
 
 You'll need:
-* [Bundle tools v0.2.3 (Windows)](https://cdn.discordapp.com/attachments/785273624109645865/1146547807797383289/bundle_tools.exe)
+* [Bundle tools v0.2.4 (Windows)](https://github.com/DivineDragonFanClub/divine-builder/blob/f0fba21d5a7ea3e7f99761fa4221109ee015c862/bundle_tools.exe)
 * [Bundle tools v0.2.3 (Apple Silicon)](https://cdn.discordapp.com/attachments/1065367882290176060/1151567863157620816/bundle_tools)
 
 ## Fixing dependencies
