@@ -21,8 +21,7 @@
   * [Plugin loading](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading)
 * Guides
    * Custom model bundles
-      * [Custom model bundles](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)
-      * [Making your bundle compatible](https://github.com/Raytwo/Cobalt/wiki/Editing-bundles-for-compatibility)
+      * [Custom model bundles](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
       * [Troubleshooting bundle creation](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-Bundle-Creation)
    * Spring Bones (physics)
       * [Adding physics to your bundle (WIP)](https://github.com/Raytwo/Cobalt/wiki/Spring-bones)
