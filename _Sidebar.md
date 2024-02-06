@@ -21,7 +21,6 @@
   * [Plugin loading](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading)
 * Guides
    * Custom model bundles
-      * [Setting up your Unity project](https://github.com/Raytwo/Cobalt/wiki/Setting-up-your-Unity-project)
       * [Custom model bundles](https://github.com/Raytwo/Cobalt/wiki/Custom-model-bundles)
       * [Making your bundle compatible](https://github.com/Raytwo/Cobalt/wiki/Editing-bundles-for-compatibility)
       * [Troubleshooting bundle creation](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-Bundle-Creation)
