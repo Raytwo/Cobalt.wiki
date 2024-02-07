@@ -12,7 +12,7 @@ Displays a notification at the top of the screen similar to when new activities 
 
 #### Example
 
-```
+```lua
 -- Display a notice with the message "Cobalt now supports custom Lua commands!"
 CobaltNotice("Cobalt now supports custom Lua commands!")
 ```
@@ -25,7 +25,7 @@ Adds an item in the inventory of a unit without displaying the popup (similar to
 - IID (`string`): IID of the item to give
 
 #### Example
-```
+```lua
 -- Silently add the Lollichop to Alear's inventory
 ItemGainSilent("PID_リュール", "IID_ロリポップ斧")
 -- Silently add the Lollichop to the convoy
@@ -42,7 +42,7 @@ Sets the job of a unit without displaying the class change animation. Resets the
 - WeaponMask (`number`, optional): Flags to add weapon proficiencies to the Unit after the job change
 
 #### Example
-```
+```lua
 -- Turns Clanne into a Mage Knight that's proficient with swords
 UnitSetJob("PID_クラン", "JID_マージナイト", 2)
 ```
@@ -56,7 +56,7 @@ Silently sets the level of the target unit, this change is cosmetic only and doe
 - Level (`number`): Level to assign to the unit
 
 #### Example
-```
+```lua
 -- Set Alear's level to 7
 UnitSetLevel("PID_リュール", 7)
 ```
@@ -69,7 +69,7 @@ Provide the unit with the job skill for its currently equipped job, disregarding
 PID (`string`): PID of the target unit
 
 #### Example
-```
+```lua
 -- Alear will now learn their job skill regardless of their level
 UnitLearnJobSkill("PID_リュール")
 ```
@@ -83,7 +83,7 @@ Opens a window listing all the items received as part of a reward
 - message_id (`string`): MSBT label of the message to display in the window
 
 #### Example:
-```
+```lua
 -- Gift the rewards for wave 3 of the Season Pass.
 ItemGift("Patch3特典", "")
 ```
@@ -92,7 +92,23 @@ ItemGift("Patch3特典", "")
 Opens the respective shop menu
 
 #### Example:
-```
+```lua
 -- Open the item shop menu
 MenuItemShopShow()
+```
+
+
+## HasPurchasedSeasonPass
+Returns a boolean to check if the player owns the season pass
+
+#### Example:
+```lua
+-- Check if the player has the purchased the Season Pass.
+local result = HasPurchasedSeasonPass()
+
+if result == true then
+    Log("Owns season pass")
+else
+    Log("Does not own season pass")
+end
 ```
