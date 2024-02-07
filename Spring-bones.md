@@ -1,5 +1,5 @@
 # Setup
-This springbone guide assumes that you have already [set up a Unity Project](https://github.com/Raytwo/Cobalt/wiki/Setting-up-your-Unity-project) for custom model bundles. Additionally you should familiarize yourself with setting up custom bundles before attempting to incorporate springbones into your models.
+This springbone guide assumes that you have already [set up a Unity Project](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)) for custom model bundles. Additionally you should familiarize yourself with setting up custom bundles before attempting to incorporate springbones into your models.
 This guide will not cover how to set up collisions on a model.
 ## Adding Springbone Libraries in your Unity Project
 Firstly, ensure that any existing Springbone assemblies are removed from your project i.e. any dlls or script assets relating to springbones, spring job manager, editor visualization, etc.
