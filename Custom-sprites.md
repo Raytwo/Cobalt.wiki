@@ -3,7 +3,7 @@ Using Cobalt, you can include custom sprites in your mod.
 - New job sprites are loaded from `/patches/icon/job/`
 - New item sprites are loaded from `/patches/icon/item/`
 - New skill sprites are loaded from `/patches/icon/skill/`
-- New facethumb sprites are loaded from `/patches/icon/facethumb/unit/``, ``/patches/icon/facethumb/emblem/``, ``/patches/icon/facethumb/bond/``
+- New facethumb sprites are loaded from `/patches/icon/facethumb/unit/`, `/patches/icon/facethumb/emblem/`, `/patches/icon/facethumb/bond/`
 - New bond ring face sprites are loaded `from /patches/icon/face/`.
 
 Dimensions (in pixels)
