@@ -35,7 +35,7 @@ The way Engage Hair angel rings are placed correlate to the hair, this can be an
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/682eeee3-4012-4976-9684-b1ae3103112d)
 
 Please take a look at the alignment of the circles and how It works with yunaka's hair. see how they get better as the hair goes down?
-Note that Yunaka has long hair, so she has 4 circles. Someone like Male alear, only has 2 because he has short hair.
+Note that Yunaka has long hair, and someone Male alear only has 2 because he has short hair. notice how the circles get bigger as they go down her hair which is getting wider?
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f9e0aca1-1f17-4fff-a2cd-1c2b438b3ff4)
 
