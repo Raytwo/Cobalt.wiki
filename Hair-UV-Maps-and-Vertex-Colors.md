@@ -37,7 +37,9 @@ The way anime hair can work sometimes is using spheres.
 Please take a look at the alignment of the circles and how It works with yunaka's hair. see how they get better as the hair goes down?
 
 
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/1d32b746-319a-46c4-befc-ed783c4a510b)
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/260654c5-750f-4e37-b588-add53e59ea5d)
+
+now, for your hair use this picture to help you understand where to put the angle rings
 
 
 
