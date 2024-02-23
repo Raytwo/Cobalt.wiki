@@ -29,18 +29,13 @@ Sometimes it might be better this way to UV map the angel ring than to do it by 
 
 ## Visualizing where to put the angel ring
 
-Think of a UFO on top of the hair, abducting it and having the rays with the waves create a dome that wraps around the hair
-Make sure that the strands on the hair are consistent. what I mean by this is make sure they go from left to right on the angelring.tga/.png image
-to better understand, the project from UV option does this naturally.
+If you've seen the other edit please forget about it this is a better way.
+The way anime hair can work sometimes is using spheres.
 
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/723bcba9-5a02-47e2-ae45-8918a327fd5e)
 
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/a0d1c62b-adae-4bee-8383-ac7bb92a2388)
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/e6c9a08e-9169-4ee9-a3e9-379eacc07f80)
+Please take a look at the alignment of the circles and how It works with yunaka's hair. see how they get better as the hair goes down?
 
-Male Alear has 2 orange lines, while Yunaka has 4 and this is because depending on how tall or long hairs are, you may need to put 2-4 angel rings on them.
-However, use your best judgement at the end of the day. 
-Generally the brightest part of the Angel Ring texture goes at the very top, in the example, it would go at the circle on the top of the green dome.
-Now, can you see where to put them on here?
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/1d32b746-319a-46c4-befc-ed783c4a510b)
 
