@@ -30,17 +30,21 @@ Sometimes it might be better this way to UV map the angel ring than to do it by 
 ## Visualizing where to put the angel ring
 
 If you've seen the other edit please forget about it this is a better way.
-The way anime hair can work sometimes is using spheres.
+The way Engage Hair angel rings are placed correlate to the hair, this can be an easy way to deduce where to put them.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/682eeee3-4012-4976-9684-b1ae3103112d)
 
 Please take a look at the alignment of the circles and how It works with yunaka's hair. see how they get better as the hair goes down?
+Note that Yunaka has long hair, so she has 4 circles. Someone like Male alear, only has 2 because he has short hair.
+
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/f9e0aca1-1f17-4fff-a2cd-1c2b438b3ff4)
+
 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/260654c5-750f-4e37-b588-add53e59ea5d)
 
 now, for your hair use this picture to help you understand where to put the angle rings
-
+Use this as a guide, and remember that it should be up to you whether it looks right or not, since stuff like this is on a character-by-character basis, theres no "rule" for how much angel rings they have
 
 
 # Vertex Colors
