@@ -32,7 +32,7 @@ Sometimes it might be better this way to UV map the angel ring than to do it by 
 If you've seen the other edit please forget about it this is a better way.
 The way anime hair can work sometimes is using spheres.
 
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/723bcba9-5a02-47e2-ae45-8918a327fd5e)
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/682eeee3-4012-4976-9684-b1ae3103112d)
 
 Please take a look at the alignment of the circles and how It works with yunaka's hair. see how they get better as the hair goes down?
 
