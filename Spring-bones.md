@@ -114,7 +114,8 @@ After the pivot is created, it should be assigned to its corresponding bone auto
 
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/b1dc4dc7-5ca5-48e4-a7ae-d0b2dffc48d0)
 
-**Important note for FEE models** - If you're using a bone chain from an FEE model that already has pivots you should delete the original pivot bones and create new ones, because the FBX import/export process may modify the bone axis settings of the pivot nodes
+> [WARNING]
+> If you're using a bone chain from an FEE model that already has pivots, you should delete the original pivot bones and create new ones, because the FBX import/export process may modify the bone axis settings of the pivot nodes
 
 **Collision Radius** - Collision radius determines the size of the collision node for a spring bone. Even if colliders are not created a bone can still collide with the ground, so this value needs to be set. 0.05 is a good radius for a reasonable collision sphere.
 
