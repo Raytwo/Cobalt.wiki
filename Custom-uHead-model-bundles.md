@@ -197,13 +197,11 @@ drag the uhead from the scene into the project tab like this
 
 select Original Prefab
 
-Now we're almost done. Here comes the fun part, now you can edit the eyes to the colors you want. just make sure these are toggled (im not sure if these are all correct, but for now they work)
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/267cc639-addf-41f7-a877-f25bc3540b3c)
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/86773029-e228-4ed4-9bc8-8e5bb6c952b3)
+Use these materials, as i can confirm they work, and it saves lots of time inputting values. theres something i must have put to make it work in there that i dont remember now, so please import this and put your uHead values from UABE over this. 
+https://cdn.discordapp.com/attachments/1065367994886262786/1216123713507037315/Materials.rar?ex=65ff3e77&is=65ecc977&hm=ed35538163f4f319aa0b00015847db2188617df07260ca94adb96e7ca53a1728&
+pat yourself on the back as well, you completed the guide!
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/28575620-7904-4501-9464-c09606f3a4d7)
 
-When the materials are correct, you're done! just make the bundle an addressable and its ready to be used
-pat yourself on the back as well
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/635d6394-80bd-49ba-9b94-08bf8ffea1e4)
 
 
 ## Material Color Info 
