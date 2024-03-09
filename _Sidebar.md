@@ -22,6 +22,7 @@
 * Guides
    * Custom model bundles
       * [Custom model bundles](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
+      * [Cutom uHead Bundles](https://github.com/Raytwo/Cobalt/wiki/Custom-uHead-model-bundles)
       * [Troubleshooting bundle creation](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-Bundle-Creation)
    * Spring Bones (physics)
       * [Adding physics to your bundle (WIP)](https://github.com/Raytwo/Cobalt/wiki/Spring-bones)
