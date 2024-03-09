@@ -4,11 +4,11 @@ I'm going to explain the process of importing heads, making animations, making e
 This guide is intended to be followed even if you nothing about this at all, for example if you used the template and have no idea how that works either, you can still follow this guide with no trouble. I will explain some things but know that its not necessary. 
 
 WHAT YOU WILL NEED BEFOREHAND FOR THE PROJECT
--Code Folder for Cobalt ()
--CharaEye Shader ()
+-Code Folder for Cobalt (https://cdn.discordapp.com/attachments/1065367994886262786/1216133692272152627/Code.rar?ex=65ff47c2&is=65ecd2c2&hm=98e3b06e1e0bde0f7ce143176f4d3e0b7d6c230d80ba5e73c498ca605c00ebe5&)
+-CharaEye Shader (https://cdn.discordapp.com/attachments/1065367994886262786/1216133912481501304/CharaEye.shader?ex=65ff47f7&is=65ecd2f7&hm=3988c7e5b47c28020fa98360ee4867a330cbf8a6a38c23b3984fc9b2ed94c870&)
 -Eye Decals (https://cdn.discordapp.com/attachments/1065367994886262786/1216093980467396719/Eye_Decals.rar?ex=65ff22c6&is=65ecadc6&hm=b6cadeb3ca698f0cd8bbe46386e2a5d592239a46146aee35411a4dfeaa054535&)
--Gradients such as Gradients_Skin, Gradients_Hair and Gradients_Eye ()
--Hair Multimap () This can be used with any hair that uses CharaHair
+-Gradients such as Gradients_Skin, Gradients_Hair and Gradients_Eye (https://cdn.discordapp.com/attachments/1065367994886262786/1216133912481501304/CharaEye.shader?ex=65ff47f7&is=65ecd2f7&hm=3988c7e5b47c28020fa98360ee4867a330cbf8a6a38c23b3984fc9b2ed94c870&)
+-Hair Multimap (https://cdn.discordapp.com/attachments/1065367994886262786/1216134459607482428/uHair_h554h_Multi.png?ex=65ff4879&is=65ecd379&hm=38b23196fa1c56d954cbd331010e2095dd75a86f963a221bf7e4e97097d38d18&) This can be used with any hair that uses CharaHair
 
 For this example, we're going to use panette's head and get rid of her cat eyes and make her normal 
 
