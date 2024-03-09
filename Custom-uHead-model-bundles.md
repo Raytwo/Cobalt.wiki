@@ -175,7 +175,39 @@ change this from 0 to 2
 Now, navigate to the scene hierarchy, and go here 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/5b7feaf7-e68f-4d9d-8654-b722d476b537)
 
-drag them to to Eyes, and put l eyeball into element 0, and r eyeball into element 1
+drag them to to Eyes, and put l_eyeball_jnt into element 0, and r_eyeball_jnt eyeball into element 1
 like this 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/8b0fdd5f-a0f5-4449-a2c6-bde9cef91577)
+
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/c2695357-a496-4598-b311-34c4f34337fa)
+Now drag the uHead scene object here like above.
+Your uhead in the scene's settings will look like this at this point
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/10345238-7a3c-4d9b-86f7-7f41ccb1f1df)
+
+now we have to tweak the settings. To make it simple, i will send the correct settings below for this specific uhead, make sure to match them up if you decide to use these.
+
+Please note your uhead will probably have different settings since all eyes are different. you will need to find them in the LookAtIK scripts in the original bundle with uabe if something looks off.
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/d4d03151-1ce3-474a-95b0-bacb68eeedc4)
+
+
+now that the settings are complete, we're almost right at the finish line! 
+drag the uhead from the scene into the project tab like this
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/7802ef8d-05ca-4ae9-9420-7e8174647116)
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/1d1a2f2b-1f6f-48b9-869a-49a007a44a00)
+
+select Original Prefab
+
+Now we're almost done. Here comes the fun part, now you can edit the eyes to the colors you want. just make sure these are toggled (im not sure if these are all correct, but for now they work)
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/267cc639-addf-41f7-a877-f25bc3540b3c)
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/86773029-e228-4ed4-9bc8-8e5bb6c952b3)
+
+When the materials are correct, you're done! just make the bundle an addressable and its ready to be used
+pat yourself on the back as well
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/635d6394-80bd-49ba-9b94-08bf8ffea1e4)
+
+
+## Material Color Info 
+
+Color Black is actually white, it’s always 1,1,1,1 for rgba, excluding emblems
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/fc53ae5d-ce51-4955-ac01-c1e684fb65d3)
 
