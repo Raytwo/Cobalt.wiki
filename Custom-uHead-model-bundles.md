@@ -4,6 +4,7 @@ I'm going to explain the process of importing heads, making animations, making e
 This guide is intended to be followed even if you nothing about this at all, for example if you used the template and have no idea how that works either, you can still follow this guide with no trouble. I will explain some things but know that its not necessary. 
 
 WHAT YOU WILL NEED BEFOREHAND FOR THE PROJECT
+
 -Code Folder for Cobalt (https://cdn.discordapp.com/attachments/1065367994886262786/1216133692272152627/Code.rar?ex=65ff47c2&is=65ecd2c2&hm=98e3b06e1e0bde0f7ce143176f4d3e0b7d6c230d80ba5e73c498ca605c00ebe5&)
 
 -CharaEye Shader (https://cdn.discordapp.com/attachments/1065367994886262786/1216133912481501304/CharaEye.shader?ex=65ff47f7&is=65ecd2f7&hm=3988c7e5b47c28020fa98360ee4867a330cbf8a6a38c23b3984fc9b2ed94c870&)
