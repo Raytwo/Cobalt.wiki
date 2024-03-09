@@ -200,8 +200,8 @@ select Original Prefab
 Use these materials, as i can confirm they work, and it saves lots of time inputting values. theres something i must have put to make it work in there that i dont remember now, so please import this and put your uHead values from UABE over this. 
 https://cdn.discordapp.com/attachments/1065367994886262786/1216123713507037315/Materials.rar?ex=65ff3e77&is=65ecc977&hm=ed35538163f4f319aa0b00015847db2188617df07260ca94adb96e7ca53a1728&
 pat yourself on the back as well, you completed the guide!
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/28575620-7904-4501-9464-c09606f3a4d7)
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/7fa7adde-064f-4eb2-bce1-2425c50491e9)
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/214cf185-02d8-4c5c-aebf-2198c19ce96a)
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/70495677-77cb-4457-8380-b46fc438629a)
 
 
 
