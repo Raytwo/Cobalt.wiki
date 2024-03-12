@@ -233,21 +233,29 @@ Your uHead in the scene's settings should look like this.
 
 Now we have to tweak the settings. To make it simple, i will send the correct settings below for this specific uhead, make sure to match them up if you decide to use these.
 
-Please note your uhead will probably have different settings since all eyes are different. you will need to find them in the LookAtIK scripts in the original bundle with uabe if something looks off.
+Please note your uHead will probably have different settings, since all eyes are different. You will need to find them in the LookAtIK scripts in the original bundle with UABE if something looks off.
+To find these, here's a picture to help you find what you're looking for.
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/656e325f-d210-4867-9856-1144c02c019a)
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/d4d03151-1ce3-474a-95b0-bacb68eeedc4)
 
 
-now that the settings are complete, we're almost right at the finish line! 
+Now that the settings are complete, we're almost right at the finish line! 
 drag the uhead from the scene into the project tab like this
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/7802ef8d-05ca-4ae9-9420-7e8174647116)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/1d1a2f2b-1f6f-48b9-869a-49a007a44a00)
 
 select Original Prefab
 
 Use these materials, as i can confirm they work, and it saves lots of time inputting values. theres something i must have put to make it work in there that i dont remember now, so please import this and put your uHead values from UABE over this. 
+
 https://cdn.discordapp.com/attachments/1065367994886262786/1216123713507037315/Materials.rar?ex=65ff3e77&is=65ecc977&hm=ed35538163f4f319aa0b00015847db2188617df07260ca94adb96e7ca53a1728&
+
 Pat yourself on the back, you completed the guide!
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/214cf185-02d8-4c5c-aebf-2198c19ce96a)
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/70495677-77cb-4457-8380-b46fc438629a)
 
 
