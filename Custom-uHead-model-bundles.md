@@ -15,8 +15,7 @@ WHAT YOU WILL NEED BEFOREHAND FOR THE PROJECT
 
 -Hair Multimap (https://cdn.discordapp.com/attachments/1065367994886262786/1216134459607482428/uHair_h554h_Multi.png?ex=65ff4879&is=65ecd379&hm=38b23196fa1c56d954cbd331010e2095dd75a86f963a221bf7e4e97097d38d18&) 
 
-***
-This can be used with any hair that uses CharaHair
+-This can be used with any hair that uses CharaHair
 
 For this example, we're going to use Panette's head and get rid of her cat eyes to make her normal.
 
