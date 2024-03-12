@@ -64,7 +64,8 @@ Change the setting to the image below.
 ## Extracting Animations, and the Animation Controllers
 
 We have the generic animations for the head included in the FBX, but now we'll need the specific animations for the head, as well as the things that tell them what animations are which. This part has a good amount of dragging and dropping, so make sure to be careful what you're dragging.
-We can use the software AssetRipper to extract these things, which can be downloaded here 
+We can use the software AssetRipper to extract these things, which can be downloaded here.
+ 
 https://nightly.link/AssetRipper/AssetRipper/workflows/publish/master/AssetRipper_win_x64.zip (Windows)
 https://nightly.link/AssetRipper/AssetRipper/workflows/publish/master/AssetRipper_mac_x64.zip (Mac)
 https://nightly.link/AssetRipper/AssetRipper/workflows/publish/master/AssetRipper_linux_x64.zip (Linux)
@@ -81,28 +82,27 @@ We need to change the version for AssetRipper which can be done here
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/4216e785-10a8-4f62-93bc-5e6e0fd10ba1)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/de2c8788-a1f8-4bdc-b82b-ba8133b0bec8)
 
-Now click Save
-Go to Open file 
+Now click Save, and go to Open File.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/645e823a-adb8-4ca2-adb0-7f0903c09cf7)
 
-Lets go back to where we copied our bundle to, and select the Bundle
+Lets go back to where we copied our bundle to, and select the Bundle.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/8280de87-db89-4034-827f-eb5daced0000)
 
-Click on view loaded files 
+Click on view loaded files. 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/41eea1eb-5a0c-49f0-a704-76c7160e7a49)
 
-Select Export all files
+Select Export all files.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/df4d9901-2018-445f-b5b0-895384ddc21e)
 
-And lets put the output to our Animations Folder 
+Put the output to our Animations Folder.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/01d8d6b5-721b-4efa-9cdc-bb6f79baf8e9)
 
-Now we have our animations and your output folder should look like this
+Your output folder should look like this.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fda669a5-96bd-4585-aecb-b1d703f05c7c)
 
@@ -110,33 +110,33 @@ Now we have our Animation controllers, Override Controllers, and animations for 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/8f1896d0-c492-4710-9f91-3275a5e49f72)
 
-Drag The AC_Face and AC_Face.meta Controllers like this
+Drag The AC_Face and AC_Face.meta Controllers to the project tab here.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/d5e49b8d-c9cf-4442-b1da-e613682a4912)
 
-We will do the same with AOC_Facial_c453.overrideController and AOC_Facial_c453.overrideController.meta
+Do the same with AOC_Facial_c453.overrideController and AOC_Facial_c453.overrideController.meta
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fcc9ae7e-17c6-4c56-9b21-6c9ea238b766)
 
-Now, go to animationclip, and drag out the animations EXECPT for the 000 ones, it should be like this 
+Now, go to AnimationClip, and drag out the animations except for the 000 ones to the project tab here.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/7885c8c2-cba1-472c-8461-1c46b2fa3827)
 
-Drag the uHead_c453Avatar.asset and uHead_c453Avatar.asset.meta files like this
+Drag the uHead_c453Avatar.asset and uHead_c453Avatar.asset.meta files to the project tab here.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/c246feeb-24cd-4592-a8f2-23181f4896df)
 
-your folder should look like this
+The Folder should look like this.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/ed3d1aca-26bc-4a88-b20f-20b73ee54449)
 
-or this, if you opened the FBX
+If you opened the FBX, it should look like this instead.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/608f1288-87cd-4b0f-95cb-8f1b10a57a3b)
 
+We need to get the model looking little closer to the base game so we can see the animations better. The materials need to be properly assigned; they need to have these shaders. 
+Drag the Albedo and Multi into your Materials folder.
 
-
-Now lets get the model look a little close to the base game so we can see the animations better. For this you just need to have the materials properly assigned. They should have these shaders. Drag the albedo and multi into your Materials folder.
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/8e16b8bf-4e56-4e3a-bd0a-b2e0d36e8df0)
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fb844d99-3174-4b3c-8362-399259c4be00)
@@ -147,7 +147,7 @@ Now lets get the model look a little close to the base game so we can see the an
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fa4d51d2-dd8e-4279-a86f-c70548ad0b4f)
 
-we can assign the Correct Images. To save time when writing this im going to post the pics, but later on i will also explain. 
+We can assign the Correct Images. To save time when writing this im going to post the pics, but later on i will also explain. 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/2168cc81-45aa-474a-9051-748c069d443e)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/4a6d2211-e2c1-410e-a963-305a1bd8486e)
