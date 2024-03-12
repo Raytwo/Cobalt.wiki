@@ -15,81 +15,123 @@ WHAT YOU WILL NEED BEFOREHAND FOR THE PROJECT
 
 -Hair Multimap (https://cdn.discordapp.com/attachments/1065367994886262786/1216134459607482428/uHair_h554h_Multi.png?ex=65ff4879&is=65ecd379&hm=38b23196fa1c56d954cbd331010e2095dd75a86f963a221bf7e4e97097d38d18&) This can be used with any hair that uses CharaHair
 
-For this example, we're going to use panette's head and get rid of her cat eyes and make her normal 
+For this example, we're going to use Panette's head and get rid of her cat eyes and make her normal 
 
-we can search up her japanese name in the Assettable, and then it will tell us what uHead she uses
+Search up what head you're going to use in the Assettable. They're what the Japanese names would be in English, so someone like Panette, would be Panetone.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/7f733b81-ee2d-4a5c-9bc0-e04f67bc7424)
-now we can go to the game dump and take it 
+
+Search up the uHead Bundle name in your dump folder.
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f733c853-0f1c-4f02-9b90-9bc94a4ed060)
-Now we can use assetstudio to rip this model (We dont have to open it, we just need to drag the FBX to the project)
-Use this version of assetstudio https://cdn.discordapp.com/attachments/1126959035908886619/1133843336176861295/FE_Engage_Asset_Studio.rar?ex=65fb38e5&is=65e8c3e5&hm=885c7c4d027ff1f370dd6a0507bf037d99fdd6e7bac0353a0e3a46ef4f51bcc0&
-press what is selected HERE, otherwise we wont be able to get the necessary animations for the head
+
+Now we can use Assetstudio to rip this model (we dont have to open it, just need to drag the FBX to the project)
+Use this version of Assetstudio https://cdn.discordapp.com/attachments/1126959035908886619/1133843336176861295/FE_Engage_Asset_Studio.rar?ex=65fb38e5&is=65e8c3e5&hm=885c7c4d027ff1f370dd6a0507bf037d99fdd6e7bac0353a0e3a46ef4f51bcc0&
+
+Make sure to press this specific option, otherwise we will not be able to get the necessary animations for the uHead.
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/0a817a3c-dcb6-447c-a4c3-ae2c8b4d877e)
-rename the FBX model from uHead_c453 (merge).fbx, to uHead_c19.fbx in this case
-We can move on to the next part 
+
+Since its a new bundle, we need to give the uHead a new number. Any number for new bundles is fine, as long as it fits aligns with the naming of bundles of the same type.
+Now, we can move on to the next part.
+
 ## Setting up the folder hierarchy
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/3f47a2f2-c0f0-4e14-9277-c2d1817e48ea)
 
-Here is the folder hierarchy for uHeads. c011 was the first example i did, and we're going to use c019
-Now drag the FBX file into the Prefabs folder. don't worry if it looks messed up, this is normal
-we need to change some settings for the uhead, these are what the settings will be when you first import it 
+Here is the folder hierarchy for uHeads. We're going to choose to go with uHead_c019 for this case.
+Drag the FBX file into the Prefabs folder, and don't worry if it looks messed up, this is normal.
+We need to change some settings for the uHead, these are what the settings will be when you first import it.
+ 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/9970bd7e-72ad-485e-a373-2869fbe3c51c)
-we'll need to change it to this, i put what i changed in red
+
+We'll need to change it to this, please put what I colored red.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/1647c003-afb6-495f-9e9f-109b7c73a36d)
-Navigate to the materials section, and press this 
+
+Navigate to the materials section, and press the following.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f712ed60-f762-4348-a622-4514453e23cd)
-Navigate to the Animation tab
-the settings will appear like this
+
+Navigate to the Animation tab, the settings will appear like this.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/0b7dbbd3-75d0-419c-9ef1-c3ba9ae95655)
-just change the setting to this
+
+Change the setting to the image below.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f69dad61-bbd4-4d05-9d6b-6bb6e2983cd6)
 
 
 
-## Extracting Animations, and the animation controllers (Have the model animate and look normal)
+## Extracting Animations, and the Animation Controllers
 
-We have the generic animations for the head included in the FBX, but now we'll need the specific animations for the head, as well as the things that tell them what animations are which. this part has alot of dragging and dropping
+We have the generic animations for the head included in the FBX, but now we'll need the specific animations for the head, as well as the things that tell them what animations are which. This part has a good amount of dragging and dropping, so make sure to be careful what you're dragging.
 We can use the software AssetRipper to extract these things, which can be downloaded here 
 https://nightly.link/AssetRipper/AssetRipper/workflows/publish/master/AssetRipper_win_x64.zip (Windows)
 https://nightly.link/AssetRipper/AssetRipper/workflows/publish/master/AssetRipper_mac_x64.zip (Mac)
 https://nightly.link/AssetRipper/AssetRipper/workflows/publish/master/AssetRipper_linux_x64.zip (Linux)
 
-When opened, it should look like this 
+When opened, it should look like this.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f897737b-f898-4c2e-ba88-5c32c0cd8d9e)
 Make sure to follow these steps
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/96fe3051-e3cc-4cb6-a0c4-4ed575c85db2)
+
 We need to change the version for AssetRipper which can be done here
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/4216e785-10a8-4f62-93bc-5e6e0fd10ba1)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/de2c8788-a1f8-4bdc-b82b-ba8133b0bec8)
+
 Now click Save
 Go to Open file 
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/645e823a-adb8-4ca2-adb0-7f0903c09cf7)
 
 Lets go back to where we copied our bundle to, and select the Bundle
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/8280de87-db89-4034-827f-eb5daced0000)
 
 Click on view loaded files 
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/41eea1eb-5a0c-49f0-a704-76c7160e7a49)
+
 Select Export all files
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/df4d9901-2018-445f-b5b0-895384ddc21e)
+
 And lets put the output to our Animations Folder 
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/01d8d6b5-721b-4efa-9cdc-bb6f79baf8e9)
+
 Now we have our animations and your output folder should look like this
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fda669a5-96bd-4585-aecb-b1d703f05c7c)
-Now we have our Animation controllers, Override Controllers, and animations for the face at our dispoal.
+
+Now we have our Animation controllers, Override Controllers, and animations for the face at our disposal.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/8f1896d0-c492-4710-9f91-3275a5e49f72)
+
 Drag The AC_Face and AC_Face.meta Controllers like this
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/d5e49b8d-c9cf-4442-b1da-e613682a4912)
+
 We will do the same with AOC_Facial_c453.overrideController and AOC_Facial_c453.overrideController.meta
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fcc9ae7e-17c6-4c56-9b21-6c9ea238b766)
+
 Now, go to animationclip, and drag out the animations EXECPT for the 000 ones, it should be like this 
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/7885c8c2-cba1-472c-8461-1c46b2fa3827)
+
 Drag the uHead_c453Avatar.asset and uHead_c453Avatar.asset.meta files like this
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/c246feeb-24cd-4592-a8f2-23181f4896df)
+
 your folder should look like this
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/ed3d1aca-26bc-4a88-b20f-20b73ee54449)
+
 or this, if you opened the FBX
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/608f1288-87cd-4b0f-95cb-8f1b10a57a3b)
 
 
