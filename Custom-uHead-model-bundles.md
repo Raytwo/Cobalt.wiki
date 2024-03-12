@@ -222,16 +222,16 @@ change this from 0 to 2
 Now, navigate to the scene hierarchy, and go here 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/5b7feaf7-e68f-4d9d-8654-b722d476b537)
 
-drag them to to Eyes, and put l_eyeball_jnt into element 0, and r_eyeball_jnt eyeball into element 1
+Drag them to to Eyes, and put l_eyeball_jnt into element 0, and r_eyeball_jnt eyeball into element 1
 like this 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/8b0fdd5f-a0f5-4449-a2c6-bde9cef91577)
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/c2695357-a496-4598-b311-34c4f34337fa)
 Now drag the uHead scene object here like above.
-Your uhead in the scene's settings will look like this at this point
+Your uHead in the scene's settings should look like this.
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/10345238-7a3c-4d9b-86f7-7f41ccb1f1df)
 
-now we have to tweak the settings. To make it simple, i will send the correct settings below for this specific uhead, make sure to match them up if you decide to use these.
+Now we have to tweak the settings. To make it simple, i will send the correct settings below for this specific uhead, make sure to match them up if you decide to use these.
 
 Please note your uhead will probably have different settings since all eyes are different. you will need to find them in the LookAtIK scripts in the original bundle with uabe if something looks off.
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/d4d03151-1ce3-474a-95b0-bacb68eeedc4)
@@ -246,7 +246,7 @@ select Original Prefab
 
 Use these materials, as i can confirm they work, and it saves lots of time inputting values. theres something i must have put to make it work in there that i dont remember now, so please import this and put your uHead values from UABE over this. 
 https://cdn.discordapp.com/attachments/1065367994886262786/1216123713507037315/Materials.rar?ex=65ff3e77&is=65ecc977&hm=ed35538163f4f319aa0b00015847db2188617df07260ca94adb96e7ca53a1728&
-pat yourself on the back as well, you completed the guide!
+Pat yourself on the back, you completed the guide!
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/214cf185-02d8-4c5c-aebf-2198c19ce96a)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/70495677-77cb-4457-8380-b46fc438629a)
 
@@ -254,6 +254,9 @@ pat yourself on the back as well, you completed the guide!
 
 ## Material Color Info 
 
-Color Black is actually white, it’s always 1,1,1,1 for rgba, excluding emblems
+Color Black is actually white, it’s always 1,1,1,1 for rgba, excluding emblems.
+Make sure to keep it this way if you're making normal eyes, it will look different in-game if it's not these values.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fc53ae5d-ce51-4955-ac01-c1e684fb65d3)
 
+Males and Females share the same EyeBase, but not the same EyeDecals, or EyeHLDecals.
