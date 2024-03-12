@@ -3,7 +3,7 @@ This guide is about making uHead models from scratch in the unity project, with 
 I'm going to explain the process of importing heads, making animations, making eyes work, making mouths work, and the materials and shaders.
 This guide is intended to be followed even if you nothing about this at all, for example if you used the template and have no idea how that works either, you can still follow this guide with no trouble. I will explain some things but know that its not necessary. 
 
-WHAT YOU WILL NEED BEFOREHAND FOR THE PROJECT
+### What you'll need beforehand.
 
 -Code Folder for Cobalt (https://cdn.discordapp.com/attachments/1065367994886262786/1216133692272152627/Code.rar?ex=65ff47c2&is=65ecd2c2&hm=98e3b06e1e0bde0f7ce143176f4d3e0b7d6c230d80ba5e73c498ca605c00ebe5&)
 
@@ -16,6 +16,8 @@ WHAT YOU WILL NEED BEFOREHAND FOR THE PROJECT
 -Hair Multimap (https://cdn.discordapp.com/attachments/1065367994886262786/1216134459607482428/uHair_h554h_Multi.png?ex=65ff4879&is=65ecd379&hm=38b23196fa1c56d954cbd331010e2095dd75a86f963a221bf7e4e97097d38d18&) 
 
 -This can be used with any hair that uses CharaHair
+
+### Guide
 
 For this example, we're going to use Panette's head and get rid of her cat eyes to make her normal.
 
