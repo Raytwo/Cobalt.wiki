@@ -17,7 +17,7 @@ This guide is intended to be followed even if you nothing about this at all, for
 
 -This can be used with any hair that uses CharaHair
 
-### Guide
+### Beginning
 
 For this example, we're going to use Panette's head and get rid of her cat eyes to make her normal.
 
@@ -278,7 +278,7 @@ Pat yourself on the back, you completed the guide!
 
 
 
-## Important Information
+## End, and Important Information.
 
 Color Black is actually white, it’s always 1,1,1,1 for rgba, excluding emblems.
 Make sure to keep it this way if you're making normal eyes, it will look different in-game if it's not these values.
