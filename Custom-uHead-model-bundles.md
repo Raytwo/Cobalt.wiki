@@ -233,10 +233,6 @@ Your uHead in the scene's settings should look like this.
 
 Now we have to tweak the settings. To make it simple, i will send the correct settings below for this specific uhead, make sure to match them up if you decide to use these.
 
-Please note your uHead will probably have different settings, since all eyes are different. You will need to find them in the LookAtIK scripts in the original bundle with UABE if something looks off.
-To find these, here's a picture to help you find what you're looking for.
-
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/656e325f-d210-4867-9856-1144c02c019a)
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/d4d03151-1ce3-474a-95b0-bacb68eeedc4)
 
@@ -261,7 +257,7 @@ Pat yourself on the back, you completed the guide!
 
 
 
-## Material Color Info 
+## Important Information
 
 Color Black is actually white, it’s always 1,1,1,1 for rgba, excluding emblems.
 Make sure to keep it this way if you're making normal eyes, it will look different in-game if it's not these values.
@@ -269,3 +265,8 @@ Make sure to keep it this way if you're making normal eyes, it will look differe
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fc53ae5d-ce51-4955-ac01-c1e684fb65d3)
 
 Males and Females share the same EyeBase, but not the same EyeDecals, or EyeHLDecals.
+
+Please note your uHead will probably have different settings, since all eyes are different. You will need to find them in the LookAtIK scripts in the original bundle with UABE if something looks off.
+To find these, here's a picture to help you find what you're looking for.
+
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/656e325f-d210-4867-9856-1144c02c019a)
