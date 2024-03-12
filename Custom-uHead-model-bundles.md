@@ -147,7 +147,7 @@ Drag the Albedo and Multi into your Materials folder.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fa4d51d2-dd8e-4279-a86f-c70548ad0b4f)
 
-We can assign the Correct Images. To save time when writing this im going to post the pics, but later on i will also explain. 
+Please reference the images below for the Materials. The Albedo and Multi will differ if you use a head other than Panette's, since everyone has a unique Texture.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/2168cc81-45aa-474a-9051-748c069d443e)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/4a6d2211-e2c1-410e-a963-305a1bd8486e)
@@ -156,61 +156,78 @@ We can assign the Correct Images. To save time when writing this im going to pos
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/1e237400-8043-44ac-832f-443f4391aa6e)
 
 Now with the shaders implemented and the materials being correct, it should look like this 
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/b0351517-ebb3-4aa8-be0a-5f6ffd2d36b1)
 
-Here is the part where we need to drag and drop alot. Double click on AC_Face
-Make sure you are in 'Base Layer'
+Double click on AC_Face, and make sure you are in 'Base Layer'
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/d5870af4-46f4-4b41-9320-239a05c54972)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/706b4c33-be66-47b2-9e4f-292ee3459ecc)
 
 
-we need to drag the 000 animations over to the controller
+Drag the 000 animations over to the controller.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/0cd6e907-35d4-40c4-8fdb-62e6254743df)
 
-basically, we need to drag the red things to the blue things, and make sure they correspond to the naming. 
-click on one of the blue things, and make sure to drag and drop the red thing that has the same name, there is a exceptions to this
-the Beaten blue thing should be Pain
+We need to drag the Underlined Red Objects to the Blue Objects. They need to correspond to the naming. 
+There is one exception to this, the Beaten Blue Object should use Pain.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/07627632-853d-4e18-9dd4-f2aae5770855)
 
 
 Now that we've matched them all, we need to go to the LipA layer, and select the corresponding animation for it. Click on the LipA layer
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/5aa4e995-1121-412f-a5c8-c0e310f413f3)
+
 Now do the same for LipI, LipU, LipE, and LipO
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/4c7cb99a-ba30-4f58-a4ec-c692a8bbcab4)
 
 Now that we assigned the 000 Animations, we need to select the Animations that the face has for its own. click on AOC_Facial_c453
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f758c766-b0e0-4d4c-8675-1a9d274449dc)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/7f527ece-2cb6-46c4-b7b2-91e6d81df06f)
 
-we now have to match each animation, with the animations we pulled from assetripper. 
+We now have to match each animation, with the animations we pulled from AssetRipper. 
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/c2c982bf-f1a4-43e1-bebe-1c70f4a6f7b3)
 
-it should look like this 
+It should look like this.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/448a2b40-373c-47e7-88c2-425a469b0c77)
 
 ## Assigning Proper Avatar in the Scene
+
 Drag your uHead in the Scene
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/582bb728-09bc-40f8-907d-65a36115b792)
 
 Drag the avatar you extracted with assetripper and assign it to the uHead in the scene, and drag AOC_Facial_c453 to the Controller tab, then click Apply Root Motion.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fcd9497e-a304-4123-8251-6a988cc3a5b2)
+
 if you've done these steps correctly, you can check clicking on one of the animations not in the FBX, and dragging the uhead from the scene into the preview inspector
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/c0534248-ae85-4a09-b3e1-64aaf7766364)
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/89587467-ffeb-4303-88c1-e3bcd57ee665)
 
 ## Assigning Scripts for the Eyes
 
-as of writing this the settings for eye scripts isnt completely accurate and is a bit wonky. but this wont be for long 
-drag EventCharacterMouthController from the bridge folder in the code Folder from Cobalt onto to uHead in the Scene like this.
+As of writing this the settings for eye scripts isnt completely figured out, and is a bit wonky.
+Drag EventCharacterMouthController from the bridge folder in the code Folder from Cobalt onto to uHead in the Scene like this.
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f4c06105-4ec8-4593-afa0-9bea28194e3f)
+
 Drag LookAtIKRotationLimit_Bridge from the bridge folder in the code Folder from Cobalt onto the uHead in the Scene like this
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/304f288c-b7b8-4a0c-9826-75c90b923156)
+
 Drag LookAtIK from the RootMotion folder in the code Folder from Cobalt onto the uHead in the Scene like this
+
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/eb9e602c-e5d7-463b-a0c1-3cfe18519061)
 
-the object selected in the scene should look like this 
+The object selected in the scene should look like this 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/e8ae44fd-f816-4a11-af87-c27ae281e32e)
 
 Now we'll need to adjust the settings, and add the eye scripts to the eyeballs
