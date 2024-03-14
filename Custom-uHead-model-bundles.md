@@ -268,6 +268,8 @@ Use these materials, as i can confirm they work, and it saves lots of time input
 
 https://cdn.discordapp.com/attachments/1065367994886262786/1216123713507037315/Materials.rar?ex=65ff3e77&is=65ecc977&hm=ed35538163f4f319aa0b00015847db2188617df07260ca94adb96e7ca53a1728&
 
+To know more about making Custom Bundles to be used in game, please refer to https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)
+
 Pat yourself on the back, you completed the guide!
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/214cf185-02d8-4c5c-aebf-2198c19ce96a)
@@ -289,3 +291,4 @@ Please note your uHead will probably have different settings, since all eyes are
 To find these, here's a picture to help you find what you're looking for.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/656e325f-d210-4867-9856-1144c02c019a)
+
