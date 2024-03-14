@@ -208,7 +208,10 @@ Drag the avatar you extracted with assetripper and assign it to the uHead in the
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fcd9497e-a304-4123-8251-6a988cc3a5b2)
 
-if you've done these steps correctly, you can check clicking on one of the animations not in the FBX, and dragging the uhead from the scene into the preview inspector
+If you've done these steps correctly, you can check if the Transforms are correct by selecting an animation that is not c000 (In our case, it's c453) and dragging the Prefab we made here.
+
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/ceaf3888-d750-4d85-960e-08f0a8af4e14)
+
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/c0534248-ae85-4a09-b3e1-64aaf7766364)
 
