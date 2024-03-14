@@ -159,7 +159,7 @@ Please reference the images below for the Materials. The Albedo and Multi will d
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/34d4cf6f-499d-44b3-989e-9b31459d1058)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/1e237400-8043-44ac-832f-443f4391aa6e)
 
-Now with the shaders implemented and the materials being correct, it should look like this 
+If you changed the uHead materials to use the Albedo and Multi, and/or the correct settings above, then the shader will automatically set the textures for your head to be viewed in the Inspector Tab.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/b0351517-ebb3-4aa8-be0a-5f6ffd2d36b1)
 
@@ -171,12 +171,10 @@ Double click on AC_Face, and make sure you are in 'Base Layer'
 
 Drag the 000 animations over to the controller.
 
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/0cd6e907-35d4-40c4-8fdb-62e6254743df)
-
 We need to drag the Underlined Red Objects to the Blue Objects. They need to correspond to the naming. 
 There is one exception to this, the Beaten Blue Object should use Pain.
 
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/07627632-853d-4e18-9dd4-f2aae5770855)
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/0cd6e907-35d4-40c4-8fdb-62e6254743df)
 
 
 Now that we've matched them all, we need to go to the LipA layer, and select the corresponding animation for it. Click on the LipA layer
