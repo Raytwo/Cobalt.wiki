@@ -55,7 +55,7 @@ Navigate to the materials section, and press the following.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f712ed60-f762-4348-a622-4514453e23cd)
 
-Navigate to the Animation tab, the settings will appear like this.
+Navigate to the Rig tab, the settings will appear like this.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/0b7dbbd3-75d0-419c-9ef1-c3ba9ae95655)
 
