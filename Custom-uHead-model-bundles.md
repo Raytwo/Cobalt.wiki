@@ -299,5 +299,8 @@ EyeHL & mucous meshes are missing vertex groups and need to be parented.
 Easiest way to give them the vertex groups is this tool: https://mmemoli.gumroad.com/l/tOKEh [ can pay or just put in 0 to get it for free ]
 In the Mesh Data Transfer panel, use the face as the Source, click the teeth / eye mesh, and click to transfer vertex groups.
 
+![image](https://github.com/Raytwo/Cobalt/assets/149892592/1ee2e1f5-352d-4b73-8964-f9aca7674510)
+
+If this is not in c_root_jnt Vertex Group for your EyeHL, or your EyeHL has no Vertex Groups, it means Blender didn't import them with the mesh. 
 After that, it's a matter of parenting them to the proper bones.
 
