@@ -292,3 +292,8 @@ To find these, here's a picture to help you find what you're looking for.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/656e325f-d210-4867-9856-1144c02c019a)
 
+### Known Issues
+
+TheEventCharacterMouthController is still not correctly implemented, I'm working on a way to fix it still.
+
+Currently, Edited uHeads in Blender have the EyeHL missing, which might be due to something in Blender changing the Materials. Using exported heads straight from AssetStudio will have the EyeHL appearing normal.
