@@ -292,8 +292,12 @@ To find these, here's a picture to help you find what you're looking for.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/656e325f-d210-4867-9856-1144c02c019a)
 
-### Known Issues
+If you are editing a uHead in Blender, you'll need to do these steps to ensure EyeHL and Mucous Vertex groups are correctly implemented.
 
-TheEventCharacterMouthController is still not correctly implemented, I'm working on a way to fix it still.
+EyeHL & mucous meshes are missing vertex groups and need to be parented.
 
-Currently, Edited uHeads in Blender have the EyeHL missing, which might be due to something in Blender changing the Materials. Using exported heads straight from AssetStudio will have the EyeHL appearing normal.
+Easiest way to give them the vertex groups is this tool: https://mmemoli.gumroad.com/l/tOKEh [ can pay or just put in 0 to get it for free ]
+In the Mesh Data Transfer panel, use the face as the Source, click the teeth / eye mesh, and click to transfer vertex groups.
+
+After that, it's a matter of parenting them to the proper bones.
+
