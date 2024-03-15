@@ -294,7 +294,7 @@ To find these, here's a picture to help you find what you're looking for.
 
 If you are editing a uHead in Blender, you'll need to do these steps to ensure EyeHL and Mucous Vertex groups are correctly implemented.
 
-## EyeHL & mucous meshes are missing vertex groups and need to be parented.
+# EyeHL & mucous meshes are missing vertex groups and need to be parented.
 
 Easiest way to give them the vertex groups is this tool: https://mmemoli.gumroad.com/l/tOKEh [ can pay or just put in 0 to get it for free ]
 In the Mesh Data Transfer panel, use the face as the Source, click the teeth / eye mesh, and click to transfer vertex groups.
