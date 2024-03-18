@@ -36,7 +36,7 @@ The way Engage Hair angel rings are placed correlate to the hair, this can be an
 
 Please take a look at the alignment of the circles and how It works with yunaka's hair. see how they get bigger as the hair goes down?
 Note that Yunaka has long hair, and someone Male alear only has 2 because he has short hair. notice how the circles get bigger as they go down her hair which is getting wider?
-pay attention to how the angel ring conforms to the shape while also aligning with the circle.
+If you can't understand, only look at how the dotted line correlates to the Angel Ring. The Green sphere is there because without it, we wouldn't know where to put the dotted line.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f9e0aca1-1f17-4fff-a2cd-1c2b438b3ff4)
 
