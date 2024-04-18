@@ -304,3 +304,5 @@ In the Mesh Data Transfer panel, use the face as the Source, click the teeth / e
 If this is not in c_root_jnt Vertex Group for your EyeHL, or your EyeHL has no Vertex Groups, it means Blender didn't import them with the mesh. 
 After that, it's a matter of parenting them to the proper bones.
 
+FIXING EYEBALLS
+Drag the RotationLimitSpline script into the l and r_eyeball_jnt
