@@ -29,4 +29,5 @@ author: Raytwo, Ray2
 # Any mod that NEEDS to be loaded before yours can be listed here. If the user does not have this mod, yours will simply not be loaded.
 dependencies:
 - raytwo.cobalt.sommie
-- dogethis.cobalt.vibratingthighs```
+- dogethis.cobalt.vibratingthighs
+```
