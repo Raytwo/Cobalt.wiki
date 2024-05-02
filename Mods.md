@@ -27,7 +27,20 @@ description: Turn every character into Sommie
 # Who worked on the mod
 author: Raytwo, Ray2
 # Any mod that NEEDS to be loaded before yours can be listed here. If the user does not have this mod, yours will simply not be loaded.
+# Assuming you do not depend on anything, you can omit this field.
 dependencies:
 - raytwo.cobalt.sommie
 - dogethis.cobalt.vibratingthighs
+```
+
+If you do not depend on another mod, your configuration would look something like this:
+```yaml
+# A unique ID to identify your mod. Make sure that it is distinct enough that you do not risk having the same as another mod
+id: raytwo.cobalt.sommieparty
+# The name of your mod. Unused for now, but might be useful in a future update.
+name: The Greatest Mod That Ever Lived
+# The description of your mod. Unused for now, but might be useful in a future update.
+description: Turn every character into Sommie
+# Who worked on the mod
+author: Raytwo, Ray2
 ```
