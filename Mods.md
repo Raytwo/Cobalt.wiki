@@ -13,3 +13,20 @@ Patches go in ``./patches/xml/`` relative to your mod's root directory, should b
 Check the [gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging) page for more details.
 
 MSBT files can also be merged. Check the [MSBT merging](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging) page.
+
+## Configuration file
+Starting with Cobalt v1.9.0, mods can provide a configuration file named ``config.yaml`` at the root of the directory.
+
+```yaml
+# A unique ID to identify your mod. Make sure that it is distinct enough that you do not risk having the same as another mod
+id: raytwo.cobalt.sommieparty
+# The name of your mod. Unused for now, but might be useful in a future update.
+name: The Greatest Mod That Ever Lived
+# The description of your mod. Unused for now, but might be useful in a future update.
+description: Turn every character into Sommie
+# Who worked on the mod
+author: Raytwo, Ray2
+# Any mod that NEEDS to be loaded before yours can be listed here. If the user does not have this mod, yours will simply not be loaded.
+dependencies:
+- raytwo.cobalt.sommie
+- dogethis.cobalt.vibratingthighs```
