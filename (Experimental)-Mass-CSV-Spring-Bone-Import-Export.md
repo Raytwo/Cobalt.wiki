@@ -1,7 +1,7 @@
 I have some experimental updates for the spring bone workflow. 
 
 Get it here:
-https://github.com/DivineDragonFanClub/pyra-costume/raw/spring-manager-stuff/Resources/unity%20packages/MassExportv4.unitypackage
+https://github.com/DivineDragonFanClub/pyra-costume/raw/master/Resources/unity%20packages/MassExportv4.unitypackage
 
 Read carefully as things have changed:
 
