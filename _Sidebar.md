@@ -19,7 +19,7 @@
   * [Lua improvements and custom functions](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-functions)
   * [Custom Lua scripts when entering Somniel](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-scripts-when-entering-Somniel)
   * [Plugin loading](https://github.com/Raytwo/Cobalt/wiki/Plugin-loading)
-  * [IPS patching](https://github.com/Raytwo/Cobalt/wiki/IPS-loading)
+  * [IPS patching](https://github.com/Raytwo/Cobalt/wiki/IPS-patching)
 * Guides
    * Custom model bundles
       * [Custom model bundles](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
