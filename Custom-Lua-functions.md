@@ -114,7 +114,7 @@ end
 ```
 
 
-### AddBondRing
+## AddBondRing
 Adds a Bond Ring to the player's rings
 
 #### Argument(s):
