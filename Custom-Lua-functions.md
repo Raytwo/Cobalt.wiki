@@ -112,3 +112,17 @@ else
     Log("Does not own season pass")
 end
 ```
+
+
+### AddBondRing
+Adds a Bond Ring to the player's rings
+
+#### Argument(s):
+- RNID (`string`): ID of the bond ring to give to the player.
+- Count (`number`, optional): Amount of copies of the bond ring to give.
+
+Example:
+```lua
+-- Add 69 copies of a bond ring to the player.
+AddBondRing("RNID_Name_S", 69)
+```
