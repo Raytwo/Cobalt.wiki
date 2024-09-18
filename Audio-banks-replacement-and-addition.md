@@ -9,7 +9,7 @@ Any ``.bnk`` file with a unique name (meaning one that doesn't already exist in 
 The following rules apply:
 - Custom banks will **always** be loaded before the game's.
 - Banks can have the same Events, but whatever bank is loaded first will prevail on the others.
-- Events **cannot** be merged if there are duplicates. This means that anything involving adding voicelines to any character in the game will involve a LOT of work and duplicate files unless a code mode is made to work around it.
+- Events **cannot** be merged if there are duplicates. This means that anything involving adding voicelines to any character in the game will involve a LOT of work and duplicate files unless a code mod is made to work around it.
 - Your bank is permanently loaded on boot, you **cannot** replace it while the game is running.
 
 ## Loading order
