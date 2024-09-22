@@ -16,7 +16,7 @@ The following rules apply:
 > [!NOTE]
 > Bank and ``wem`` files are searched in the following order by the game
 
-1. Patch/Patch#/Audio in order
+1. Patch/Patch#/Audio in ascending order
     - Language directories
     - Common directory
 2. GeneratedSoundBanks/Switch
