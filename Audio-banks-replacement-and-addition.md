@@ -32,7 +32,7 @@ Here is an example:
 ```
 
 The attributes map out this way:
-* EventName: The WWise Event to play when listening in the Reminisce menu in the protagonist's bedroom.
+* EventName: The WWise Event to execute when listening in the Reminisce menu in the protagonist's bedroom.
 * Name: The name to display for this track.
 * Help: The text to display in the bottom-left corner. Found in ``musicname.msbt``, adding your own is possible as showcased here.
 * Condition: When does the track become available for use. Checking for global variables is allowed (check Amiibo entries).
@@ -40,3 +40,17 @@ The attributes map out this way:
 * ChangeEventName: The name of the Wwise Event used to play the track on a Field. This one is in charge of doing the transition between Map and Combat BGMs. If you do not intend to have a transition, simply reuse the same vale as EventName.
 * IsChange: Set to true if the track should be selectable during skirmishes. I'll still show up in the Reminisce menu even if false.
 * Gid: At a glance, no purpose.
+
+## Adding music to the Jukebox
+For this purpose, you'll need to edit ``Jukebox.xml`` and add a new entry to it.
+
+
+Here is an example:
+```xml
+<Param Out="" EventName="BGM_RoadTaken_Combat_ST_Play" Name="MID_BGM_RoadTaken_Combat_ST_Play" Condition="M000" />
+```
+
+The attributes map out this way:
+* EventName: The WWise Event to execute to play the track.
+* Name: The name to display for this track.
+* Condition: When does the track become available for use. Checking for global variables is allowed (check Amiibo entries).
