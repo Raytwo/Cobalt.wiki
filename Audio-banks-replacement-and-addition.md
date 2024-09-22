@@ -28,7 +28,8 @@ For this purpose, you'll need to edit ``Music.xml`` and add a new entry to it.
 
 Here is an example:
 ```xml
-<Param Out="" EventName="BGM_DontSpeakHerName_ST_Play" Name="MID_BGM_DontSpeakHerName_ST_Play" Help="MID_ExtraBGM_Iron14" Condition="M000" Amiibo="" ChangeEventName="BGM_DontSpeakHerName" IsChange="true" Gid="GID_ルキナ" />```
+<Param Out="" EventName="BGM_DontSpeakHerName_ST_Play" Name="MID_BGM_DontSpeakHerName_ST_Play" Help="MID_ExtraBGM_Iron14" Condition="M000" Amiibo="" ChangeEventName="BGM_DontSpeakHerName" IsChange="true" Gid="GID_ルキナ" />
+```
 
 The attributes map out this way:
 * EventName: The WWise Event to play when listening in the Reminisce menu in the protagonist's bedroom.
