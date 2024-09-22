@@ -22,3 +22,20 @@ The following rules apply:
 2. GeneratedSoundBanks/Switch
     - Language directories
     - Common directory
+
+## Adding music to the Skirmishes
+For this purpose, you'll need to edit ``Music.xml`` and add a new entry to it.
+
+Here is an example:
+```xml
+<Param Out="" EventName="BGM_DontSpeakHerName_ST_Play" Name="MID_BGM_DontSpeakHerName_ST_Play" Help="MID_ExtraBGM_Iron14" Condition="M000" Amiibo="" ChangeEventName="BGM_DontSpeakHerName" IsChange="true" Gid="GID_ルキナ" />```
+
+The attributes map out this way:
+* EventName: The WWise Event to play when listening in the Reminisce menu in the protagonist's bedroom.
+* Name: The name to display for this track.
+* Help: The text to display in the bottom-left corner. Found in ``musicname.msbt``, adding your own is possible as showcased here.
+* Condition: When does the track become available for use. Checking for global variables is allowed (check Amiibo entries).
+* Amiibo: Not really useful at a glance, maybe for the Amiibo Gazeebo?
+* ChangeEventName: The name of the Wwise Event used to play the track on a Field. This one is in charge of doing the transition between Map and Combat BGMs. If you do not intend to have a transition, simply reuse the same vale as EventName.
+* IsChange: Set to true if the track should be selectable during skirmishes. I'll still show up in the Reminisce menu even if false.
+* Gid: At a glance, no purpose.
