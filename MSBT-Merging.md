@@ -17,6 +17,8 @@ The above will add 2 new labels to the file it is patching.
 
 Place your **unbundled** `.txt` file(s) in `/patches/msbt/`, and follow the same hierarchy as the game's `fe_asset_message` directory (`patches/msbt/message/us/usen/accessories.txt`, for example).
 
+If you wish to use a ``.txt`` file globally for any language you did not provide a localization for, place it in ``patches/msbt/message`` instead (`patches/msbt/message/accessories.txt`, for example).
+
 > [!WARNING]
 > Your filenames must be **LOWERCASE**.
 
