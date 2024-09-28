@@ -8,7 +8,8 @@ Before importing your model, open the Player settings by selecting ``Edit > Proj
 
 Click on `Other Settings` to open that section, and then scroll down to the "Optimization" group. Make sure that ``Optimize Mesh Data`` is unchecked.
 
-![Screenshot with Optimize Mesh Data being highlighted in blue and unchecked](https://cdn.discordapp.com/attachments/345670285040680982/1122886717842669620/image.png)
+![Screenshot with Optimize Mesh Data being highlighted in blue and unchecked](https://github.com/user-attachments/assets/bb3440e2-9ffd-4d5c-ab4f-309cf97e688c)
+
 
 ## Importing your edited model
 
@@ -18,13 +19,15 @@ Select your new asset, and it should open in the Inspector tab. Set the ``Optimi
 
 When you're done, click the ``Apply`` button (if you don't see it, you may need to scroll down in the Inspector).
 
-![Screenshot of the Inspector with the changes applies](https://cdn.discordapp.com/attachments/345670285040680982/1122885461283721256/image.png)
+![Screenshot of the Inspector with the changes applied](https://github.com/user-attachments/assets/0220c466-d061-44bb-94be-fdd615eeebb6)
+
 
 If you are creating a custom oBody (map model), also need to set ``Avatar Definition`` to ``Create From This Model`` under the ``Rig`` tab.
 
 When you're done, click the ``Apply`` button.
 
-![Screenshot of Rig with changes applied](https://media.discordapp.net/attachments/701656476179103765/1198553516176838696/obodysettings.PNG)
+![Screenshot of Rig with changes applied](https://github.com/user-attachments/assets/b60c89cc-dc79-4659-82e2-8ef12c177d77)
+
 
 Next, navigate to the ``Materials`` tab and change the ``Location`` option to ``Use External Materials (Legacy)``. A ``Naming`` dropdown should show up, which you'll set to ``From Model's Material``.
 
