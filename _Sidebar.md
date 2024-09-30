@@ -32,5 +32,3 @@
       * [Reproducing a shader from the game](https://github.com/Raytwo/Cobalt/wiki/Reproducing-a-shader-from-the-game)
       * [Dealing with the Makeup values on female faces](https://github.com/Raytwo/Cobalt/wiki/Allow-female*-head-models-to-change-color-based-on-Assettable-skin-field)
       * [Hair UVs and Vertex Colors](https://github.com/Raytwo/Cobalt/wiki/Hair-UV-Maps-and-Vertex-Colors)
-   * Beginner Mod Creation Tutorials
-      * [Making Your First Mod](https://github.com/Raytwo/Cobalt/wiki/Making-Your-First-Mod)
