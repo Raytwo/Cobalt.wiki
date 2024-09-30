@@ -65,3 +65,6 @@ Once you specify the region and language you wish to modify files for (this main
 
 ![astra4](https://github.com/user-attachments/assets/49308a84-854f-43db-b48d-ae122e7763bb)
 
+> [!NOTE]
+> While making initial mods with a few changes is well and good for getting to know the ins and outs, it's never bad to try new things!
+> Engage is a powerful, flexible engine, so don't be afraid to be ambitious!
