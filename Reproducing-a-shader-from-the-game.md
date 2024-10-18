@@ -13,7 +13,7 @@ Now, select the Shader in the list (the one with a legible name), and stretch th
 
 You'll want to highlight everything that's part of the "Properties" group in the preview, including the name and colons.
 
-![Highlighted shader properties](https://cdn.discordapp.com/attachments/345670285040680982/1133799173414715444/image.png)
+![image](https://github.com/user-attachments/assets/68cc450b-01cf-4542-8804-2c9ef49c528a)
 
 Right click it, and copy the text.
 
