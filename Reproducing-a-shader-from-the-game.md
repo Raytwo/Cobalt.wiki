@@ -6,7 +6,8 @@ Start by opening AssetStudio and dropping in the shader of your choice from your
 
 Navigate to the ``Asset List`` tab to confirm that it loaded properly.
 
-![Screenshot of the shader being loaded](https://cdn.discordapp.com/attachments/345670285040680982/1133797370040156220/image.png)
+![image](https://github.com/user-attachments/assets/03267ade-21d5-4784-b06a-42bb0944083a)
+
 
 Now, select the Shader in the list (the one with a legible name), and stretch the preview on the right to have more visibility.
 
