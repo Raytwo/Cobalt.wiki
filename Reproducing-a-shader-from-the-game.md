@@ -24,7 +24,7 @@ Double click on your asset and it should open up in your default text editor. Re
 
 Make sure to also properly rename the "Shader" name at the top of the file.
 
-![Fixed properties and group](https://cdn.discordapp.com/attachments/345670285040680982/1133799842712408215/image.png)
+![image](https://github.com/user-attachments/assets/30fc09a8-778b-49af-bf3a-bf526678c37c)
 
 Now scroll down to the end of the file until you see a line starting with "FallBack". Depending on the shader you are replicating, you'll have to either remove or change the content of that line. You can find out if you need to do so by looking at the dependencies of the bundle with a tool such as CBT or UABEA, which should usually contain a dependency on "FallbackError".
 
