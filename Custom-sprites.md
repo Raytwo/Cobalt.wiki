@@ -1,23 +1,22 @@
 Using Cobalt, you can include custom sprites in your mod.
 
-- New job sprites are loaded from `/patches/icon/job/`
-- New item sprites are loaded from `/patches/icon/item/`
-- New skill sprites are loaded from `/patches/icon/skill/`
-- New facethumb sprites are loaded from `/patches/icon/facethumb/unit/`, `/patches/icon/facethumb/emblem/`, `/patches/icon/facethumb/bond/`
-- New bond ring face sprites are loaded from `/patches/icon/face/`.
-- New Emblem face icons for the Ring Reference menu are loaded from `/patches/icon/emblem/godface`. (**388x388**)
-- New Emblem ring icons are loaded from `/patches/icon/emblem/godring`. (**74x74**)
-- New Emblem symbol icons for the smithy are loaded from `/patches/icon/emblem/godsymbol`. (**72x72**)
-- Emblem symbol icons support loading hex colors from a `.txt` file with the same name as the symbol.
+| Name                 | Dimensions (px) | Path                                     | Description                                                                 |
+|----------------------|-----------------|------------------------------------------|-----------------------------------------------------------------------------|
+| Job                 | 48x48           | **patches/icon/job/**                       | Pixel sprites displayed in various places in the UI, determined by class and unit names.                                                       |
+| Item                | 64x64           | **patches/icon/item/**                      | Item icons.                                                           |
+| Skill               | 56x56           | **patches/icon/skill/**                     | Skill icons.                                                          |
+| Facethumb (Unit)    | 188x74          | **patches/icon/facethumb/unit/**           | Unit thumbnail shown in sorties.                                            |
+| Facethumb (Emblem)  | 188x74          | **patches/icon/facethumb/emblem/**         | Emblem thumbnail shown in sorties.                                          |
+| Facethumb (Bond)    | 188x74          | **patches/icon/facethumb/bond/**           | Bond ring character thumbnail shown in sorties.                                            |
+| Bond Ring Face      | 300x300         | **patches/icon/face/**                     | Bond ring image shown in ring menus.                                                |
+| Godface      | 388x388         | **patches/icon/emblem/godface/**           | Emblem face icons for the Ring Reference menu.                          |
+| Godring      | 74x74           | **patches/icon/emblem/godring/**           | Emblem ring icons shown in menus.                                                      |
+| Godsymbol    | 72x72           | **patches/icon/emblem/godsymbol/**         | Emblem symbol icons shown in places like the smithy (supports hex colors from .txt file with same name)|
 
-Dimensions (in pixels)
-- Job: 48x48
-- Item: 64x64
-- Skill: ~~52x52~~  **56x56**: As of `0.34.0`, skill icons added through Cobalt are now properly sized. Please be aware that your sprite files now have to be 56x56 pixels, so add more padding around them. This bug was due to AssetStudio cropping the sprites and misleading us on the size.
-- Facethumb: 188x74
-- Bond ring face: 300x300
-- Emblem godface: 388x388
-- Emblem godring: 74x74
-- Emblem godsymbol: 72x72
+
+***
+
+
+As of `0.34.0`, skill icons added through Cobalt are now properly sized. Please be aware that your sprite files now have to be 56x56 pixels, so add more padding around them. This bug was due to AssetStudio cropping the sprites and misleading us on the size.
 
 Files are expected to be in PNG format and use the same naming convention as inside of the SpriteAtlas (e.g. `001Lueur_602DragonKing_Sword.png` for a job)
