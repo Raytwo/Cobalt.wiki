@@ -138,6 +138,9 @@ The manager should be added on a root bone above the spring bones in the hierarc
 All attributes of the manager will default to 0, so they need to be updated for the manager to function.
 
 ### Populating the list of spring bone attributes
+> [!IMPORTANT]  
+> The `Update Spring Bone List` was removed in a recent update to the tools. Updates will happen automatically now whenever you change something. If you are still seeing the button, you should update your template.
+
 The list of spring bones under the manager will initially be blank. Details can be populated automatically from the child bones using the `Update Spring Bone List` button.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/6a3b421c-bfcf-49dd-b1e5-d1b28f6050ba)
@@ -186,7 +189,7 @@ This section contains details for the spring bones under the job manager most de
 If a job manager has a chain of connected bones, the parent index and pivot index attributes need to be set in the following way.
 
 > [!NOTE]
-> This should be automatically handled by the `Update Spring Bone List` button, but is described here for clarity. 
+> This should be automatically handled by the Spring Bone tools, but is described here for clarity. 
 
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/1b31a344-21fe-4fac-9b16-4200215a3b31)
 
