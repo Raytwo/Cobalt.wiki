@@ -1,17 +1,18 @@
 Using Cobalt, you can include custom sprites in your mod.
 
-| Name                 | Dimensions (px) | Path                                     | Description                                                                 |
-|----------------------|-----------------|------------------------------------------|-----------------------------------------------------------------------------|
-| Job                 | 48x48           | **patches/icon/job/**                       | Pixel sprites displayed in various places in the UI, determined by class and unit names.                                                       |
-| Item                | 64x64           | **patches/icon/item/**                      | Item icons.                                                           |
-| Skill               | 56x56           | **patches/icon/skill/**                     | Skill icons.                                                          |
-| Facethumb (Unit)    | 188x74          | **patches/icon/facethumb/unit/**           | Unit thumbnail shown in sorties.                                            |
-| Facethumb (Emblem)  | 188x74          | **patches/icon/facethumb/emblem/**         | Emblem thumbnail shown in sorties.                                          |
-| Facethumb (Bond)    | 188x74          | **patches/icon/facethumb/bond/**           | Bond ring character thumbnail shown in sorties.                                            |
-| Bond Ring Face      | 300x300         | **patches/icon/face/**                     | Bond ring image shown in ring menus.                                                |
-| Godface      | 388x388         | **patches/icon/emblem/godface/**           | Emblem face icons for the Ring Reference menu.                          |
-| Godring      | 74x74           | **patches/icon/emblem/godring/**           | Emblem ring icons shown in menus.                                                      |
-| Godsymbol    | 72x72           | **patches/icon/emblem/godsymbol/**         | Emblem symbol icons shown in places like the smithy (supports hex colors from .txt file with same name)|
+| Name               | Dimensions (px) | Path                               | Description                                                                                             |
+|--------------------|-----------------|------------------------------------|---------------------------------------------------------------------------------------------------------|
+| Job                | 48x48           | **patches/icon/job/**              | Pixel sprites displayed in various places in the UI, determined by class and unit names.                |
+| Item               | 64x64           | **patches/icon/item/**             | Item icons.                                                                                             |
+| Skill              | 56x56           | **patches/icon/skill/**            | Skill icons.                                                                                            |
+| Facethumb (Unit)   | 188x74          | **patches/icon/facethumb/unit/**   | Unit thumbnail shown in sorties.                                                                        |
+| Facethumb (Emblem) | 188x74          | **patches/icon/facethumb/emblem/** | Emblem thumbnail shown in sorties.                                                                      |
+| Facethumb (Bond)   | 188x74          | **patches/icon/facethumb/bond/**   | Bond ring character thumbnail shown in sorties.                                                         |
+| Bond Ring Face     | 300x300         | **patches/icon/face/**             | Bond ring image shown in ring menus.                                                                    |
+| Godface            | 388x388         | **patches/icon/emblem/godface/**   | Emblem face icons for the Ring Reference menu.                                                          |
+| Godring            | 74x74           | **patches/icon/emblem/godring/**   | Emblem ring icons shown in menus.                                                                       |
+| Godsymbol          | 72x72           | **patches/icon/emblem/godsymbol/** | Emblem symbol icons shown in places like the smithy (supports hex colors from .txt file with same name) |
+
 
 
 ***
