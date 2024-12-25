@@ -22,6 +22,9 @@ Other notes:
 - When loading bones, previous bones/managers are deleted. Just load whenever you want without having to clean up your components.
 
 # Using spring bone information from other bundles 
+
+The feature was first added to [the springbones package](https://github.com/DivineDragonFanClub/utj-springbone) in 1.0.3. If you're not seeing it, make sure to reinstall that package from the package manager. 
+
 This feature lets you load in a bundle (including from the base game) into the editor as a `GameObject`. You can then use that `GameObject` and get spring bone information from it.
 
 ## Getting the spring bone information
