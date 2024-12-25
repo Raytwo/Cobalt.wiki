@@ -1,18 +1,10 @@
 # Setup
 This springbone guide assumes that you have already [set up a Unity Project](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)) for custom model bundles. Additionally you should familiarize yourself with setting up custom bundles before attempting to incorporate springbones into your models.
 This guide will not cover how to set up collisions on a model.
-## Adding Springbone Libraries in your Unity Project
-Firstly, ensure that any existing Springbone assemblies are removed from your project i.e. any dlls or script assets relating to springbones, spring job manager, editor visualization, etc.
 
-After the project is cleared download the latest version of the spring bone asset pack - [Unity Chan Spring Bone Package Version 8 - 12/22/23](https://github.com/DivineDragonFanClub/pyra-costume/raw/1bd09d86b1ada6c1ff7c011605b622e4eff2f6d8/Resources/unity%20packages/UnityChanJp-SpringBoneV8-package.unitypackage)
+## Getting started
+First, make sure you're using the latest version of the [Engage Unity template.](https://github.com/DivineDragonFanClub/com.divinedragon.template)
 
-Install the package either by double clicking it with your project open or by navigating to Assets/Import Package/Custom Package
-![image](https://github.com/Raytwo/Cobalt/assets/146791546/4f0d6ff9-772a-47ca-97ae-4583c58d561e)
-
-> [!CAUTION]
-> If you install the package in an empty base 3D project, you may run into some missing libraries. Make sure you've followed the [set up a Unity Project](https://github.com/Raytwo/Cobalt/wiki/Setting-up-your-Unity-project) guide.
-
-After installing all of the components for the package verify that the scripts compiled correctly by checking the console. In case of any errors in the console there may be some remaining assets from a previous springbone installation
 You should have a UTJ tab available in the unity editor to open the spring bone window - it's useful to dock this window for easy access.
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/ab6e6aad-40de-4e43-bfcc-7f1ca6a24f50)
 
