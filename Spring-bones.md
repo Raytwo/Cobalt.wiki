@@ -1,4 +1,4 @@
-# Setup
+> # Setup
 This springbone guide assumes that you have already [set up a Unity Project](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)) for custom model bundles. Additionally you should familiarize yourself with setting up custom bundles before attempting to incorporate springbones into your models.
 This guide will not cover how to set up collisions on a model.
 ## Adding Springbone Libraries in your Unity Project
@@ -227,7 +227,11 @@ To load bone information,
 
 
 > [!NOTE]  
-> Exporting/importing Spring Bone Manager settings and importing/exporting more than one CSV at a time are features currently being explored [here](https://github.com/Raytwo/Cobalt/wiki/(Experimental)-Mass-CSV-Spring-Bone-Import-Export).
+> For how to save and load spring bone information as a CSV, see [this guide](https://github.com/Raytwo/Cobalt/wiki/Mass-CSV-Spring-Bone-Import-Export)
+
+> [!NOTE]  
+> For how to copy spring bone information from another bundle, see [this guide](https://github.com/Raytwo/Cobalt/wiki/Mass-CSV-Spring-Bone-Import-Export#using-spring-bone-information-from-other-bundles)
+
 
 # Troubleshooting
 In case of issues or strange behavior with your physics bones there are several troubleshooting methods to consider
