@@ -1,4 +1,4 @@
-> # Setup
+# Setup
 This springbone guide assumes that you have already [set up a Unity Project](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)) for custom model bundles. Additionally you should familiarize yourself with setting up custom bundles before attempting to incorporate springbones into your models.
 This guide will not cover how to set up collisions on a model.
 ## Adding Springbone Libraries in your Unity Project
