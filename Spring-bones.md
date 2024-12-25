@@ -1,10 +1,11 @@
 # Setup
-This springbone guide assumes that you have already [set up a Unity Project](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)) for custom model bundles. Additionally you should familiarize yourself with setting up custom bundles before attempting to incorporate springbones into your models.
+First, make sure you're using the latest version of the [Engage Unity template.](https://github.com/DivineDragonFanClub/com.divinedragon.template)
+
+Additionally you should familiarize yourself with setting up custom bundles before attempting to incorporate springbones into your models.
+
 This guide will not cover how to set up collisions on a model.
 
 ## Getting started
-First, make sure you're using the latest version of the [Engage Unity template.](https://github.com/DivineDragonFanClub/com.divinedragon.template)
-
 You should have a UTJ tab available in the unity editor to open the spring bone window - it's useful to dock this window for easy access.
 ![image](https://github.com/Raytwo/Cobalt/assets/146791546/ab6e6aad-40de-4e43-bfcc-7f1ca6a24f50)
 
