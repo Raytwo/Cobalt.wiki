@@ -28,6 +28,8 @@
       * [Troubleshooting bundle creation](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-Bundle-Creation)
    * Spring Bones (physics)
       * [Adding physics to your bundle (WIP)](https://github.com/Raytwo/Cobalt/wiki/Spring-bones)
+      * [Saving and exporting spring bone information as CSVs](https://github.com/Raytwo/Cobalt/wiki/Mass-CSV-Spring-Bone-Import-Export)
+      * [Extracting spring bone information from bundles](https://github.com/Raytwo/Cobalt/wiki/Mass-CSV-Spring-Bone-Import-Export#using-spring-bone-information-from-other-bundles)
    * Appendix
       * [Reproducing a shader from the game](https://github.com/Raytwo/Cobalt/wiki/Reproducing-a-shader-from-the-game)
       * [Dealing with the Makeup values on female faces](https://github.com/Raytwo/Cobalt/wiki/Allow-female*-head-models-to-change-color-based-on-Assettable-skin-field)
