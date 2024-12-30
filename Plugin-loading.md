@@ -25,14 +25,11 @@ Plugins are to be distributed in a regular Cobalt mod by placing the ``.nro`` fi
 There are certain conditions tied to the use of our work:
 
 ### Public plugins
-Due to the rapidly changing nature of code modding and the fact that incompatibilities can and WILL arise, you are asked to provide a link to a **PUBLIC** Github repository alongside your mod and therefore make it open-source.
+Due to the rapidly changing nature of code modding and the fact that incompatibilities can and WILL arise, you are asked to provide a link to a **PUBLIC** GitHub/GitLab/... repository alongside your mod and therefore make it **open-source** and you must release your plugin under an [open source license](https://choosealicense.com).
 
-This link is to be distributed visibly either in the mod's description and/or in a README file in the downloadable archive (or as a separate file if you choose to only upload the ``.nro`` file).
+This link to your code repository is to be distributed visibly either in the mod's description on the hosting platform and/or in a README file in the downloadable archive (or, if shared outside of hosting platforms, as a separate file if you choose to only upload the ``.nro`` file).
 
 Assuming you take from another public codebase, remember to give credits to the original author if needed.
-
-> [!WARNING]
-> [Licenses](https://choosealicense.com/) used by the codebase you're taking from must be respected if present.
 
 We reserve the right to ask for the takedown of a plugin if it is discovered that they do not abide by these rules after being asked to comply.
 
@@ -54,8 +51,4 @@ For any such case, the rules are as follow:
 * It is also acceptable to not distribute code for a future update publicly until that update is released.
 * Assuming you reused someone else's **public** code in your **private** plugin, please ask for their consent beforehand and provide a private access to the code if asked by the original author.
 
-> [!WARNING]
-> [Licenses](https://choosealicense.com/) used by the codebase you're taking from must be respected if present.  
-> If the license is incompatible with closed-source or commercial use, you are not to take from the author without their explicit consent.
-
-**Last changes to these conditions: 11/18/2023**
+**Last changes to these conditions: 12/30/2024**
