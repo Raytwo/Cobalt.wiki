@@ -25,7 +25,7 @@ Plugins are to be distributed in a regular Cobalt mod by placing the ``.nro`` fi
 There are certain conditions tied to the use of our work:
 
 ### Public plugins
-Due to the rapidly changing nature of code modding and the fact that incompatibilities can and WILL arise, you are asked to provide a link to a **PUBLIC** GitHub/GitLab/... repository alongside your mod and therefore make it **open-source** and you must release your plugin under an [open source license](https://choosealicense.com).
+Due to the rapidly changing nature of code modding and the fact that incompatibilities can and WILL arise, you are asked to provide a link to a **PUBLIC** GitHub/GitLab/... repository alongside your mod **and** to make it open-source by including an [open source license](https://choosealicense.com).
 
 This link to your code repository is to be distributed visibly either in the mod's description on the hosting platform and/or in a README file in the downloadable archive (or, if shared outside of hosting platforms, as a separate file if you choose to only upload the ``.nro`` file).
 
