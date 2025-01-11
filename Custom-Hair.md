@@ -46,3 +46,8 @@ This Color is used for outlines, The bigger the Red values are the bigger the ou
 Green is used for darker hair gradients which means the higher the green value is the darker the hair will be in that zone. I recommend use the values shown in the image below.
 
 ![](https://github.com/kamui1999/Images/blob/main/Sin%20t%C3%ADtulo-3.png)
+
+## Blue Vertex Colors
+Blue is used for Engage hair gradients which means the higher the blue value is the stronger the Engage gradiation color will be. I recommend use the values shown in the image below.
+
+![](https://github.com/kamui1999/Images/blob/main/Sin%20t%C3%ADtulo-4.png)
