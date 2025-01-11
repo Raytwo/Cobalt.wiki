@@ -1,5 +1,5 @@
 # Preparing your model (Vanilla model)
-If you are going to edit a hair model from Engage, you will need to use ( AssetStudio ) to get the model from the game's files. If you are importing hair from another game or creating hair from scratch, you can skip ahead.
+If you are going to edit a hair model from Engage, you will need to use ( AssetStudio ) to get the model from the game's files. If you are importing hair from another game or creating hair from scratch, start [here](https://github.com/Raytwo/Cobalt/wiki/Custom-Hair#preparing-your-model-external-model).
 
 Make sure you specify the Unity version Engage uses, which is `2020.3.18f1`. Depending on which version of AssetStudio you are using, this may already be set for you.
 
