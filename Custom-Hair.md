@@ -1,53 +1,53 @@
-# Getting Ready your model (Vanilla Model)
-If you are going to edit a hair from the game you will need to use ( AssetStudio ) to get the model from there.
-**"You can ignore this step if you are using an external hair from the base game".**
+# Preparing your model (Vanilla model)
+If you are going to edit a hair model from Engage, you will need to use ( AssetStudio ) to get the model from the game's files. If you are importing hair from another game or creating hair from scratch, you can skip ahead.
 
-Make sure you Specify the Unity version Engage uses.
+Make sure you specify the Unity version Engage uses, which is `2020.3.18f1`. Depending on which version of AssetStudio you are using, this may already be set for you.
 
 ![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20124717.png)
 
-In Export Options make sure to check and uncheck the option **"Export all UVs as diffuse maps"** because you will need to export the model twice, one with this option and the second time without it. 
+In `Export Options`, locate the option called **"Export all UVs as diffuse maps"**. You will need to export the model twice: once with this option enabled, and once with it disabled. 
 
 ![](https://github.com/kamui1999/Images/blob/main/Sin%20t%C3%ADtulo-1.png)
 
-Then you need to open Blender and import both models. One of them should come only 1 UVs maps but with Vertex colors and the other with Both UVs maps and without vertex colors.
+Then, you need to open Blender and import both models. One of them should come only 1 UV map, but with vertex colors, and the other with both UV maps, but without vertex colors.
 
 ![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20130711.png)
 
 ![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20130841.png)
 
-What we need to do next is to transfer the vertex colors to the model with both UVs maps, First we must select the mesh of Destination and then select the mesh of origin as shown in the image below.
+What we need to do next is to transfer the vertex colors to the model that has both UV maps. First we select the mesh to copy to, and then select the mesh to copy from, as shown in the image below.
 
 ![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20134726.png)
 
-Then we must press **"F3"** And select the option **"Transfer Mesh Data"** And then **"Colors"**
+Then we press **"F3"** and select the option **"Transfer Mesh Data"**, and then **"Colors"**
 
 ![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20131354.png)
 
 ![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20131403.png)
 
-And with this we should have set our vanilla Hair with all the properties needed to work.
+And with this, we should have set our vanilla hair with all the properties needed for it to work.
 
-# Getting Ready your model (External Model)
-If you are going to work with an external Hair from the game you will need this **"Blender Template"**. 
+# Preparing your model (External model)
+If you are going to work with hair that's not from Engage, you will need this **"Blender Template"**. 
 
-In the Blender Project you will find a head and you will need to adjust the hair first on it, For example i adjusted the Yunaka's twintail to the head.
+In the Blender project, you will find a head model. You will need to adjust your hair model to fit over it. For example, I adjusted Yunaka's twintails to match the the head shape.
 
 ![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20152717.png)
 
 # Vertex Colors
-These are colors Engage uses for next aspects.
+These are the colors Engage uses for various purposes.
+
 ## Red Vertex Colors
-This Color is used for outlines, The bigger the Red values are the bigger the outlines will be. I recommend use 0.42 in red as shown in the image below since it is the average value for outlines.
+This color is used for outlines. The bigger the red values are, the thicker the outlines will be. I recommend using `0.42` in the red channel as shown in the image below, since it is the average value for outlines found in the game.
 
 ![](https://github.com/kamui1999/Images/blob/main/Sin%20t%C3%ADtulo-2.png)
 
 ## Green Vertex Colors
-Green is used for darker hair gradients which means the higher the green value is the darker the hair will be in that zone. I recommend use the values shown in the image below.
+Green is used for darker hair gradients, which means the higher the green value is, the darker the hair will be in that zone. I recommend using the values shown in the image below.
 
 ![](https://github.com/kamui1999/Images/blob/main/Sin%20t%C3%ADtulo-3.png)
 
 ## Blue Vertex Colors
-Blue is used for Engage hair gradients which means the higher the blue value is the stronger the Engage gradiation color will be. I recommend use the values shown in the image below.
+Blue is used for Engage hair gradients, which means the higher the blue value, the stronger the Engage gradient color will be. I recommend using the values shown in the image below.
 
 ![](https://github.com/kamui1999/Images/blob/main/Sin%20t%C3%ADtulo-4.png)
