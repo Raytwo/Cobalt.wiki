@@ -28,5 +28,17 @@ Then we must press **"F3"** And select the option **"Transfer Mesh Data"** And t
 
 And with this we should have set our vanilla Hair with all the properties needed to work.
 
+# Getting Ready your model (External Model)
+If you are going to work with an external Hair from the game you will need this **"Blender Template"**. 
 
+In the Blender Project you will find a head and you will need to adjust the hair first on it, For example i adjusted the Yunaka's twintail to the head.
+
+![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20152717.png)
+
+# Vertex Colors
+These are colors Engage uses for next aspects.
+## Red Vertex Colors
+This Color is used for outlines, The bigger the Red values are the bigger the outlines will be. I recommend use 0.42 in red as shown in the image below since it is the average value for outlines.
+
+![](https://github.com/kamui1999/Images/blob/main/Sin%20t%C3%ADtulo-2.png)
 
