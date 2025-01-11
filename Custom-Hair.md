@@ -43,6 +43,6 @@ This Color is used for outlines, The bigger the Red values are the bigger the ou
 ![](https://github.com/kamui1999/Images/blob/main/Sin%20t%C3%ADtulo-2.png)
 
 ## Green Vertex Colors
-Green is used for darker hair gradients which means the darker the green value is the darker the hair will be in that zone. I recommend use the values shown in the image below.
+Green is used for darker hair gradients which means the higher the green value is the darker the hair will be in that zone. I recommend use the values shown in the image below.
 
 ![](https://github.com/kamui1999/Images/blob/main/Sin%20t%C3%ADtulo-3.png)
