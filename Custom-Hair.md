@@ -1,4 +1,4 @@
-# Getting Ready your model
+# Getting Ready your model (Vanilla Model)
 If you are going to edit a hair from the game you will need to use ( AssetStudio ) to get the model from there.
 **"You can ignore this step if you are using an external hair from the base game".**
 
@@ -25,4 +25,8 @@ Then we must press **"F3"** And select the option **"Transfer Mesh Data"** And t
 ![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20131354.png)
 
 ![](https://github.com/kamui1999/Images/blob/main/Captura%20de%20pantalla%202025-01-11%20131403.png)
+
+And with this we should have set our vanilla Hair with all the properties needed to work.
+
+
 
