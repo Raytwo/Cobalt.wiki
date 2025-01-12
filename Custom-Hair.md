@@ -48,7 +48,9 @@ This color is used for outlines. The bigger the red values are, the thicker the 
 ## Green Vertex Colors
 Green is used for Gradation Color, which means the stronger the green value is the more influence will have the gradation in the zone. I recommend using the values shown in the image below.
 
-![Sin título-3](https://github.com/user-attachments/assets/c2d35197-d69a-4d8f-94af-d66d29b6c115)
+
+![Sin título-3](https://github.com/user-attachments/assets/cc5daffb-8580-4dce-9efa-558729883419)
+
 
 ## Blue Vertex Colors
 Blue is used for Engage hair gradients, which means the higher the blue value, the stronger the Engage gradient color will be. I recommend using the values shown in the image below.
