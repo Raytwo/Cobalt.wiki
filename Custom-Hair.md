@@ -46,7 +46,7 @@ This color is used for outlines. The bigger the red values are, the thicker the 
 ![](https://github.com/kamui1999/Images/blob/main/Sin%20t%C3%ADtulo-2.png)
 
 ## Green Vertex Colors
-Green is used for Gradation Color, which means the stronger the green value is the more influence will have the gradation in the zone. I recommend using the values shown in the image below.
+Green is used for the intensity of the `Gradation Color`, which means the stronger the green value, the more the gradation color will be seen in that area. I recommend using the values shown in the image below.
 
 
 ![Sin título-3](https://github.com/user-attachments/assets/cc5daffb-8580-4dce-9efa-558729883419)
