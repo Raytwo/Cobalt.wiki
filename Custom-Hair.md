@@ -28,7 +28,10 @@ Then we press **"F3"** and select the option **"Transfer Mesh Data"**, and then 
 And with this, we should have set our vanilla hair with all the properties needed for it to work.
 
 # Preparing your model (External model)
-If you are going to work with hair that's not from Engage, you will need this **"Blender Template"**. 
+If you are going to work with hair that's not from Engage, you will need this "[Blender Template](https://github.com/kamui1999/Images/blob/main/Hair_Template.rar)". 
+
+
+
 
 In the Blender project, you will find a head model. You will need to adjust your hair model to fit over it. For example, I adjusted Yunaka's twintails to match the the head shape.
 
