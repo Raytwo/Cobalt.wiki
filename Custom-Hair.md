@@ -134,7 +134,7 @@ What we need to do next is to move the UV Coordenates around the image for how w
 We must do the same process for every part of our hair.
 
 
-# Adding Physics (Springbones) to you hair 
+# Adding Physics (Springbones) to your hair 
 To add physics to your hair you need to follow this [Guide](https://github.com/Raytwo/Cobalt/wiki/Spring-bones).
 
 
@@ -158,4 +158,4 @@ To add physics to your hair you need to follow this [Guide](https://github.com/R
 
 Warning: Hair099a is just an example and you must change it for another name that does not exist already in the game.
 
-5. Finally once your bunlde is "Adressable" go to the "Divine Dragon" window and pick "Build Adressables".
+5. Finally once your bundle is "Adressable" go to the "Divine Dragon" window and pick "Build Adressables".
