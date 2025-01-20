@@ -119,7 +119,7 @@ To properly add the Angel Ring i recommend to follow the next steps
 ![Sin título-8](https://github.com/user-attachments/assets/83f540c5-ad80-4b19-8c46-3ddbbd39a4c6)
 
 
-If all the previous steps were followed correctly, we should see the new UV Map on the Angel Rign image.
+If all the previous steps were followed correctly, we should see the new UV Map on the Angel Ring image.
 
 
 ![Captura de pantalla 2025-01-20 134002](https://github.com/user-attachments/assets/360e3f16-e98f-45ff-8067-5aece5c85b39)
