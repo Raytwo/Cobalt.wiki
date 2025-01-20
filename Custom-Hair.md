@@ -73,7 +73,7 @@ Every hair from the game uses the same multi texture, so we will need to work wi
 To properly add this multi texture on your hair, I recommend following the next steps.
 
 1. We will need to go to the "UV Editing" Workspace.
-2. We must select our hair in "Edit Mode", ake sure you have "UV0" selected first, and then select all the hair with "A" on the keyboard. 
+2. We must select our hair in "Edit Mode", make sure you have "UV0" selected first, and then select all the hair with "A" on the keyboard. 
 3. We have to select "UV" and then the option "Project from view"
 
 
@@ -97,3 +97,65 @@ Then we will need manually select all the faces that will act as the dark lines 
 
 ![Captura de pantalla 2025-01-14 144302](https://github.com/user-attachments/assets/b74bf209-7bff-4e7c-b03f-2576d2625a09)
 
+
+# Angel Ring
+
+The "Angel Ring" are the white lines we see in the hairs which simulates the light reflection.
+
+
+![Sin título-7](https://github.com/user-attachments/assets/b3031d57-b69a-4fee-92dd-069ca056acfd)
+
+
+## Adding the Angel Ring into your hair.
+To properly add the Angel Ring i recommend to follow the next steps 
+
+1. We will need to separate our hair model in parts first "It is highly recommended for better results".
+2. Make sure you have the front of that part of the mesh looking directly to the camera.
+3. Then will need to go to the "UV Editing" Workspace. 
+4. We must select our hair in "Edit Mode", make sure you have "UV1" selected first, and then select all the hair with "A" on the keyboard. 
+5. We have to select "UV" and then the option "Project from view"
+
+
+![Sin título-8](https://github.com/user-attachments/assets/83f540c5-ad80-4b19-8c46-3ddbbd39a4c6)
+
+
+If all the previous steps were followed correctly, we should see the new UV Map on the Angel Rign image.
+
+
+![Captura de pantalla 2025-01-20 134002](https://github.com/user-attachments/assets/360e3f16-e98f-45ff-8067-5aece5c85b39)
+
+
+What we need to do next is to move the UV Coordenates around the image for how we want the Angel Ring to look like on the mesh, we could also change the scale of it if we want it to be bigger or smaller.
+
+
+![Captura de pantalla 2025-01-20 134021](https://github.com/user-attachments/assets/609b91a9-3bb5-4430-887f-30b3c73fe6e2)
+
+
+We must do the same process for every part of our hair.
+
+
+# Adding Physics (Springbones) to you hair 
+To add physics to your hair you need to follow this [Guide](https://github.com/Raytwo/Cobalt/wiki/Spring-bones).
+
+
+# Getting ready your model in Unity.
+
+1. Before Exporting your hair make sure your Material is called "MtHair".
+2. Export your model as "FBX" at scale "0.01"
+
+![Captura de pantalla 2025-01-20 144516](https://github.com/user-attachments/assets/efcf2160-19c9-4b83-8694-06850c3f55c5)
+
+
+2. In mesh settings select this option.
+
+![Sin título-9](https://github.com/user-attachments/assets/1eef002f-86c8-488f-8457-f593146e0dec)
+
+3. Set up the properties from  your hair mesh at your like.
+
+4. Make your bundle "Adressable" with this path.
+
+![Captura de pantalla 2025-01-20 145214](https://github.com/user-attachments/assets/6fc09ef5-a393-485c-be93-725f838e6939)
+
+Warning: Hair099a is just an example and you must change it for another name that does not exist already in the game.
+
+5. Finally once your bunlde is "Adressable" go to the "Divine Dragon" window and pick "Build Adressables".
