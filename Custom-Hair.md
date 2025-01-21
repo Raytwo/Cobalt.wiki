@@ -105,6 +105,13 @@ The "Angel Ring" refers to the white areas in hair models that simulate light re
 To properly add the Angel Ring, I recommend following these steps:
 
 1. Separate the hair model into separate meshes first. (This is highly recommended for better results.)
+
+### Example:
+
+I'll divide this hair in 5 parts to apply the Angel Ring Individually for each one.
+
+![Sin título-5](https://github.com/user-attachments/assets/1959ead9-3237-4544-8bd0-c30c52aeb368)
+
 2. Make sure you have the front of that part of the mesh looking directly to the camera.
 3. Then will need to go to the "UV Editing" Workspace. 
 4. Select the hair in "Edit Mode", make sure you have "UV1" selected first, and then select all the hair with "A" on the keyboard. 
