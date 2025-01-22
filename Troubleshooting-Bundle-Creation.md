@@ -83,6 +83,6 @@ Your model should look like this in the folder afterwards.
 
 ![image](https://github.com/user-attachments/assets/6b339980-3420-4ddf-9808-f21f0794001c)
 
-If you did do this and you're still having this issue, the Avatar may have been deleted. When you drag the model into the viewport, the Avatar will be attached to the root GameObject, so if that got deleted while fixing the c_trans/meshGP hierarchy, the Avatar will go with it. Your prefab should look like this:
+If you did do this and you're still having this issue, the Avatar may have been deleted. When you drag the model into the viewport, the Avatar will be attached to the root GameObject, so if that got deleted while fixing the c_trans/meshGP hierarchy, the Avatar will go with it. Your prefab should look like this (note the last item shown here):
 
 ![image](https://github.com/user-attachments/assets/6429e2b2-17e9-41ab-9232-41eee283b6a6)
