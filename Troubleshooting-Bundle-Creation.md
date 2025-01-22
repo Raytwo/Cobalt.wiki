@@ -86,3 +86,11 @@ Your model should look like this in the folder afterwards.
 If you did do this and you're still having this issue, the Avatar may have been deleted. When you drag the model into the viewport, the Avatar will be attached to the root GameObject, so if that got deleted while fixing the c_trans/meshGP hierarchy, the Avatar will go with it. Your prefab should look like this (note the last item shown here):
 
 ![image](https://github.com/user-attachments/assets/6429e2b2-17e9-41ab-9232-41eee283b6a6)
+
+### Issue: My model is weirdly glossy ingame!
+
+![image](https://github.com/user-attachments/assets/5d317752-9b35-4143-9294-c601057578e3)
+
+If you're getting the left when you want the right, it's because you haven't set your Toon Ramps.
+
+![image](https://github.com/user-attachments/assets/f05aa4e2-bfba-4041-88ef-dabca370ca41)
