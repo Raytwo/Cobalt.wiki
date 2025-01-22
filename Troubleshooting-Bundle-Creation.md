@@ -65,3 +65,24 @@ Make sure to apply any changes (what Unity calls "overrides") that you make to y
 
 To learn more about how this works, see [here](https://docs.unity3d.com/Manual/EditingPrefabViaInstance.html)
 
+### Issue: I pressed Build in the Divine Dragon menu, but no bundle was made!
+
+If you don't have an existing bundle, make sure you made the prefab an Addressable. 
+
+![Screenshot of the Address being assigned](https://github.com/DivineDragonFanClub/Lythos/assets/3914917/8cf39c06-9684-4ea6-a621-3ba2a3c66878)
+
+If you have a bundle there and it just isn't updating, make sure it isn't open in another program like UABEA - some programs won't allow files they're using to be modified.
+
+### Issue: My oBody model is T-posing!
+
+Make sure you set Avatar Definition to Create from this model, as mentioned in [this page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
+
+![image](https://github.com/user-attachments/assets/815edb1b-335b-4a52-8db1-2cbb97543167)
+
+Your model should look like this in the folder afterwards.
+
+![image](https://github.com/user-attachments/assets/6b339980-3420-4ddf-9808-f21f0794001c)
+
+If you did do this and you're still having this issue, the Avatar may have been deleted. When you drag the model into the viewport, the Avatar will be attached to the root GameObject, so if that got deleted while fixing the c_trans/meshGP hierarchy, the Avatar will go with it. Your prefab should look like this:
+
+![image](https://github.com/user-attachments/assets/6429e2b2-17e9-41ab-9232-41eee283b6a6)
