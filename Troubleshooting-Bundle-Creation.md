@@ -75,7 +75,7 @@ If you have a bundle there and it just isn't updating, make sure it isn't open i
 
 ### Issue: My oBody model is T-posing!
 
-Make sure you set Avatar Definition to Create from this model, as mentioned in [this page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
+Make sure you set Avatar Definition to Create from this model, as mentioned in [this page.](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)) Also make sure the root node is set.
 
 ![image](https://github.com/user-attachments/assets/815edb1b-335b-4a52-8db1-2cbb97543167)
 
