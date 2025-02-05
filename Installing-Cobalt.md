@@ -1,10 +1,10 @@
 > [!WARNING]
 > Only version 2.0.0 of Fire Emblem Engage is supported.
 
-### Installer
+## Installer
 ``Cobalt Installer``: Visit the [Cobalt Installer](https://github.com/DivineDragonFanClub/cobalt-installer) page to get an automatic installer for Ryujinx and/or Nintendo Switch.
 
-### Manual
+## Manual
 ``GitHub``: Head to the [release](https://github.com/Raytwo/Cobalt/releases/latest) page to get the latest build.  
 ``Nexus Mods``: Cobalt is also available on [Nexus Mods](https://www.nexusmods.com/fireemblemengage/mods/2), but be aware that releases might be slightly delayed there.
 
