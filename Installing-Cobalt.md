@@ -41,6 +41,6 @@
 
 > [!TIP]
 > After installing, check your current version of Cobalt in the bottom-right corner of the Title Screen.  
-> If visible, you can then check the [Wiki](https://github.com/Raytwo/Cobalt/wiki) to find out how to use mods!
+> If visible, you can then check the instructions to [learn to use Mods](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods)!
 
 ![Fire Emblem Engage_2025-02-05_01-12-11](https://github.com/user-attachments/assets/940d4bde-c64d-4a65-a32b-b0ccd31ad7b3)
