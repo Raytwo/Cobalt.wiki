@@ -1,5 +1,5 @@
 * Introduction
-  * Installing Cobalt
+  * [Installing Cobalt](https://github.com/Raytwo/Cobalt/wiki/Installing-Cobalt)
   * [Updating Cobalt](https://github.com/Raytwo/Cobalt/wiki/Updating-Cobalt)
   * [Managing your Mods](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods)
   * [Quality-of-life tweaks](https://github.com/Raytwo/Cobalt/wiki/Quality-of-life-tweaks)
