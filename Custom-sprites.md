@@ -12,8 +12,8 @@ Using Cobalt, you can include custom sprites in your mod.
 | Godface             | 388x388         | **patches/icon/emblem/godface/**   | Emblem face icons for the Ring Reference menu.                                                          |
 | Godring             | 74x74           | **patches/icon/emblem/godring/**   | Emblem ring icons shown in menus.                                                                       |
 | Godsymbol           | 72x72           | **patches/icon/emblem/godsymbol/** | Emblem symbol icons shown in places like the smithy (supports hex colors from .txt file with same name) |
-| Mapstatus (Godface) | 64x64           | **patches/icon/mapstatus/**        | Emblem face icons for Engage Gauge on the map.                                                          |
-
+| Mapstatus (Godface) | 64x64           | **patches/icon/mapstatus/**        | Emblem face icons for Engage Gauge on the map. |
+| InfoThumb (Gmap) | 468x256           | **patches/ui/gmap/infothumb/**        | Chapter thumbnail on the world map.    
 
 ***
 
