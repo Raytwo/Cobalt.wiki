@@ -8,15 +8,19 @@ For these features to work, the names for the manager `GameObject`s must be _uni
 ![image](https://github.com/Raytwo/Cobalt/assets/3914917/edb3d342-cdeb-4bd7-a4cf-9d6cf1dae26e)
 
 ## Mass Save Prefab CSVs
+0. Open the Spring Bone Window by going to UTJ -> Spring Bone Window
 1. Select the root of your prefab/`GameObject` (double check that the Prefab Root is set correctly) that you want to save spring bones for. 
 2. For now, also ensure the `Spring bone root` is set to something. This step will be removed in the future.
-3. Click the "Mass Save Prefab CSVs". You only need to choose a folder to save your CSVs in - they will be automatically named. I suggest you make a new folder for this, such as `Dynamics`.
+3. Click "Save".
+4. Click the "Mass Save Prefab CSVs". You only need to choose a folder to save your CSVs in - they will be automatically named. I suggest you make a new folder for this, such as `Dynamics`.
 
 ## Mass Load CSV and Setup 
 
+0. Open the Spring Bone Window by going to UTJ -> Spring Bone Window
 1. Select the prefab/`GameObject` (double check that the Prefab Root is set correctly) that you want to load spring bones into. 
 2. For now, also ensure the `Spring bone root` is set to something. This step will be removed in the future.
-3. Click "Mass Load CSV and Setup " and choose the folder that has all the CSVs you want to restore. 
+3. Click "Open"
+4. Click "Mass Load CSV and Setup " and choose the folder that has all the CSVs you want to restore. 
 
 Other notes:
 - When loading bones, previous bones/managers are deleted. Just load whenever you want without having to clean up your components.
