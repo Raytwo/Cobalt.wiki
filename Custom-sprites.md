@@ -18,6 +18,7 @@ Using Cobalt, you can include custom sprites in your mod.
 
 ***
 
+As of `1.22.3`, job sprites added through Cobalt must have the main body be fully opaque, otherwise the semi-transparent pixels will be flattened to white, producing an inaccurate sprite.
 
 As of `0.34.0`, skill icons added through Cobalt are now properly sized. Please be aware that your sprite files now have to be 56x56 pixels, so add more padding around them. This bug was due to AssetStudio cropping the sprites and misleading us on the size.
 
