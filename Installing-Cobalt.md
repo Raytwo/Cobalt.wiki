@@ -43,4 +43,7 @@
 > After installing, check your current version of Cobalt in the bottom-right corner of the Title Screen.  
 > If visible, you can then check the instructions to [learn to use Mods](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods)!
 
+> [!WARNING]
+> On first boot with Cobalt, your emulator might ask for firewall access. This is so Cobalt can look for new updates automatically, so feel free to accept!
+
 ![Fire Emblem Engage_2025-02-05_01-12-11](https://github.com/user-attachments/assets/940d4bde-c64d-4a65-a32b-b0ccd31ad7b3)
