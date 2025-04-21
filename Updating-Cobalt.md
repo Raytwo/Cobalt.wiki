@@ -1,5 +1,5 @@
 ## Updating manually
-Simply go through the regular installation process by downloading the [latest release](https://github.com/Raytwo/Cobalt/releases/latest) and overwriting the existing files on your SD card.
+Simply go through the [regular installation process](https://github.com/Raytwo/Cobalt/wiki/Installing-Cobalt) again.
 
 ## Auto-updating
 Cobalt comes with a self-updater that checks for new releases on Github when you reach the title scene. This check is only performed when connected to the Internet.
