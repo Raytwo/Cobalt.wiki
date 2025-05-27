@@ -1,7 +1,7 @@
 > [!WARNING]
 > Only version 2.0.0 of Fire Emblem Engage is supported.
 
-## Installer
+## Installer (Recommended)
 ``Cobalt Installer``: Visit the [Cobalt Installer](https://github.com/DivineDragonFanClub/cobalt-installer) page to get an automatic installer for Ryujinx and/or Nintendo Switch.
 
 ## Manual
