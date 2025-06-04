@@ -25,19 +25,6 @@
   4. Create the following directory if it doesn't already exist: ``/engage/mods/``. This has to be done in the ``sdcard`` directory from step 2, NOT the ``atmosphere`` or Ryujinx mod folder.
   5. Boot game
 </details>
-<details>
-  <summary>Yuzu (mobile unsupported, support discontinued)</summary>
-
-  
-  
-  1. Press ``File > Open yuzu folder`` in the menu bar at the top
-  2. Navigate to the ``sdmc`` folder.
-  3. Extract the ``release.zip`` archive here.
-  4. Create the following directory if it doesn't already exist: ``/engage/mods/``
-  5. Boot game
-
-  Please note that the auto-update feature and logs are not available for the time being. No, we can not fix this.
-</details>
 
 > [!TIP]
 > After installing, check your current version of Cobalt in the bottom-right corner of the Title Screen.  
