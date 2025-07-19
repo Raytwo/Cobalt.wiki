@@ -25,6 +25,10 @@ Make sure your game is properly updated to 2.0.0 and update it if not. On a cons
 ## My game is updated to 2.0.0, but I immediately crash on boot.
 Make sure you [installed Cobalt properly](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-properly-install-cobalt) and did not forget any of the ``cache.lut``, ``subsdk9`` or ``main.npdm`` files provided in the [latest release](https://github.com/Raytwo/Cobalt/releases/latest).
 
+## My game is updated to 2.0.0, when I select a save file like this it says...
+![Selecting_a_Custom_Chapter_Save_Without_The_Custom_Chapter_Mod](https://github.com/user-attachments/assets/1478014e-e25f-48fc-9229-250a87a3ab1f)
+
+You're loading a chapter that doesn't exist. You likely ran a mod like [Talys (Shadow Dragon)](https://gamebanana.com/mods/607602) & it's not running anymore. Run the mod again to fix the save.
 
 ## The game crashes when I try to load a save file.
 Did you install any new mod(s) recently? If so, follow [these steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#did-you-add-new-mods).  
