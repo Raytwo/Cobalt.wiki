@@ -22,6 +22,8 @@
   * [IPS patching](https://github.com/Raytwo/Cobalt/wiki/IPS-patching)
   * [Audio replacement and addition](https://github.com/Raytwo/Cobalt/wiki/Audio-banks-replacement-and-addition)
 * Guides
+   * [Divine Dragon Fan Club - Complementary resources & guides](https://github.com/DivineDragonFanClub)
+      * [Lythos Wiki - Making your first mod](https://github.com/DivineDragonFanClub/Lythos/wiki/Making-Your-First-Mod)
    * Custom model bundles
       * [Custom model bundles](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity))
       * [Custom uHead Bundles](https://github.com/Raytwo/Cobalt/wiki/Custom-uHead-model-bundles)
