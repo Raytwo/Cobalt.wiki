@@ -51,6 +51,9 @@ Change your game mode (Casual, Classic, Phoenix).
 * Classic
 * Phoenix
 
+> [!NOTE]
+> In Phoenix Mode, if defeat condition characters other than Alear is defeated, the game will force you to use the Time Crystal. Units don't revive on the same tile they were defeated on, even if you rewind before the player phase they revive in.
+
 ### Support Outfit
 Choose the outfit that characters will wear during support cutscenes.
 
