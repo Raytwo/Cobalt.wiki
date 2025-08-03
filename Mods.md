@@ -14,6 +14,9 @@ Check the [gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merg
 
 MSBT files can also be merged. Check the [MSBT merging](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging) page.
 
+## Skill.xml SID Maximum
+Cobalt on its own runs a maximum of 8192 different SIDs!
+
 ## Configuration file
 Starting with Cobalt v1.9.0, mods can provide a configuration file named ``config.yaml`` at the root of the directory.
 
