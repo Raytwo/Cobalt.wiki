@@ -48,10 +48,15 @@ Does your model look something like this?
 
 If so, make sure that the bone hierarchy of the prefab matches your model's. 
 
-### Issue: Parts of my model disappear when zooming out/in
+### Issue: Parts/all of my model disappear(s) when zooming out/in &/or during Critical/Engage Attack Combat Animations
 If you observe parts of your model disappearing, something like this
 ![image](https://github.com/Raytwo/Cobalt/assets/3914917/7c712371-e6f4-4cf2-b55b-e974ced651c2)
 ![image](https://github.com/Raytwo/Cobalt/assets/3914917/34a12b1e-22d3-4d23-8809-5395c4fcd9e1)
+
+or for example, your [uBody model](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable) disappears like this during Critical/Engage Attack Combat Animations
+<img width="1115" height="1194" alt="uBody Model Disappearing During Critical Combat Animation" src="https://github.com/user-attachments/assets/a365ca37-afc1-45c7-806f-590230dc013b" />
+<img width="949" height="1192" alt="uBody Model Disappearing During Engage Attack Combat Animation" src="https://github.com/user-attachments/assets/fd9dce4a-d560-4848-8f7f-e7e708cff856" />
+
 
 You should check the "Update When Offscreen" box on each of the meshes in the inspector
 ![image](https://github.com/Raytwo/Cobalt/assets/3914917/83d67c56-2e11-440c-8fce-26cb488ed454)
