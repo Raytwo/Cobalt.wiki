@@ -81,7 +81,7 @@ Make sure to follow these steps
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/96fe3051-e3cc-4cb6-a0c4-4ed575c85db2)
 
-We need to change the version for AssetRipper which can be done here
+We need to change the version for AssetRipper which can be done here. (Do not worry about the "Static Mesh Separation" checkbox.)
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/4216e785-10a8-4f62-93bc-5e6e0fd10ba1)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/de2c8788-a1f8-4bdc-b82b-ba8133b0bec8)
@@ -122,7 +122,8 @@ Do the same with AOC_Facial_c453.overrideController and AOC_Facial_c453.override
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fcc9ae7e-17c6-4c56-9b21-6c9ea238b766)
 
-Now, go to AnimationClip, and drag out the animations except for the 000 ones to the project tab here.
+Now, go to AnimationClip, drag all of the animations to the project tab here.
+(If you do not have the 000 animations included within the previously imported head fbx, then you should import all of the animations.  Otherwise, you would leave out the 000 animations, and use the ones within the head fbx instead.)
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/7885c8c2-cba1-472c-8461-1c46b2fa3827)
 
@@ -169,10 +170,8 @@ Double click on AC_Face, and make sure you are in 'Base Layer'
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/706b4c33-be66-47b2-9e4f-292ee3459ecc)
 
 
-Drag the 000 animations over to the controller.
-
-We need to drag the Underlined Red Objects to the Blue Objects. They need to correspond to the naming. 
-There is one exception to this, the Beaten Blue Object should use Pain.
+We need to drag the 000 animations (underlined in red) to their matching entry (underlined in blue). They need to correspond to the naming. 
+There is one exception to this, the "Beaten" entry should use the "Pain" Animation.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/0cd6e907-35d4-40c4-8fdb-62e6254743df)
 
@@ -216,28 +215,27 @@ If you've done these steps correctly, you can check if the Transforms are correc
 
 ## Assigning Scripts for the Eyes
 
-As of writing this the settings for eye scripts isnt completely figured out, and is a bit wonky.
-Drag EventCharacterMouthController from the bridge folder in the code Folder from Cobalt onto to uHead in the Scene like this.
+Drag EventCharacterMouthController from the bridge folder in the code Folder from Cobalt onto to uHead in the Scene like this:
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f4c06105-4ec8-4593-afa0-9bea28194e3f)
 
-Drag LookAtIKRotationLimit_Bridge from the bridge folder in the code Folder from Cobalt onto the uHead in the Scene like this
+Drag LookAtIKRotationLimit_Bridge from the bridge folder in the code Folder from Cobalt onto the uHead in the Scene like this:
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/304f288c-b7b8-4a0c-9826-75c90b923156)
 
-Drag LookAtIK from the RootMotion folder in the code Folder from Cobalt onto the uHead in the Scene like this
+Drag LookAtIK from the RootMotion folder in the code Folder from Cobalt onto the uHead in the Scene like this:
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/eb9e602c-e5d7-463b-a0c1-3cfe18519061)
 
-The object selected in the scene should look like this 
+The object selected in the scene should look like this: 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/e8ae44fd-f816-4a11-af87-c27ae281e32e)
 
-Now we'll need to adjust the settings, and add the eye scripts to the eyeballs
-go here in the uHead object from the scene
+Now we'll need to add the eye scripts to the eyes, and adjust the settings.
+Go here in the uHead object from the scene:
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/af6c3f64-4d0a-406c-9d3b-db5835771027)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/87dfb3ae-b38c-4e3c-89a7-8911389d51a2)
 
-change this from 0 to 2
+Change this value from 0 to 2.
 Now, navigate to the scene hierarchy, and go here 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/5b7feaf7-e68f-4d9d-8654-b722d476b537)
 
@@ -250,8 +248,7 @@ Now drag the uHead scene object here like above.
 Your uHead in the scene's settings should look like this.
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/10345238-7a3c-4d9b-86f7-7f41ccb1f1df)
 
-Now we have to tweak the settings. To make it simple, i will send the correct settings below for this specific uhead, make sure to match them up if you decide to use these.
-
+Now we have to tweak the settings. The following image is an example of how this specific uHead's values look.  You can use UABE to determine what the values of another uHead should be if necessary.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/d4d03151-1ce3-474a-95b0-bacb68eeedc4)
 
@@ -262,11 +259,11 @@ Drag the uHead from the scene into the project tab like this.
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/7802ef8d-05ca-4ae9-9420-7e8174647116)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/1d1a2f2b-1f6f-48b9-869a-49a007a44a00)
 
-select Original Prefab
+Select Original Prefab
 
-Use these materials, as i can confirm they work, and it saves lots of time inputting values. theres something i must have put to make it work in there that i dont remember now, so please import this and put your uHead values from UABE over this. 
+Use UABE to extract the material values from the original head, in order to determine how you should setup your material values in Unity.
 
-https://cdn.discordapp.com/attachments/1065367994886262786/1216123713507037315/Materials.rar?ex=65ff3e77&is=65ecc977&hm=ed35538163f4f319aa0b00015847db2188617df07260ca94adb96e7ca53a1728&
+Make certain that the eye highlight materials' "Color White" field is set to 1,1,1,1 (Fully White), regardless of what the extracted material values say, or else they will look incorrect ingame.
 
 To know more about making Custom Bundles to be used in game, please refer to https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)
 
@@ -280,8 +277,8 @@ Pat yourself on the back, you completed the guide!
 
 ## End, and Important Information.
 
-Color Black is actually white, it’s always 1,1,1,1 for rgba, excluding emblems.
-Make sure to keep it this way if you're making normal eyes, it will look different in-game if it's not these values.
+If your material is for the eye color, not the highlight, then it should be completely white (1,1,1,1). However, this does not apply for emblems, in which case you should consult the values of the original vanilla material.
+Make sure to keep it white if you're making normal eyes, it will look different in-game if it's not these values.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fc53ae5d-ce51-4955-ac01-c1e684fb65d3)
 
