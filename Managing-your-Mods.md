@@ -32,4 +32,4 @@ For example, ``sd:/engage/mods/.My Amazing Mod/`` and ``sd:/engage/mods/.MyMod.z
 > [!NOTE]  
 > Managing your mods directly from the game is planned, but not a priority.
 
-![Screenshot representing the inside of a mod directory](https://cdn.discordapp.com/attachments/1067839641203527700/1112121459377197128/image.png)
+<img width="748" height="200" alt="image" src="https://github.com/user-attachments/assets/a15f7e59-7a7e-478b-8e3f-19dc288093e1" />
