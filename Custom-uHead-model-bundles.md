@@ -22,7 +22,7 @@ Search up the uHead Bundle name in your dump folder.
 
 Now we can use [this special version of AssetStudio](https://github.com/BadAtGames26/AssetStudio/releases/latest) to rip this model
 
-Make sure to press this specific option, otherwise we will not be able to get the necessary animations for the uHead.
+Make sure to press this specific option, otherwise we will not be able to get the necessary animations for the uHead. Tick all the checkboxes in the Scene Hierarchy tab.  
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/0a817a3c-dcb6-447c-a4c3-ae2c8b4d877e)
 
 Since we are adding a new uHead bundle to the game, we need to give the uHead a new model number (_cXX). Make sure to use one that is not already in use by the game.
