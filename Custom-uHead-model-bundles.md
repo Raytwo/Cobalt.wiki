@@ -5,43 +5,38 @@ This guide is intended to be followed even if you nothing about this at all, for
 
 ### What you'll need beforehand.
 
--Code Folder for Cobalt (https://cdn.discordapp.com/attachments/1065367994886262786/1216133692272152627/Code.rar?ex=65ff47c2&is=65ecd2c2&hm=98e3b06e1e0bde0f7ce143176f4d3e0b7d6c230d80ba5e73c498ca605c00ebe5&)
-
--CharaEye Shader (https://cdn.discordapp.com/attachments/1065367994886262786/1216133912481501304/CharaEye.shader?ex=65ff47f7&is=65ecd2f7&hm=3988c7e5b47c28020fa98360ee4867a330cbf8a6a38c23b3984fc9b2ed94c870&)
-
 -Eye Decals (https://cdn.discordapp.com/attachments/1065367994886262786/1216093980467396719/Eye_Decals.rar?ex=65ff22c6&is=65ecadc6&hm=b6cadeb3ca698f0cd8bbe46386e2a5d592239a46146aee35411a4dfeaa054535&)
 
 -Gradients such as Gradients_Skin, Gradients_Hair and Gradients_Eye (https://cdn.discordapp.com/attachments/1065367994886262786/1216133912481501304/CharaEye.shader?ex=65ff47f7&is=65ecd2f7&hm=3988c7e5b47c28020fa98360ee4867a330cbf8a6a38c23b3984fc9b2ed94c870&)
-
--Hair Multimap (https://cdn.discordapp.com/attachments/1065367994886262786/1216134459607482428/uHair_h554h_Multi.png?ex=65ff4879&is=65ecd379&hm=38b23196fa1c56d954cbd331010e2095dd75a86f963a221bf7e4e97097d38d18&) 
-
--This can be used with any hair that uses CharaHair
 
 ### Beginning
 
 For this example, we're going to use Panette's head and get rid of her cat eyes to make her normal.
 
-Search up what head you're going to use in the Assettable. They're what the Japanese names would be in English, so someone like Panette, would be Panetone.
+Search up the uHead you're going to use in the [AssetTable](https://github.com/DivineDragonFanClub/Lythos/wiki/AssetTable). The names match the Japanese ones, so looking for someone like Panette would actually be Panetone.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/7f733b81-ee2d-4a5c-9bc0-e04f67bc7424)
 
-Search up the uHead Bundle name in your dump folder.
+Search up the uHead Bundle name in your dump folder.  
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/f733c853-0f1c-4f02-9b90-9bc94a4ed060)
 
-Now we can use Assetstudio to rip this model (we dont have to open it, just need to drag the FBX to the project)
-Use this version of Assetstudio https://cdn.discordapp.com/attachments/1126959035908886619/1133843336176861295/FE_Engage_Asset_Studio.rar?ex=65fb38e5&is=65e8c3e5&hm=885c7c4d027ff1f370dd6a0507bf037d99fdd6e7bac0353a0e3a46ef4f51bcc0&
+Now we can use [this special version of AssetStudio](https://github.com/BadAtGames26/AssetStudio/releases/latest) to rip this model
 
 Make sure to press this specific option, otherwise we will not be able to get the necessary animations for the uHead.
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/0a817a3c-dcb6-447c-a4c3-ae2c8b4d877e)
 
-Since its a new bundle, we need to give the uHead a new number. Any number for new bundles is fine, as long as it fits aligns with the naming of bundles of the same type.
+Since we are adding a new uHead bundle to the game, we need to give the uHead a new model number (_cXX). Make sure to use one that is not already in use by the game.
+
 Now, we can move on to the next part.
 
 ## Setting up the folder hierarchy
 
+Now, make a new Unity project using the [template for Engage mods](https://github.com/DivineDragonFanClub/Lythos/wiki/Custom-models-(Unity)#setting-up-unity-for-engage) and add a new head folder for the number of your choosing.  
+Make sure to respect casing so that the game can pick up the file.
+
+Here is the folder hierarchy for uHeads. We're going to choose to go with uHead_c019 for this case.  
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/3f47a2f2-c0f0-4e14-9277-c2d1817e48ea)
 
-Here is the folder hierarchy for uHeads. We're going to choose to go with uHead_c019 for this case.
 Drag the FBX file into the Prefabs folder, and don't worry if it looks messed up, this is normal.
 We need to change some settings for the uHead, these are what the settings will be when you first import it.
  
@@ -146,8 +141,6 @@ Drag the Albedo and Multi into your Materials folder.
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fb844d99-3174-4b3c-8362-399259c4be00)
 
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/3a4266fb-ff07-4fd0-b5e2-2eeaec47ea2a)
-
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/8aab3313-0aa8-4dab-93fb-342581048ece)
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/fa4d51d2-dd8e-4279-a86f-c70548ad0b4f)
@@ -156,7 +149,6 @@ Please reference the images below for the Materials. The Albedo and Multi will d
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/2168cc81-45aa-474a-9051-748c069d443e)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/4a6d2211-e2c1-410e-a963-305a1bd8486e)
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/26b9dda3-97ad-4768-8df1-3647252e565d)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/34d4cf6f-499d-44b3-989e-9b31459d1058)
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/1e237400-8043-44ac-832f-443f4391aa6e)
 
@@ -272,34 +264,3 @@ Pat yourself on the back, you completed the guide!
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/214cf185-02d8-4c5c-aebf-2198c19ce96a)
 
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/70495677-77cb-4457-8380-b46fc438629a)
-
-
-
-## End, and Important Information.
-
-If your material is for the eye color, not the highlight, then it should be completely white (1,1,1,1). However, this does not apply for emblems, in which case you should consult the values of the original vanilla material.
-Make sure to keep it white if you're making normal eyes, it will look different in-game if it's not these values.
-
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/fc53ae5d-ce51-4955-ac01-c1e684fb65d3)
-
-Males and Females share the same EyeBase, but not the same EyeDecals, or EyeHLDecals.
-
-Please note your uHead will probably have different settings, since all eyes are different. You will need to find them in the LookAtIK scripts in the original bundle with UABE if something looks off.
-To find these, here's a picture to help you find what you're looking for.
-
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/656e325f-d210-4867-9856-1144c02c019a)
-
-**If you are editing a uHead in Blender, you'll need to do these steps to ensure EyeHL and Mucous Vertex groups are correctly implemented.**
-
-EyeHL & mucous meshes are missing vertex groups and need to be parented.
-
-Easiest way to give them the vertex groups is this tool: https://mmemoli.gumroad.com/l/tOKEh [ can pay or just put in 0 to get it for free ]
-In the Mesh Data Transfer panel, use the face as the Source, click the teeth / eye mesh, and click to transfer vertex groups.
-
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/1ee2e1f5-352d-4b73-8964-f9aca7674510)
-
-If this is not in c_root_jnt Vertex Group for your EyeHL, or your EyeHL has no Vertex Groups, it means Blender didn't import them with the mesh. 
-After that, it's a matter of parenting them to the proper bones.
-
-FIXING EYEBALLS
-Drag the RotationLimitSpline script into the l and r_eyeball_jnt
