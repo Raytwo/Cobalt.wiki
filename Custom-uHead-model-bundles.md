@@ -77,9 +77,8 @@ Make sure to follow these steps
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/96fe3051-e3cc-4cb6-a0c4-4ed575c85db2)
 
 We need to change the version for AssetRipper which can be done here. (Do not worry about the "Static Mesh Separation" checkbox.)
-
 ![image](https://github.com/Raytwo/Cobalt/assets/149892592/4216e785-10a8-4f62-93bc-5e6e0fd10ba1)
-![image](https://github.com/Raytwo/Cobalt/assets/149892592/de2c8788-a1f8-4bdc-b82b-ba8133b0bec8)
+<img width="1084" height="74" alt="99" src="https://github.com/user-attachments/assets/b3816f43-3dcb-46a5-97c1-b25b947a1344" />
 
 Now click Save, and go to Open File.
 
