@@ -17,6 +17,7 @@ Using Cobalt, you can include custom sprites in your mod.
 | InfoThumb (Gmap)    | 468x256         | **patches/ui/gmap/infothumb/**     | Chapter thumbnail on the world map.								       |
 
 ***
+As of `1.25.1`, unit job icons with file name convention `UnitIcon_UnitIcon.png` will be used if the resulting `UnitIcon_JobIcon_ItemID` sprite does not exist, instead of the default black silhouette. This allows one file to be use as the default icon for a custom unit (`068Lueur_068Lueur.png` will be used if any `068Lueur_Job_Item` does not exist).
 
 As of `1.22.3`, job sprites added through Cobalt must have the main body be fully opaque, otherwise the semi-transparent pixels will be flattened to white, producing an inaccurate sprite.
 
