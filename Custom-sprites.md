@@ -2,19 +2,19 @@ Using Cobalt, you can include custom sprites in your mod.
 
 | Name                | Dimensions (px) | Path                               | Description                                                                                             |
 |---------------------|-----------------|------------------------------------|---------------------------------------------------------------------------------------------------------|
-| Job                 | 48x48           | **patches/icon/job/**              | Pixel sprites displayed in various places in the UI, determined by class and unit names.                |
-| Item                | 64x64           | **patches/icon/item/**             | Item icons.                                                                                             |
-| Skill               | 56x56           | **patches/icon/skill/**            | Skill icons.                                                                                            |
-| Facethumb (Unit)    | 188x74          | **patches/icon/facethumb/unit/**   | Unit thumbnail shown in sorties.                                                                        |
-| Facethumb (Emblem)  | 188x74          | **patches/icon/facethumb/emblem/** | Emblem thumbnail shown in sorties.                                                                      |
-| Facethumb (Bond)    | 188x74          | **patches/icon/facethumb/bond/**   | Bond ring character thumbnail shown in sorties.                                                         |
-| Bond Ring Face      | 300x300         | **patches/icon/face/**             | Bond ring image shown in ring menus.                                                                    |
-| Godface             | 388x388         | **patches/icon/emblem/godface/**   | Emblem face icons for the Ring Reference menu.                                                          |
-| Godring             | 74x74           | **patches/icon/emblem/godring/**   | Emblem ring icons shown in menus.                                                                       |
-| Godsymbol           | 72x72           | **patches/icon/emblem/godsymbol/** | Emblem symbol icons shown in places like the smithy (supports hex colors from .txt file with same name) |
-| Mapstatus           | Varies          | **patches/icon/mapstatus/**        | Various icons displayed on the battle map 							       |
-| Mapstatus (Godface) | 64x64           | **patches/icon/mapstatus/**        | Emblem face icons for Engage Gauge on the map. 							       |
-| InfoThumb (Gmap)    | 468x256         | **patches/ui/gmap/infothumb/**     | Chapter thumbnail on the world map.								       |
+| Job                 | 48x48           | **patches/icon/job/**              | Pixel sprites displayed in various places in the UI, determined by class and unit names. [Examples.](https://discord.com/channels/1081322520516493384/1154934346520739860/1324793945355587726) |
+| Item                | 64x64           | **patches/icon/item/**             | Item icons. [Examples 1](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/209792/) & [Examples 2.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/209793/) |
+| Skill               | 56x56           | **patches/icon/skill/**            | Skill icons. [Examples 1](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/211076/) & [Examples 2.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/211077/) |
+| Facethumb (Unit)    | 188x74          | **patches/icon/facethumb/unit/**   | Unit thumbnail shown in sorties. [Examples.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/208611/) |
+| Facethumb (Emblem)  | 188x74          | **patches/icon/facethumb/emblem/** | Emblem thumbnail shown in sorties. [Examples.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/208613/) |
+| Facethumb (Bond)    | 188x74          | **patches/icon/facethumb/bond/**   | Bond ring character thumbnail shown in sorties. [Examples.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/208688/) |
+| Bond Ring Face      | 300x300         | **patches/icon/face/**             | Bond ring image shown in ring menus. [Examples.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210431/) |
+| Godface             | 388x388         | **patches/icon/emblem/godface/**   | Emblem face icons for the Ring Reference menu. [Examples.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210352/) |
+| Godring             | 74x74           | **patches/icon/emblem/godring/**   | Emblem ring icons shown in menus. [Examples.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/209131/) |
+| Godsymbol           | 72x72           | **patches/icon/emblem/godsymbol/** | Emblem symbol icons shown in places like the smithy (supports hex colors from .txt file with same name) [All pictures above Emblem Rings - Weapon Engraving fall under here.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/209627/) |
+| Mapstatus           | 48x48*          | **patches/icon/mapstatus/**        | *If any of the dimensions are below 48, the picture will be stretched to 48. If any are above 48, picture won't show.<br><br>Various icons displayed on the battle map. [Pictures labeled as Effect Icons fall under here.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210389/) |
+| Mapstatus (Godface) | 64x64           | **patches/icon/mapstatus/**        | Emblem face icons for Engage Gauge on the map. [Examples.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210388/) |
+| InfoThumb (Gmap)    | 468x256         | **patches/ui/gmap/infothumb/**     | Chapter thumbnail on the world map. [Examples.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/210686/) |
 
 ***
 As of `1.25.1`, unit job icons with file name convention `UnitIcon_UnitIcon.png` will be used if the resulting `UnitIcon_JobIcon_ItemID` sprite does not exist, instead of the default black silhouette. This allows one file to be use as the default icon for a custom unit (`068Lueur_068Lueur.png` will be used if any `068Lueur_Job_Item` does not exist).
