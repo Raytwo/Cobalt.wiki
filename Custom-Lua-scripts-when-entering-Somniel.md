@@ -17,19 +17,7 @@ Example: I have `addUnits.lua` in my mod, therefore the Lua function that will b
 ### Tips and tricks
 
 #### Save you and your user's ears
-If you are adding a lot of new units or emblems at the same time, consider using the `WaitTime` function such as
-
-In `addUnits.lua`:
-```lua
-function addUnits()
-        UnitJoin( "PID_スタルーク")
-	WaitTime(1)
-	UnitJoin( "PID_シトリニカ") 
-	WaitTime(1)
-        UnitJoin( "PID_ラピス" )
-end
-```
-or use 'UnitJoinSilent' instead of 'UnitJoin'
+If you are adding a lot of new units or emblems at the same time, consider using 'UnitJoinSilent' instead of 'UnitJoin'
 
 In `addUnits.lua`:
 ```lua
