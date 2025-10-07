@@ -1,5 +1,12 @@
 When users have multiple mods installed, it's inevitable that some mods may end up changing the same files. Usually, this would require you to have to make compatibility packs with other mods. However, if you follow the steps in this guide, Cobalt can automatically merge your mods for you!
 
+> [!NOTE]
+> Cobalt loads mods  by alphanumeric order, meaning 0 - Axxxx is loaded first then 0 - Bxxxx.
+>
+>If a mod contains a [config.yaml,](https://github.com/Raytwo/Cobalt/wiki/Mods#configuration-file) it will have information on which required mods are needed for it to work. It will load whatever is listed on the dependencies first then the mod itself.
+>
+>As of Cobalt v1.25.2  & the many versions before it, if there are multiple mods that edit the same line in the same XML file, even if they edit different values, only one will apply. This is planned on being changed in the future.
+
 ### Setting up the files
 Cobalt reads the same XML files that are contained in the game's bundle files. This should make for easy porting to this system - all you need to do is to extract the XML file from the bundle. 
 
