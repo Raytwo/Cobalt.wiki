@@ -13,7 +13,7 @@
   * [Gamedata merging](https://github.com/Raytwo/Cobalt/wiki/Gamedata-merging)
   * [Lua unbundling](https://github.com/Raytwo/Cobalt/wiki/Unbundled-lua-files)
   * [MSBT merging](https://github.com/Raytwo/Cobalt/wiki/MSBT-Merging)
-  * [Game data reload](https://github.com/Raytwo/Cobalt/wiki/Game-data-reload)
+  * [Game data & message reload](https://github.com/Raytwo/Cobalt/wiki/Game-data-&-message-reload)
   * [Additional supports](https://github.com/Raytwo/Cobalt/wiki/Additional-supports)
   * [Custom sprites](https://github.com/Raytwo/Cobalt/wiki/Custom-sprites)
   * [Lua improvements and custom functions](https://github.com/Raytwo/Cobalt/wiki/Custom-Lua-functions)
