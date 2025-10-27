@@ -2,7 +2,7 @@ Using Cobalt, you can include custom sprites in your mod.
 
 | Name                | Dimensions (px) | Path                               | Description                                                                                             |
 |---------------------|-----------------|------------------------------------|---------------------------------------------------------------------------------------------------------|
-| Job                 | 48x48           | **patches/icon/job/**              | Pixel sprites displayed in various places in the UI, determined by class and unit names. [Examples.](https://discord.com/channels/1081322520516493384/1154934346520739860/1324793945355587726) |
+| Job                 | 48x48           | **patches/icon/job/**              | Pixel sprites displayed in various places in the UI, determined by class and unit names. [Link to examples, in zip.](https://discord.com/channels/1081322520516493384/1343323973814980629/1343324889343463557) |
 | Item                | 64x64           | **patches/icon/item/**             | Item icons. [Examples 1](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/209792/) & [Examples 2.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/209793/) |
 | Skill               | 56x56           | **patches/icon/skill/**            | Skill icons. [Examples 1](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/211076/) & [Examples 2.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/211077/) |
 | Facethumb (Unit)    | 188x74          | **patches/icon/facethumb/unit/**   | Unit thumbnail shown in sorties. [Examples.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/208611/) |
