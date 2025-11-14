@@ -2,7 +2,7 @@ Using Cobalt, you can include custom sprites in your mod.
 
 | Name                | Dimensions (px) | Path                               | Description                                                                                             |
 |---------------------|-----------------|------------------------------------|---------------------------------------------------------------------------------------------------------|
-| Job                 | 48x48           | **patches/icon/job/**              | Pixel sprites displayed in various places in the UI, determined by class and unit names. [Link to examples, in zip.](https://discord.com/channels/1081322520516493384/1343323973814980629/1343324889343463557) |
+| Job                 | 48x48           | **patches/icon/job/**              | Pixel sprites displayed in various places in the UI, determined by class and unit names. Scroll down for list used in job icons. [Link to examples, in zip.](https://discord.com/channels/1081322520516493384/1343323973814980629/1343324889343463557) |
 | Item                | 64x64           | **patches/icon/item/**             | Item icons. [Examples 1](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/209792/) & [Examples 2.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/209793/) |
 | Skill               | 56x56           | **patches/icon/skill/**            | Skill icons. [Examples 1](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/211076/) & [Examples 2.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/211077/) |
 | Facethumb (Unit)    | 188x74          | **patches/icon/facethumb/unit/**   | Unit thumbnail shown in sorties. [Examples.](https://www.spriters-resource.com/nintendo_switch/fireemblemengage/asset/208611/) |
@@ -24,3 +24,50 @@ As of `1.22.3`, job sprites added through Cobalt must have the main body be full
 As of `0.34.0`, skill icons added through Cobalt are now properly sized. Please be aware that your sprite files now have to be 56x56 pixels, so add more padding around them. This bug was due to AssetStudio cropping the sprites and misleading us on the size.
 
 Files are expected to be in PNG format and use the same naming convention as inside of the SpriteAtlas (e.g. `001Lueur_602DragonKing_Sword.png` for a job)
+
+<details>
+<summary>Open for all of the Characters Icon IDs to characters that are recruitable in vanilla. Used for job icons. Alear has two for male/female version.</summary>
+
+001Lueur<br>
+049Il<br>
+051Lueur<br>
+099El<br>
+100Alfred<br>
+101Boucheron<br>
+102Louis<br>
+103Jean<br>
+150Celine<br>
+152Etie<br>
+153Chloe<br>
+200Diamand<br>
+201Staluke<br>
+203Umber<br>
+250Jade<br>
+251Lapis<br>
+252Citrinica<br>
+253Yunaka<br>
+254Saphir<br>
+301Zelkova<br>
+302Kagetsu<br>
+303Rosado<br>
+304Linden<br>
+350Ivy<br>
+351Hortensia<br>
+352Goldmary<br>
+400Fogato<br>
+401Pandoro<br>
+402Bonet<br>
+403Seadas<br>
+450Misutira<br>
+452Merin<br>
+453Panetone<br>
+500Vandre<br>
+501Clan<br>
+502Mauve<br>
+503Gregory<br>
+550Fram<br>
+551Veyre<br>
+552Anna<br>
+553Selestia<br>
+554Madeline
+</details>
