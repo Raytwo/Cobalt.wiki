@@ -14,7 +14,7 @@ Now, take a deep breath and think about the situation and what could cause it.
 
 ## Did you properly install Cobalt?
 Assuming the game can boot up to the title screen, check in the bottom-right corner if you can see the Cobalt version number.  
-If all you see is the game's version (2.0.0), then you did not install Cobalt properly. Please [try again](https://github.com/Raytwo/Cobalt#installation-and-usage)!
+If all you see is the game's version (2.0.0), then you did not install Cobalt properly. Please [try again](https://github.com/Raytwo/Cobalt/wiki/Installing-Cobalt)!
 
 ## Did you properly install your Cobalt mods?
 You may have incorrectly installed your mods. Common mistakes include installing in the wrong place, or having incorrectly set up folders or zip files. Check [here](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods) for detailed instructions on how to install your mods!
@@ -43,7 +43,7 @@ If the message does not seem to tell you what the problem is, take a screen capt
 ## Process of elimination
 Consider what you've done since the last time the game ran properly (if it did):
 #### Did you add new mods?
-[Disable](https://github.com/Raytwo/Cobalt/wiki/Mods#toggling) them **one by one** until you manage to isolate which mod causes the issue. Once you do, follow [the next steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#i-isolated-a-problematic-mod-what-should-i-do)!
+[Disable](https://github.com/Raytwo/Cobalt/wiki/Managing-your-Mods) them **one by one** until you manage to isolate which mod causes the issue. Once you do, follow [the next steps](https://github.com/Raytwo/Cobalt/wiki/Troubleshooting-V2#i-isolated-a-problematic-mod-what-should-i-do)!
 #### Did you update Cobalt (manually or through the [updater](https://github.com/Raytwo/Cobalt/wiki/Updater))?
 * If you did NOT change ANYTHING in your mods after updating, make sure to thoroughly read the [Cobalt changelogs](https://github.com/Raytwo/Cobalt/releases) to see if there was a change in Cobalt. Maybe the mod needs updating!
 * If you DID change something in your mods after updating, either revert the change and confirm if things still work, or follow the ``Did you add new mods?`` step above.
