@@ -23,51 +23,11 @@ As of `1.22.3`, job sprites added through Cobalt must have the main body be full
 
 As of `0.34.0`, skill icons added through Cobalt are now properly sized. Please be aware that your sprite files now have to be 56x56 pixels, so add more padding around them. This bug was due to AssetStudio cropping the sprites and misleading us on the size.
 
-Files are expected to be in PNG format and use the same naming convention as inside of the SpriteAtlas (e.g. `001Lueur_602DragonKing_Sword.png` for a job)
+Files are expected to be in PNG format and use the same naming convention as inside of the SpriteAtlas (e.g. `001Lueur_602DragonKing_Sword.png` for a job/class)
 
-<details>
-<summary>Open for all of the Characters Icon IDs to characters that are recruitable in vanilla. Used for job icons. Alear has two for male/female version.</summary>
+<details><summary>Icon ID Table - Look at this when naming your job/class sprites.</summary>
 
-001Lueur<br>
-049Il<br>
-051Lueur<br>
-099El<br>
-100Alfred<br>
-101Boucheron<br>
-102Louis<br>
-103Jean<br>
-150Celine<br>
-152Etie<br>
-153Chloe<br>
-200Diamand<br>
-201Staluke<br>
-203Umber<br>
-250Jade<br>
-251Lapis<br>
-252Citrinica<br>
-253Yunaka<br>
-254Saphir<br>
-301Zelkova<br>
-302Kagetsu<br>
-303Rosado<br>
-304Linden<br>
-350Ivy<br>
-351Hortensia<br>
-352Goldmary<br>
-400Fogato<br>
-401Pandoro<br>
-402Bonet<br>
-403Seadas<br>
-450Misutira<br>
-452Merin<br>
-453Panetone<br>
-500Vandre<br>
-501Clan<br>
-502Mauve<br>
-503Gregory<br>
-550Fram<br>
-551Veyre<br>
-552Anna<br>
-553Selestia<br>
-554Madeline
+| Characters Icon ID | Classes Icon ID | Weapon Icon ID |
+|-|-|-|
+|<details>`001Lueur`<br>`002Lueur`<br>`049Il`<br>`051Lueur`<br>`052Lueur`<br>`099El`<br>`100Alfred`<br>`101Boucheron`<br>`102Louis`<br>`103Jean`<br>`150Celine`<br>`151Eve`<br>`152Etie`<br>`153Chloe`<br>`200Diamand`<br>`201Staluke`<br>`202Morion`<br>`203Umber`<br>`250Jade`<br>`251Lapis`<br>`252Citrinica`<br>`253Yunaka`<br>`254Saphir`<br>`300Hyacinth`<br>`301Zelkova`<br>`302Kagetsu`<br>`303Rosado`<br>`304Linden`<br>`350Ivy`<br>`351Hortensia`<br>`352Goldmary`<br>`400Fogato`<br>`400FogatoH`<br>`401Pandoro`<br>`402Bonet`<br>`403Seadas`<br>`450Misutira`<br>`451Sfoglia`<br>`452Merin`<br>`453Panetone`<br>`500Vandre`<br>`501Clan`<br>`502Mauve`<br>`503Gregory`<br>`503Gris`<br>`504Sombre`<br>`510Hector`<br>`511Senerio`<br>`512Chrom`<br>`513Robin`<br>`514Dimitri`<br>`515Claude`<br>`530Marth`<br>`531Siglud`<br>`532Leaf`<br>`533Roy`<br>`534Ike`<br>`535Byleth`<br>`550Fram`<br>`551Veyre`<br>`552Anna`<br>`553Selestia`<br>`553Sepia`<br>`554Madeline`<br>`554Marron`<br>`555Lumiere`<br>`556Veyre`<br>`560Tiki`<br>`561Camilla`<br>`562Veronica`<br>`563Edelgard`<br>`580Celica`<br>`581Lin`<br>`582Eirik`<br>`583Micaiah`<br>`584Lucina`<br>`585Kamui`<br>`702Morph`<br>`702MorphG`<br>`702MorphLC`<br>`702MorphS`<br>`706MorphDragon`<br>`710Sombre`<br>`713Phantom`<br>`715PhantomDragon`<br>`800SoldierMB`<br>`800SoldierMG`<br>`800SoldierMN`<br>`800SoldierMR`<br>`800SoldierMY`<br>`800VillagerMB`<br>`800VillagerMY`<br>`807Boss`<br>`808Boss`<br>`809Boss`<br>`810Boss`<br>`811Boss`<br>`812Boss`<br>`850SoldierFB`<br>`850SoldierFG`<br>`850SoldierFN`<br>`850SoldierFR`<br>`850SoldierFY`<br>`850VillagerFB`<br>`850VillagerFY`<br>`855Boss`<br>`997Darkness`</details> | <details><summary>Male</summary>`510Hector`<br>`511Senerio`<br>`512Chrom`<br>`513Robin`<br>`514Dimitri`<br>`515Claude`<br>`530Marth`<br>`531Siglud`<br>`532Leaf`<br>`533Roy`<br>`534Ike`<br>`535Byleth`<br>`600DragonLord`<br>`602DragonKing`<br>`604SwordFighter`<br>`606SwordMaster`<br>`608BraveHero`<br>`610LanceFighter`<br>`612Halberdier`<br>`614RoyalKnight`<br>`617AxFighter`<br>`619Berserker`<br>`621Warrior`<br>`623Archer`<br>`625Sniper`<br>`627BowKnight`<br>`630AxArmor`<br>`630LanceArmor`<br>`630SwordArmor`<br>`632General`<br>`634GreatKnight`<br>`637AxKnight`<br>`637LanceKnight`<br>`637SwordKnight`<br>`640Paladin`<br>`643WolfKnight`<br>`648GriffonKnight`<br>`653DragonKnight`<br>`658Thief`<br>`660Mage`<br>`662Sage`<br>`664MageKnight`<br>`667Monk`<br>`669MasterMonk`<br>`671HighPriest`<br>`673Dancer`<br>`678AvenirLC`<br>`679Avenir`<br>`683SuccesseurLC`<br>`684Successeur`<br>`685TirailleurLC`<br>`686Tirailleur`<br>`690CupidoLC`<br>`691Cupido`<br>`694ShadowKing`<br>`695MageCannon`<br>`697Enchant`<br>`700Barbarian`<br>`706MorphDragon`<br>`707MorphFlyingDragon`<br>`707MorphWolf`<br>`710ShadowDragon`<br>`715PhantomDragon`<br>`715PhantomFlyingDragon`<br>`715PhantomWolf`<br>`718ShadowLord`<br>`744ShadowDragonR`<br>`749ShadowLordR`<br>`800Villager`</details> <details><summary>Female</summary>`560Tiki`<br>`561Camilla`<br>`562Veronica`<br>`563Edelgard`<br>`580Celica`<br>`581Lin`<br>`582Eirik`<br>`583Micaiah`<br>`584Lucina`<br>`585Kamui`<br>`601DragonLord`<br>`603DragonKing`<br>`605SwordFighter`<br>`607SwordMaster`<br>`609BraveHero`<br>`611LanceFighter`<br>`613Halberdier`<br>`615RoyalKnight`<br>`618AxFighter`<br>`620Berserker`<br>`622Warrior`<br>`624Archer`<br>`626Sniper`<br>`628BowKnight`<br>`631AxArmor`<br>`631LanceArmor`<br>`631SwordArmor`<br>`633General`<br>`635GreatKnight`<br>`638AxKnight`<br>`638LanceKnight`<br>`638SwordKnight`<br>`641Paladin`<br>`644WolfKnight`<br>`646AxPegasus`<br>`646LancePegasus`<br>`646SwordPegasus`<br>`649GriffonKnight`<br>`651Sleipnir`<br>`654DragonKnight`<br>`656Lindwurm`<br>`659Thief`<br>`661Mage`<br>`663Sage`<br>`665MageKnight`<br>`668Monk`<br>`670MasterMonk`<br>`672HighPriest`<br>`674Dancer`<br>`675FleurageLC`<br>`676Fleurage`<br>`681ShadowPrincess`<br>`687LindwurmLC`<br>`688SleipnirLC`<br>`692PitchforkLC`<br>`693Pitchfork`<br>`696MageCannon`<br>`698Enchant`<br>`701Barbarian`<br>`706MorphDragon`<br>`707MorphFlyingDragon`<br>`707MorphWolf`<br>`715PhantomDragon`<br>`715PhantomFlyingDragon`<br>`715PhantomWolf`<br>`716Melusine`<br>`719ShadowLord`<br>`744ShadowDragonR`<br>`748ShadowPrincessR`<br>`850Villager`</details> | <details>`_NoWeapon`<br>`_Sword`<br>`_Lance`<br>`_Ax`<br>`_Bow`<br>`_Knife`<br>`_MagicBook`<br>`_Staff`<br>`_Scroll`<br>`_Special`</details> |
 </details>
