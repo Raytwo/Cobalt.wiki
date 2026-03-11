@@ -31,3 +31,5 @@ Now that our new texture is saved, we just have 2 little things left. In UABEA, 
 
 Then scroll back down to the Albedo texture and select it, Plugins > Edit Texture > Ok > Load and then select the new white texture you've made. Click Save, and then you just do the standard file saving. At the top File > Save, close this window, Main Window, File > Save/Save as and then thats pretty much it.
 
+###### Credits 
+Thank you to [Princess Blucy](https://github.com/princessblucy) for writing this page!
