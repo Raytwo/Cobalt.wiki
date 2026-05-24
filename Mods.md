@@ -29,9 +29,13 @@ name: The Greatest Mod That Ever Lived
 description: Turn every character into Sommie
 # Who worked on the mod
 author: Raytwo, Ray2
-# Any mod that NEEDS to be loaded before yours can be listed here. If the user does not have this mod, yours will simply not be loaded.
+# Any mod that NEEDS to be loaded before yours can be listed here. If the user does not have this mod, yours will simply not be loaded and they will be warned to get them.
 # Assuming you do not depend on anything, you can omit this field.
 dependencies:
+- raytwo.cobalt.sommie
+- dogethis.cobalt.vibratingthighs
+# Any mod that you need loaded before yours to provide additional features/support goes here. If they are missing, nothing happens.
+optional_dependencies:
 - raytwo.cobalt.sommie
 - dogethis.cobalt.vibratingthighs
 ```
