@@ -27,6 +27,8 @@ id: raytwo.cobalt.sommieparty
 name: The Greatest Mod That Ever Lived
 # The description of your mod. Unused for now, but might be useful in a future update.
 description: Turn every character into Sommie
+# If your mod contains a plugin, you can link to the source code here. It is optional.
+source_url: https://github.com/Raytwo/Cobalt
 # Who worked on the mod
 author: Raytwo, Ray2
 # Any mod that NEEDS to be loaded before yours can be listed here. If the user does not have this mod, yours will simply not be loaded and they will be warned to get them.
@@ -48,6 +50,8 @@ id: raytwo.cobalt.sommieparty
 name: The Greatest Mod That Ever Lived
 # The description of your mod. Unused for now, but might be useful in a future update.
 description: Turn every character into Sommie
+# If your mod contains a plugin, you can link to the source code here. It is optional.
+source_url: https://github.com/Raytwo/Cobalt
 # Who worked on the mod
 author: Raytwo, Ray2
 ```
