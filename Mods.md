@@ -20,7 +20,9 @@ Cobalt on its own runs a maximum of 4096 different `SID`s!
 ## Configuration file
 Starting with Cobalt v1.9.0, mods can provide a configuration file named ``config.yaml`` at the root of the directory.
 
-In Astra, Repository is `source_url`. If your config.yaml causes an error, you can use an online validator to see what needs fixing. You may like this [one.](https://onlineyamltools.com/validate-yaml)
+In Astra, Repository is `source_url`. [Astra can't add `optional_dependencies` as of writing.](https://github.com/thane98/Astra/issues/73)
+
+If your config.yaml causes an error, you can use an online validator to see what needs fixing. You may like this [one.](https://onlineyamltools.com/validate-yaml)
 
 ```yaml
 # A unique ID to identify your mod. Make sure that it is distinct enough that you do not risk having the same as another mod
