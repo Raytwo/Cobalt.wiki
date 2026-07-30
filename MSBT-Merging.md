@@ -80,6 +80,6 @@ item proc trigger rates.
 
 <img src="https://github.com/user-attachments/assets/506f8619-2e2b-43b6-949c-1ee834354872" />
 
-The default help description size is 25.
+The default help text size is 25.
 
 Thanks `Ashai` for this discovery!
