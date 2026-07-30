@@ -7,7 +7,7 @@
 >
 > There is some text you may not be able to edit with Astra. If you find you can't edit some text & someone hasn't made an issue already, please make one [here.](https://github.com/thane98/Astra/issues)
 >
-> While testing your Astra/TXT edits & your game is running, please use the [Cobalt reload messages feature!](https://github.com/Raytwo/Cobalt/wiki/Game-data-&-message-reload) It's a huge time save!
+> While testing your Astra/TXT edits & your game is running, please use the [Cobalt reload messages feature,](https://github.com/Raytwo/Cobalt/wiki/Game-data-&-message-reload) or the [Divine Dragon Debugger!](https://discord.com/channels/1081322520516493384/1512923936114081893) Both are huge time saves, but the latter is an even bigger time save!
 
 Cobalt uses the plain text MSBT format defined by [astra-msbt](https://github.com/thane98/astra-msbt).
 > [!NOTE]
