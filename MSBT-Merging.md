@@ -14,7 +14,7 @@ Cobalt uses the plain text MSBT format defined by [astra-msbt](https://github.co
 > If you have a Cobalt mod currently using `.msbt` files, you can use [this](https://github.com/DivineDragonFanClub/cobalt-migrator/releases/tag/0.0.6) experimental tool to help with the migration to `.txt`.
 
 ## How to
-Most of the time, you should be using [Astra.](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Astra) If Astra can't edit/or add the text you're looking for, use the [Divine Dragon Debugger](https://discord.com/channels/1081322520516493384/1512923936114081893) to find it & the right file of where the text should be placed. <u>**Note while you can edit text with the debugger, you can't save your edits!**</u>
+Most of the time, you should be using [Astra.](https://github.com/DivineDragonFanClub/Lythos/wiki/Setting-up-Astra) If Astra can't edit/or add the text you're looking for, use the [Divine Dragon Debugger](https://discord.com/channels/1081322520516493384/1512923936114081893) to find it & the right file of where the text should be placed. Make sure you unview your text & view it again to see the effects apply in real time. <u>**Note while you can edit text with the debugger, it can't create the mod files for you!**</u>
 
 Use [astra-msbt](https://github.com/thane98/astra-msbt) to dump MSBT bundles into plain text for editing. You can also make your own `.txt` files as long as they follow the proper format, which is depicted in the example below.
 
