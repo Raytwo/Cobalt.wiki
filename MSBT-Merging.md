@@ -19,7 +19,7 @@ Most of the time, you should be using [Astra.](https://github.com/DivineDragonFa
 Use [astra-msbt](https://github.com/thane98/astra-msbt) to dump MSBT bundles into plain text for editing. You can also make your own `.txt` files as long as they follow the proper format, which is depicted in the example below.
 
 > [!WARNING]
-> If any of your message labels, `[MXID_Thing]`, contain any non Alphabet or non plain alphanumeric Alphabet characters, Cobalt will panic! This will likely <u>**not**</u> be fixed for a long time. If the [linked issue](https://github.com/thane98/Astra/issues/41) is fixed, maybe this too will also be fixed soon after.
+> If any of your message labels, `[MXID_Thing]`, contain any non Alphabet or non plain alphanumeric Alphabet characters (except underscores, `_`), Cobalt will panic! It'll likely stay this way for a long time. If the [linked issue](https://github.com/thane98/Astra/issues/41) is fixed, maybe this too will also be changed soon after.
 
 ```ini
 [MAID_QueenNia]
