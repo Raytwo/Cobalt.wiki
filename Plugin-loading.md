@@ -15,7 +15,7 @@ Since the topic is fairly complex and requires some guidance, a [separate reposi
 
 > [!NOTE]
 > Please keep in mind that everything provided was initially made for Cobalt exclusively.  
-> This means you might run into small quirks when trying to use the [Unity](https://github.com/DivineDragonFanClub/unity) or [Engage](https://github.com/DivineDragonFanClub/engage) libraries.
+> This means you might run into small quirks when trying to use the [unity-nx](https://github.com/DivineDragonFanClub/unity-nx) or [engage-il2cpp](https://github.com/DivineDragonFanClub/engage-il2cpp) libraries.
 >
 > If you run into an issue, consider opening an issue or a Pull request on the relevant repository.
 
